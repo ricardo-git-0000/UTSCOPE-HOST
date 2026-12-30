@@ -1,0 +1,1078 @@
+Post Processor Report
+OrCAD FILE: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.MAX
+Fri Feb 28 11:40:55 2020
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.TOP
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.TOP:
+---------------------------------------------------------
+D10:  0.0320 x 0.0380 RECTANGLE -----      72 Flashes
+D11:  0.0380 x 0.0320 RECTANGLE -----      34 Flashes
+D12:  0.1200 x 0.0800 RECTANGLE -----       8 Flashes
+D13:  0.0800 x 0.1200 RECTANGLE -----      32 Flashes
+D14:  0.1200 x 0.1000 RECTANGLE -----       2 Flashes
+D15:  0.0620 x 0.0900 RECTANGLE -----       2 Flashes
+D16:  0.0500 SQUARE --       0 Draws,      82 Flashes
+D17:  0.0900 x 0.0620 RECTANGLE -----       2 Flashes
+D18:  0.1000 x 0.1600 RECTANGLE -----       2 Flashes
+D19:  0.0620 SQUARE --       0 Draws,      13 Flashes
+D20:  0.1400 x 0.0600 RECTANGLE -----       2 Flashes
+D21:  0.0220 SQUARE --       0 Draws,      85 Flashes
+D22:  0.1000 x 0.1200 RECTANGLE -----       4 Flashes
+D23:  0.0760 x 0.0480 RECTANGLE -----       8 Flashes
+D24:  0.0480 x 0.0760 RECTANGLE -----       8 Flashes
+D25:  0.0600 SQUARE --       0 Draws,      40 Flashes
+D26:  0.0560 x 0.0920 RECTANGLE -----       2 Flashes
+D27:  0.0320 x 0.0170 OBLONG    -----      80 Flashes
+D28:  0.0320 x 0.0170 RECTANGLE -----      16 Flashes
+D29:  0.0920 x 0.0560 RECTANGLE -----       2 Flashes
+D30:  0.0340 x 0.0500 RECTANGLE -----       4 Flashes
+D31:  0.0340 x 0.0400 RECTANGLE -----       8 Flashes
+D32:  0.1000 x 0.0640 RECTANGLE -----       6 Flashes
+D33:  0.1575 ROUND  --       0 Draws,       6 Flashes
+D34:  0.0550 ROUND  --       0 Draws,      48 Flashes
+D35:  0.0550 SQUARE --       0 Draws,      10 Flashes
+D36:  0.0710 ROUND  --       0 Draws,      50 Flashes
+D37:  0.0300 ROUND  --       0 Draws,     215 Flashes
+D38:  0.0580 ROUND  --       0 Draws,      55 Flashes
+D39:  0.0580 SQUARE --       0 Draws,       7 Flashes
+D40:  0.0620 ROUND  --       0 Draws,      15 Flashes
+D41:  0.0500 ROUND  --       0 Draws,     218 Flashes
+D42:  0.0598 SQUARE --       0 Draws,       2 Flashes
+D43:  0.0472 ROUND  --       0 Draws,       4 Flashes
+D44:  0.0650 ROUND  --       0 Draws,       6 Flashes
+D45:  0.0650 SQUARE --       0 Draws,       3 Flashes
+D46:  0.0709 ROUND  --       0 Draws,       8 Flashes
+D47:  0.1420 x 0.0880 RECTANGLE -----       8 Flashes
+D48:  0.0480 x 0.0880 RECTANGLE -----      24 Flashes
+D49:  0.2300 x 0.2200 RECTANGLE -----       8 Flashes
+D50:  0.0720 x 0.0560 RECTANGLE -----      16 Flashes
+D51:  0.0880 x 0.1420 RECTANGLE -----       2 Flashes
+D52:  0.0880 x 0.0480 RECTANGLE -----       6 Flashes
+D53:  0.0500 x 0.0340 RECTANGLE -----       5 Flashes
+D54:  0.0400 x 0.0340 RECTANGLE -----      10 Flashes
+D55:  0.0720 x 0.1020 RECTANGLE -----       2 Flashes
+D56:  0.0500 x 0.0600 RECTANGLE -----       2 Flashes
+D57:  0.0940 x 0.0440 RECTANGLE -----       1 Flashes
+D58:  0.0380 x 0.0440 RECTANGLE -----       6 Flashes
+D59:  0.1080 x 0.0400 RECTANGLE -----       7 Flashes
+D60:  0.0160 x 0.1000 OBLONG    -----      10 Flashes
+D61:  0.0160 x 0.0900 OBLONG    -----      28 Flashes
+D62:  0.0160 x 0.1000 RECTANGLE -----       1 Flashes
+D63:  0.0360 x 0.0160 RECTANGLE -----      80 Flashes
+D64:  0.0940 x 0.0250 OBLONG    -----      42 Flashes
+D65:  0.0940 x 0.0250 RECTANGLE -----       6 Flashes
+D66:  0.0900 x 0.0250 OBLONG    -----       7 Flashes
+D67:  0.0900 x 0.0250 RECTANGLE -----       1 Flashes
+D68:  0.0100 x 0.0700 OBLONG    -----       9 Flashes
+D69:  0.0100 x 0.0700 RECTANGLE -----       1 Flashes
+D70:  0.0256 x 0.0500 RECTANGLE -----       5 Flashes
+D71:  0.1779 SQUARE --       0 Draws,       1 Flashes
+D72:  0.0114 x 0.0330 RECTANGLE -----      20 Flashes
+D73:  0.0330 x 0.0114 RECTANGLE -----      20 Flashes
+D74:  0.0160 x 0.0900 RECTANGLE -----       1 Flashes
+D75:  0.0500 x 0.0256 RECTANGLE -----       5 Flashes
+D76:  0.0323 x 0.0579 RECTANGLE -----       1 Flashes
+D77:  0.0354 x 0.0140 OBLONG    -----       5 Flashes
+D78:  0.0354 x 0.0140 RECTANGLE -----       1 Flashes
+D79:  0.0394 x 0.0276 RECTANGLE -----       6 Flashes
+D80:  0.0010 ROUND  --      26 Draws,       0 Flashes
+D81:  0.0200 ROUND  --     237 Draws,       0 Flashes
+D82:  0.0100 ROUND  --    1956 Draws,       0 Flashes
+D83:  0.0160 ROUND  --     313 Draws,       0 Flashes
+D84:  0.0300 ROUND  --     537 Draws,       0 Flashes
+D85:  0.0240 ROUND  --     287 Draws,       0 Flashes
+D86:  0.0150 ROUND  --      57 Draws,       0 Flashes
+D87:  0.0080 ROUND  --      46 Draws,       0 Flashes
+D88:  0.0110 ROUND  --      53 Draws,       0 Flashes
+D89:  0.0400 ROUND  --     133 Draws,       0 Flashes
+D90:  0.0600 ROUND  --      15 Draws,       0 Flashes
+D91:  0.0300 ROUND  --       0 Draws,       6 Flashes
+D92:  0.0180 ROUND  --       4 Draws,       0 Flashes
+D93:  0.0120 ROUND  --      13 Draws,       0 Flashes
+D94:  0.0500 ROUND  --       0 Draws,       3 Flashes
+D95:  0.0300 ROUND  --       0 Draws,       1 Flashes
+---------------------------------------------------------
+ 86 D-Codes      -----    3677 Draws,    1518 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.BOT
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.BOT:
+---------------------------------------------------------
+D81:  0.0200 ROUND  --     792 Draws,       0 Flashes
+D82:  0.0100 ROUND  --   22299 Draws,       0 Flashes
+D83:  0.0160 ROUND  --       4 Draws,       0 Flashes
+D84:  0.0300 ROUND  --     103 Draws,       0 Flashes
+D85:  0.0240 ROUND  --      41 Draws,       0 Flashes
+D86:  0.0150 ROUND  --     265 Draws,       0 Flashes
+D87:  0.0080 ROUND  --      13 Draws,       0 Flashes
+D89:  0.0400 ROUND  --      72 Draws,       0 Flashes
+D90:  0.0600 ROUND  --       6 Draws,       0 Flashes
+D91:  0.0300 ROUND  --       0 Draws,       6 Flashes
+D94:  0.0500 ROUND  --       0 Draws,       1 Flashes
+D95:  0.0300 ROUND  --       0 Draws,       1 Flashes
+D96:  0.1200 x 0.0800 RECTANGLE -----       8 Flashes
+D97:  0.1000 x 0.1200 RECTANGLE -----       8 Flashes
+D98:  0.0320 x 0.0380 RECTANGLE -----      22 Flashes
+D99:  0.0380 x 0.0320 RECTANGLE -----       8 Flashes
+D100: 0.1200 x 0.1000 RECTANGLE -----       4 Flashes
+D101: 0.0800 x 0.1200 RECTANGLE -----       8 Flashes
+D102: 0.0500 SQUARE --       0 Draws,       4 Flashes
+D103: 0.0320 x 0.0531 RECTANGLE -----       8 Flashes
+D104: 0.0531 x 0.0320 RECTANGLE -----       6 Flashes
+D105: 0.0177 x 0.0236 RECTANGLE -----       6 Flashes
+D106: 0.0236 x 0.0177 RECTANGLE -----       8 Flashes
+D107: 0.0276 x 0.0197 RECTANGLE -----       2 Flashes
+D108: 0.1575 ROUND  --       0 Draws,       6 Flashes
+D109: 0.0550 ROUND  --       0 Draws,      48 Flashes
+D110: 0.0550 SQUARE --       0 Draws,      10 Flashes
+D111: 0.0710 ROUND  --       0 Draws,      50 Flashes
+D112: 0.0300 ROUND  --       0 Draws,     215 Flashes
+D113: 0.0580 ROUND  --       0 Draws,      55 Flashes
+D114: 0.0580 SQUARE --       0 Draws,       7 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      15 Flashes
+D116: 0.0620 SQUARE --       0 Draws,       5 Flashes
+D117: 0.0500 ROUND  --       0 Draws,     218 Flashes
+D118: 0.0598 SQUARE --       0 Draws,       2 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D120: 0.0650 ROUND  --       0 Draws,       6 Flashes
+D121: 0.0650 SQUARE --       0 Draws,       3 Flashes
+D122: 0.0709 ROUND  --       0 Draws,       8 Flashes
+D123: 0.0340 x 0.0500 RECTANGLE -----       1 Flashes
+D124: 0.0340 x 0.0400 RECTANGLE -----       2 Flashes
+D125: 0.0220 SQUARE --       0 Draws,      59 Flashes
+D126: 0.0380 x 0.0440 RECTANGLE -----       2 Flashes
+D127: 0.0413 x 0.0138 RECTANGLE -----      13 Flashes
+D128: 0.0413 x 0.0118 RECTANGLE -----       1 Flashes
+D129: 0.1200 x 0.0250 RECTANGLE -----      32 Flashes
+D130: 0.0138 x 0.0413 RECTANGLE -----      13 Flashes
+D131: 0.0118 x 0.0413 RECTANGLE -----       1 Flashes
+D132: 0.0480 x 0.0492 RECTANGLE -----       8 Flashes
+D133: 0.0492 x 0.0480 RECTANGLE -----       6 Flashes
+D134: 0.0500 ROUND  --       0 Draws,       2 Flashes
+---------------------------------------------------------
+ 51 D-Codes      -----   23595 Draws,     892 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.GND
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.GND:
+---------------------------------------------------------
+D81:  0.0200 ROUND  --     774 Draws,       0 Flashes
+D82:  0.0100 ROUND  --   14624 Draws,       0 Flashes
+D84:  0.0300 ROUND  --       2 Draws,       0 Flashes
+D85:  0.0240 ROUND  --      26 Draws,       0 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      14 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D135: 0.1772 ROUND  --       0 Draws,       6 Flashes
+D136: 0.0750 ROUND  --       0 Draws,     102 Flashes
+D137: 0.0750 SQUARE --       0 Draws,      10 Flashes
+D138: 0.0910 ROUND  --       0 Draws,      50 Flashes
+D139: 0.0360 ROUND  --       0 Draws,     215 Flashes
+D140: 0.0780 ROUND  --       0 Draws,      55 Flashes
+D141: 0.0780 SQUARE --       0 Draws,       7 Flashes
+D142: 0.0820 ROUND  --       0 Draws,      15 Flashes
+D143: 0.0820 SQUARE --       0 Draws,       5 Flashes
+D144: 0.0540 ROUND  --       0 Draws,     126 Flashes
+D145: 0.0677 SQUARE --       0 Draws,       2 Flashes
+D146: 0.0854 ROUND  --       0 Draws,       6 Flashes
+D147: 0.0854 SQUARE --       0 Draws,       3 Flashes
+D148: 0.0909 ROUND  --       0 Draws,       8 Flashes
+D149: 0.0590 ROUND  --       0 Draws,      24 Flashes
+D150: 0.0360 ROUND  --       0 Draws,       6 Flashes
+D151: 0.0750 ROUND  --       0 Draws,       1 Flashes
+D152: 0.0360 ROUND  --       0 Draws,       1 Flashes
+D153: 0.0750 ROUND  --       0 Draws,       2 Flashes
+---------------------------------------------------------
+ 25 D-Codes      -----   15426 Draws,     662 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.PWR
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.PWR:
+---------------------------------------------------------
+D81:  0.0200 ROUND  --     204 Draws,       0 Flashes
+D82:  0.0100 ROUND  --    6917 Draws,       0 Flashes
+D83:  0.0160 ROUND  --      10 Draws,       0 Flashes
+D84:  0.0300 ROUND  --      17 Draws,       0 Flashes
+D85:  0.0240 ROUND  --      34 Draws,       0 Flashes
+D89:  0.0400 ROUND  --      45 Draws,       0 Flashes
+D90:  0.0600 ROUND  --       8 Draws,       0 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      14 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D135: 0.1772 ROUND  --       0 Draws,       6 Flashes
+D136: 0.0750 ROUND  --       0 Draws,     102 Flashes
+D137: 0.0750 SQUARE --       0 Draws,      10 Flashes
+D138: 0.0910 ROUND  --       0 Draws,      50 Flashes
+D139: 0.0360 ROUND  --       0 Draws,     215 Flashes
+D140: 0.0780 ROUND  --       0 Draws,      55 Flashes
+D141: 0.0780 SQUARE --       0 Draws,       7 Flashes
+D142: 0.0820 ROUND  --       0 Draws,      15 Flashes
+D143: 0.0820 SQUARE --       0 Draws,       5 Flashes
+D144: 0.0540 ROUND  --       0 Draws,     126 Flashes
+D145: 0.0677 SQUARE --       0 Draws,       2 Flashes
+D146: 0.0854 ROUND  --       0 Draws,       6 Flashes
+D147: 0.0854 SQUARE --       0 Draws,       3 Flashes
+D148: 0.0909 ROUND  --       0 Draws,       8 Flashes
+D149: 0.0590 ROUND  --       0 Draws,      24 Flashes
+D150: 0.0360 ROUND  --       0 Draws,       1 Flashes
+D151: 0.0750 ROUND  --       0 Draws,       2 Flashes
+D152: 0.0360 ROUND  --       0 Draws,       6 Flashes
+D153: 0.0750 ROUND  --       0 Draws,       1 Flashes
+D154: 0.0500 ROUND  --      44 Draws,       0 Flashes
+---------------------------------------------------------
+ 29 D-Codes      -----    7279 Draws,     662 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN1
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN1:
+---------------------------------------------------------
+D81:  0.0200 ROUND  --     752 Draws,       0 Flashes
+D82:  0.0100 ROUND  --   20165 Draws,       0 Flashes
+D83:  0.0160 ROUND  --       5 Draws,       0 Flashes
+D84:  0.0300 ROUND  --       6 Draws,       0 Flashes
+D85:  0.0240 ROUND  --       4 Draws,       0 Flashes
+D86:  0.0150 ROUND  --      20 Draws,       0 Flashes
+D89:  0.0400 ROUND  --      20 Draws,       0 Flashes
+D108: 0.1575 ROUND  --       0 Draws,       6 Flashes
+D109: 0.0550 ROUND  --       0 Draws,      10 Flashes
+D110: 0.0550 SQUARE --       0 Draws,      10 Flashes
+D111: 0.0710 ROUND  --       0 Draws,      50 Flashes
+D113: 0.0580 ROUND  --       0 Draws,      55 Flashes
+D114: 0.0580 SQUARE --       0 Draws,       7 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      15 Flashes
+D116: 0.0620 SQUARE --       0 Draws,       5 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D122: 0.0709 ROUND  --       0 Draws,       8 Flashes
+D136: 0.0750 ROUND  --       0 Draws,      92 Flashes
+D139: 0.0360 ROUND  --       0 Draws,     215 Flashes
+D144: 0.0540 ROUND  --       0 Draws,     126 Flashes
+D146: 0.0854 ROUND  --       0 Draws,       6 Flashes
+D147: 0.0854 SQUARE --       0 Draws,       3 Flashes
+D149: 0.0590 ROUND  --       0 Draws,      38 Flashes
+D150: 0.0360 ROUND  --       0 Draws,       1 Flashes
+D151: 0.0750 ROUND  --       0 Draws,       1 Flashes
+D152: 0.0360 ROUND  --       0 Draws,       6 Flashes
+D153: 0.0750 ROUND  --       0 Draws,       2 Flashes
+D155: 0.0610 SQUARE --       0 Draws,       2 Flashes
+---------------------------------------------------------
+ 28 D-Codes      -----   20972 Draws,     662 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN2
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN2:
+---------------------------------------------------------
+D81:  0.0200 ROUND  --     758 Draws,       0 Flashes
+D82:  0.0100 ROUND  --   18905 Draws,       0 Flashes
+D85:  0.0240 ROUND  --       6 Draws,       0 Flashes
+D86:  0.0150 ROUND  --      76 Draws,       0 Flashes
+D89:  0.0400 ROUND  --      18 Draws,       0 Flashes
+D108: 0.1575 ROUND  --       0 Draws,       6 Flashes
+D109: 0.0550 ROUND  --       0 Draws,      10 Flashes
+D110: 0.0550 SQUARE --       0 Draws,      10 Flashes
+D111: 0.0710 ROUND  --       0 Draws,      50 Flashes
+D113: 0.0580 ROUND  --       0 Draws,      55 Flashes
+D114: 0.0580 SQUARE --       0 Draws,       7 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      15 Flashes
+D116: 0.0620 SQUARE --       0 Draws,       5 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D122: 0.0709 ROUND  --       0 Draws,       8 Flashes
+D136: 0.0750 ROUND  --       0 Draws,      92 Flashes
+D139: 0.0360 ROUND  --       0 Draws,     215 Flashes
+D144: 0.0540 ROUND  --       0 Draws,     126 Flashes
+D146: 0.0854 ROUND  --       0 Draws,       6 Flashes
+D147: 0.0854 SQUARE --       0 Draws,       3 Flashes
+D149: 0.0590 ROUND  --       0 Draws,      38 Flashes
+D150: 0.0360 ROUND  --       0 Draws,       1 Flashes
+D151: 0.0750 ROUND  --       0 Draws,       1 Flashes
+D152: 0.0360 ROUND  --       0 Draws,       6 Flashes
+D153: 0.0750 ROUND  --       0 Draws,       2 Flashes
+D155: 0.0610 SQUARE --       0 Draws,       2 Flashes
+---------------------------------------------------------
+ 26 D-Codes      -----   19763 Draws,     662 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN3
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN3:
+---------------------------------------------------------
+D81:  0.0200 ROUND  --     775 Draws,       0 Flashes
+D82:  0.0100 ROUND  --   14748 Draws,       0 Flashes
+D108: 0.1575 ROUND  --       0 Draws,       6 Flashes
+D109: 0.0550 ROUND  --       0 Draws,      10 Flashes
+D110: 0.0550 SQUARE --       0 Draws,      10 Flashes
+D111: 0.0710 ROUND  --       0 Draws,      50 Flashes
+D113: 0.0580 ROUND  --       0 Draws,      55 Flashes
+D114: 0.0580 SQUARE --       0 Draws,       7 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      15 Flashes
+D116: 0.0620 SQUARE --       0 Draws,       5 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D122: 0.0709 ROUND  --       0 Draws,       8 Flashes
+D136: 0.0750 ROUND  --       0 Draws,      92 Flashes
+D139: 0.0360 ROUND  --       0 Draws,     215 Flashes
+D144: 0.0540 ROUND  --       0 Draws,     126 Flashes
+D146: 0.0854 ROUND  --       0 Draws,       6 Flashes
+D147: 0.0854 SQUARE --       0 Draws,       3 Flashes
+D149: 0.0590 ROUND  --       0 Draws,      38 Flashes
+D152: 0.0360 ROUND  --       0 Draws,       7 Flashes
+D153: 0.0750 ROUND  --       0 Draws,       3 Flashes
+D155: 0.0610 SQUARE --       0 Draws,       2 Flashes
+---------------------------------------------------------
+ 21 D-Codes      -----   15523 Draws,     662 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN4
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN4:
+---------------------------------------------------------
+D81:  0.0200 ROUND  --     775 Draws,       0 Flashes
+D82:  0.0100 ROUND  --   14748 Draws,       0 Flashes
+D108: 0.1575 ROUND  --       0 Draws,       6 Flashes
+D109: 0.0550 ROUND  --       0 Draws,      10 Flashes
+D110: 0.0550 SQUARE --       0 Draws,      10 Flashes
+D111: 0.0710 ROUND  --       0 Draws,      50 Flashes
+D113: 0.0580 ROUND  --       0 Draws,      55 Flashes
+D114: 0.0580 SQUARE --       0 Draws,       7 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      15 Flashes
+D116: 0.0620 SQUARE --       0 Draws,       5 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D122: 0.0709 ROUND  --       0 Draws,       8 Flashes
+D136: 0.0750 ROUND  --       0 Draws,      92 Flashes
+D139: 0.0360 ROUND  --       0 Draws,     215 Flashes
+D144: 0.0540 ROUND  --       0 Draws,     126 Flashes
+D146: 0.0854 ROUND  --       0 Draws,       6 Flashes
+D147: 0.0854 SQUARE --       0 Draws,       3 Flashes
+D149: 0.0590 ROUND  --       0 Draws,      38 Flashes
+D152: 0.0360 ROUND  --       0 Draws,       7 Flashes
+D153: 0.0750 ROUND  --       0 Draws,       3 Flashes
+D155: 0.0610 SQUARE --       0 Draws,       2 Flashes
+---------------------------------------------------------
+ 21 D-Codes      -----   15523 Draws,     662 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN5
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN5:
+---------------------------------------------------------
+D81:  0.0200 ROUND  --     775 Draws,       0 Flashes
+D82:  0.0100 ROUND  --   14748 Draws,       0 Flashes
+D108: 0.1575 ROUND  --       0 Draws,       6 Flashes
+D109: 0.0550 ROUND  --       0 Draws,      10 Flashes
+D110: 0.0550 SQUARE --       0 Draws,      10 Flashes
+D111: 0.0710 ROUND  --       0 Draws,      50 Flashes
+D113: 0.0580 ROUND  --       0 Draws,      55 Flashes
+D114: 0.0580 SQUARE --       0 Draws,       7 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      15 Flashes
+D116: 0.0620 SQUARE --       0 Draws,       5 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D122: 0.0709 ROUND  --       0 Draws,       8 Flashes
+D136: 0.0750 ROUND  --       0 Draws,      92 Flashes
+D139: 0.0360 ROUND  --       0 Draws,     215 Flashes
+D144: 0.0540 ROUND  --       0 Draws,     126 Flashes
+D146: 0.0854 ROUND  --       0 Draws,       6 Flashes
+D147: 0.0854 SQUARE --       0 Draws,       3 Flashes
+D149: 0.0590 ROUND  --       0 Draws,      38 Flashes
+D152: 0.0360 ROUND  --       0 Draws,       7 Flashes
+D153: 0.0750 ROUND  --       0 Draws,       3 Flashes
+D155: 0.0610 SQUARE --       0 Draws,       2 Flashes
+---------------------------------------------------------
+ 21 D-Codes      -----   15523 Draws,     662 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN6
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.IN6:
+---------------------------------------------------------
+D81:  0.0200 ROUND  --     775 Draws,       0 Flashes
+D82:  0.0100 ROUND  --   14748 Draws,       0 Flashes
+D108: 0.1575 ROUND  --       0 Draws,       6 Flashes
+D109: 0.0550 ROUND  --       0 Draws,      10 Flashes
+D110: 0.0550 SQUARE --       0 Draws,      10 Flashes
+D111: 0.0710 ROUND  --       0 Draws,      50 Flashes
+D113: 0.0580 ROUND  --       0 Draws,      55 Flashes
+D114: 0.0580 SQUARE --       0 Draws,       7 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      15 Flashes
+D116: 0.0620 SQUARE --       0 Draws,       5 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D122: 0.0709 ROUND  --       0 Draws,       8 Flashes
+D136: 0.0750 ROUND  --       0 Draws,      92 Flashes
+D139: 0.0360 ROUND  --       0 Draws,     215 Flashes
+D144: 0.0540 ROUND  --       0 Draws,     126 Flashes
+D146: 0.0854 ROUND  --       0 Draws,       6 Flashes
+D147: 0.0854 SQUARE --       0 Draws,       3 Flashes
+D149: 0.0590 ROUND  --       0 Draws,      38 Flashes
+D152: 0.0360 ROUND  --       0 Draws,       7 Flashes
+D153: 0.0750 ROUND  --       0 Draws,       3 Flashes
+D155: 0.0610 SQUARE --       0 Draws,       2 Flashes
+---------------------------------------------------------
+ 21 D-Codes      -----   15523 Draws,     662 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SMT
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SMT:
+---------------------------------------------------------
+D82:  0.0100 ROUND  --      83 Draws,       0 Flashes
+D96:  0.1200 x 0.0800 RECTANGLE -----       8 Flashes
+D97:  0.1000 x 0.1200 RECTANGLE -----       4 Flashes
+D98:  0.0320 x 0.0380 RECTANGLE -----      72 Flashes
+D99:  0.0380 x 0.0320 RECTANGLE -----      34 Flashes
+D100: 0.1200 x 0.1000 RECTANGLE -----       2 Flashes
+D101: 0.0800 x 0.1200 RECTANGLE -----      32 Flashes
+D102: 0.0500 SQUARE --       0 Draws,      82 Flashes
+D109: 0.0550 ROUND  --       0 Draws,     126 Flashes
+D110: 0.0550 SQUARE --       0 Draws,      10 Flashes
+D111: 0.0710 ROUND  --       0 Draws,      50 Flashes
+D113: 0.0580 ROUND  --       0 Draws,      55 Flashes
+D114: 0.0580 SQUARE --       0 Draws,       7 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      15 Flashes
+D116: 0.0620 SQUARE --       0 Draws,      13 Flashes
+D117: 0.0500 ROUND  --       0 Draws,     126 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D120: 0.0650 ROUND  --       0 Draws,       6 Flashes
+D121: 0.0650 SQUARE --       0 Draws,       5 Flashes
+D123: 0.0340 x 0.0500 RECTANGLE -----       4 Flashes
+D124: 0.0340 x 0.0400 RECTANGLE -----       8 Flashes
+D125: 0.0220 SQUARE --       0 Draws,      85 Flashes
+D126: 0.0380 x 0.0440 RECTANGLE -----       6 Flashes
+D135: 0.1772 ROUND  --       0 Draws,       6 Flashes
+D139: 0.0360 ROUND  --       0 Draws,     215 Flashes
+D152: 0.0360 ROUND  --       0 Draws,       7 Flashes
+D156: 0.0620 x 0.0900 RECTANGLE -----       2 Flashes
+D157: 0.0900 x 0.0620 RECTANGLE -----       2 Flashes
+D158: 0.1100 x 0.1800 RECTANGLE -----       2 Flashes
+D159: 0.1800 x 0.0700 RECTANGLE -----       2 Flashes
+D160: 0.0760 x 0.0480 RECTANGLE -----       8 Flashes
+D161: 0.0480 x 0.0760 RECTANGLE -----       8 Flashes
+D162: 0.0560 x 0.0920 RECTANGLE -----       2 Flashes
+D163: 0.0320 x 0.0170 OBLONG    -----      80 Flashes
+D164: 0.0320 x 0.0170 RECTANGLE -----      16 Flashes
+D165: 0.0920 x 0.0560 RECTANGLE -----       2 Flashes
+D166: 0.1000 x 0.0640 RECTANGLE -----       6 Flashes
+D167: 0.0646 SQUARE --       0 Draws,       2 Flashes
+D168: 0.0600 ROUND  --       0 Draws,      14 Flashes
+D169: 0.0811 ROUND  --       0 Draws,       8 Flashes
+D170: 0.1420 x 0.0880 RECTANGLE -----       8 Flashes
+D171: 0.0480 x 0.0880 RECTANGLE -----      24 Flashes
+D172: 0.2300 x 0.2200 RECTANGLE -----       8 Flashes
+D173: 0.0720 x 0.0560 RECTANGLE -----      16 Flashes
+D174: 0.0880 x 0.1420 RECTANGLE -----       2 Flashes
+D175: 0.0880 x 0.0480 RECTANGLE -----       6 Flashes
+D176: 0.0500 x 0.0340 RECTANGLE -----       5 Flashes
+D177: 0.0400 x 0.0340 RECTANGLE -----      10 Flashes
+D178: 0.0600 SQUARE --       0 Draws,      38 Flashes
+D179: 0.0720 x 0.1020 RECTANGLE -----       2 Flashes
+D180: 0.0500 x 0.0600 RECTANGLE -----       2 Flashes
+D181: 0.0940 x 0.0440 RECTANGLE -----       1 Flashes
+D182: 0.1150 x 0.0470 RECTANGLE -----       7 Flashes
+D183: 0.0160 x 0.1000 OBLONG    -----      10 Flashes
+D184: 0.0160 x 0.0900 OBLONG    -----      28 Flashes
+D185: 0.0160 x 0.1000 RECTANGLE -----       1 Flashes
+D186: 0.0360 x 0.0160 RECTANGLE -----      80 Flashes
+D187: 0.0940 x 0.0250 OBLONG    -----      42 Flashes
+D188: 0.0940 x 0.0250 RECTANGLE -----       6 Flashes
+D189: 0.0900 x 0.0250 OBLONG    -----       7 Flashes
+D190: 0.0900 x 0.0250 RECTANGLE -----       1 Flashes
+D191: 0.0100 x 0.0700 OBLONG    -----       9 Flashes
+D192: 0.0100 x 0.0700 RECTANGLE -----       1 Flashes
+D193: 0.0256 x 0.0500 RECTANGLE -----       5 Flashes
+D194: 0.1779 SQUARE --       0 Draws,       1 Flashes
+D195: 0.0114 x 0.0330 RECTANGLE -----      20 Flashes
+D196: 0.0330 x 0.0114 RECTANGLE -----      20 Flashes
+D197: 0.0160 x 0.0900 RECTANGLE -----       1 Flashes
+D198: 0.0500 x 0.0256 RECTANGLE -----       5 Flashes
+D199: 0.0323 x 0.0579 RECTANGLE -----       1 Flashes
+D200: 0.0354 x 0.0140 OBLONG    -----       5 Flashes
+D201: 0.0354 x 0.0140 RECTANGLE -----       1 Flashes
+D202: 0.0394 x 0.0276 RECTANGLE -----       6 Flashes
+D203: 0.0550 ROUND  --       0 Draws,       3 Flashes
+---------------------------------------------------------
+ 74 D-Codes      -----      83 Draws,    1518 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SMB
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SMB:
+---------------------------------------------------------
+D82:  0.0100 ROUND  --     475 Draws,       0 Flashes
+D96:  0.1200 x 0.0800 RECTANGLE -----       8 Flashes
+D97:  0.1000 x 0.1200 RECTANGLE -----       8 Flashes
+D98:  0.0320 x 0.0380 RECTANGLE -----      22 Flashes
+D99:  0.0380 x 0.0320 RECTANGLE -----       8 Flashes
+D100: 0.1200 x 0.1000 RECTANGLE -----       4 Flashes
+D101: 0.0800 x 0.1200 RECTANGLE -----       8 Flashes
+D102: 0.0500 SQUARE --       0 Draws,       4 Flashes
+D109: 0.0550 ROUND  --       0 Draws,     126 Flashes
+D110: 0.0550 SQUARE --       0 Draws,      10 Flashes
+D111: 0.0710 ROUND  --       0 Draws,      50 Flashes
+D113: 0.0580 ROUND  --       0 Draws,      55 Flashes
+D114: 0.0580 SQUARE --       0 Draws,       7 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      15 Flashes
+D116: 0.0620 SQUARE --       0 Draws,       5 Flashes
+D117: 0.0500 ROUND  --       0 Draws,     126 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D120: 0.0650 ROUND  --       0 Draws,       6 Flashes
+D121: 0.0650 SQUARE --       0 Draws,       3 Flashes
+D123: 0.0340 x 0.0500 RECTANGLE -----       1 Flashes
+D124: 0.0340 x 0.0400 RECTANGLE -----       2 Flashes
+D125: 0.0220 SQUARE --       0 Draws,      59 Flashes
+D126: 0.0380 x 0.0440 RECTANGLE -----       2 Flashes
+D135: 0.1772 ROUND  --       0 Draws,       6 Flashes
+D139: 0.0360 ROUND  --       0 Draws,     215 Flashes
+D152: 0.0360 ROUND  --       0 Draws,       7 Flashes
+D167: 0.0646 SQUARE --       0 Draws,       2 Flashes
+D168: 0.0600 ROUND  --       0 Draws,      14 Flashes
+D169: 0.0811 ROUND  --       0 Draws,       8 Flashes
+D203: 0.0550 ROUND  --       0 Draws,       3 Flashes
+D204: 0.0370 x 0.0583 RECTANGLE -----       8 Flashes
+D205: 0.0583 x 0.0370 RECTANGLE -----       6 Flashes
+D206: 0.0197 x 0.0256 RECTANGLE -----       6 Flashes
+D207: 0.0256 x 0.0197 RECTANGLE -----       8 Flashes
+D208: 0.0315 x 0.0236 RECTANGLE -----       2 Flashes
+D209: 0.0433 x 0.0157 RECTANGLE -----      13 Flashes
+D210: 0.0433 x 0.0138 RECTANGLE -----       1 Flashes
+D211: 0.1250 x 0.0300 RECTANGLE -----      32 Flashes
+D212: 0.0157 x 0.0433 RECTANGLE -----      13 Flashes
+D213: 0.0138 x 0.0433 RECTANGLE -----       1 Flashes
+D214: 0.0508 x 0.0520 RECTANGLE -----       8 Flashes
+D215: 0.0520 x 0.0508 RECTANGLE -----       6 Flashes
+---------------------------------------------------------
+ 42 D-Codes      -----     475 Draws,     892 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SPT
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SPT:
+---------------------------------------------------------
+D82:  0.0100 ROUND  --      83 Draws,       0 Flashes
+D96:  0.1200 x 0.0800 RECTANGLE -----       8 Flashes
+D97:  0.1000 x 0.1200 RECTANGLE -----       4 Flashes
+D98:  0.0320 x 0.0380 RECTANGLE -----      72 Flashes
+D99:  0.0380 x 0.0320 RECTANGLE -----      34 Flashes
+D100: 0.1200 x 0.1000 RECTANGLE -----       2 Flashes
+D101: 0.0800 x 0.1200 RECTANGLE -----      32 Flashes
+D102: 0.0500 SQUARE --       0 Draws,      82 Flashes
+D116: 0.0620 SQUARE --       0 Draws,       8 Flashes
+D123: 0.0340 x 0.0500 RECTANGLE -----       4 Flashes
+D124: 0.0340 x 0.0400 RECTANGLE -----       8 Flashes
+D125: 0.0220 SQUARE --       0 Draws,      85 Flashes
+D126: 0.0380 x 0.0440 RECTANGLE -----       6 Flashes
+D156: 0.0620 x 0.0900 RECTANGLE -----       2 Flashes
+D157: 0.0900 x 0.0620 RECTANGLE -----       2 Flashes
+D160: 0.0760 x 0.0480 RECTANGLE -----       8 Flashes
+D161: 0.0480 x 0.0760 RECTANGLE -----       8 Flashes
+D162: 0.0560 x 0.0920 RECTANGLE -----       2 Flashes
+D163: 0.0320 x 0.0170 OBLONG    -----      80 Flashes
+D164: 0.0320 x 0.0170 RECTANGLE -----      16 Flashes
+D165: 0.0920 x 0.0560 RECTANGLE -----       2 Flashes
+D166: 0.1000 x 0.0640 RECTANGLE -----       6 Flashes
+D170: 0.1420 x 0.0880 RECTANGLE -----       8 Flashes
+D171: 0.0480 x 0.0880 RECTANGLE -----      24 Flashes
+D172: 0.2300 x 0.2200 RECTANGLE -----       8 Flashes
+D173: 0.0720 x 0.0560 RECTANGLE -----      16 Flashes
+D174: 0.0880 x 0.1420 RECTANGLE -----       2 Flashes
+D175: 0.0880 x 0.0480 RECTANGLE -----       6 Flashes
+D176: 0.0500 x 0.0340 RECTANGLE -----       5 Flashes
+D177: 0.0400 x 0.0340 RECTANGLE -----      10 Flashes
+D178: 0.0600 SQUARE --       0 Draws,      40 Flashes
+D179: 0.0720 x 0.1020 RECTANGLE -----       2 Flashes
+D180: 0.0500 x 0.0600 RECTANGLE -----       2 Flashes
+D181: 0.0940 x 0.0440 RECTANGLE -----       1 Flashes
+D183: 0.0160 x 0.1000 OBLONG    -----      10 Flashes
+D184: 0.0160 x 0.0900 OBLONG    -----      28 Flashes
+D185: 0.0160 x 0.1000 RECTANGLE -----       1 Flashes
+D186: 0.0360 x 0.0160 RECTANGLE -----      80 Flashes
+D187: 0.0940 x 0.0250 OBLONG    -----      42 Flashes
+D188: 0.0940 x 0.0250 RECTANGLE -----       6 Flashes
+D189: 0.0900 x 0.0250 OBLONG    -----       7 Flashes
+D190: 0.0900 x 0.0250 RECTANGLE -----       1 Flashes
+D191: 0.0100 x 0.0700 OBLONG    -----       9 Flashes
+D192: 0.0100 x 0.0700 RECTANGLE -----       1 Flashes
+D193: 0.0256 x 0.0500 RECTANGLE -----       5 Flashes
+D194: 0.1779 SQUARE --       0 Draws,       1 Flashes
+D197: 0.0160 x 0.0900 RECTANGLE -----       1 Flashes
+D198: 0.0500 x 0.0256 RECTANGLE -----       5 Flashes
+D199: 0.0323 x 0.0579 RECTANGLE -----       1 Flashes
+D200: 0.0354 x 0.0140 OBLONG    -----       5 Flashes
+D201: 0.0354 x 0.0140 RECTANGLE -----       1 Flashes
+D216: 0.1000 x 0.1600 RECTANGLE -----       2 Flashes
+D217: 0.1400 x 0.0600 RECTANGLE -----       2 Flashes
+D218: 0.1080 x 0.0400 RECTANGLE -----       7 Flashes
+D219: 0.0102 x 0.0320 RECTANGLE -----      20 Flashes
+D220: 0.0320 x 0.0102 RECTANGLE -----      20 Flashes
+D221: 0.0390 x 0.0280 RECTANGLE -----       6 Flashes
+---------------------------------------------------------
+ 57 D-Codes      -----      83 Draws,     856 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SPB
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SPB:
+---------------------------------------------------------
+D82:  0.0100 ROUND  --      83 Draws,       0 Flashes
+D96:  0.1200 x 0.0800 RECTANGLE -----       8 Flashes
+D97:  0.1000 x 0.1200 RECTANGLE -----       8 Flashes
+D98:  0.0320 x 0.0380 RECTANGLE -----      22 Flashes
+D99:  0.0380 x 0.0320 RECTANGLE -----       8 Flashes
+D100: 0.1200 x 0.1000 RECTANGLE -----       4 Flashes
+D101: 0.0800 x 0.1200 RECTANGLE -----       8 Flashes
+D102: 0.0500 SQUARE --       0 Draws,       4 Flashes
+D123: 0.0340 x 0.0500 RECTANGLE -----       1 Flashes
+D124: 0.0340 x 0.0400 RECTANGLE -----       2 Flashes
+D125: 0.0220 SQUARE --       0 Draws,      59 Flashes
+D126: 0.0380 x 0.0440 RECTANGLE -----       2 Flashes
+D222: 0.0270 x 0.0480 RECTANGLE -----       8 Flashes
+D223: 0.0480 x 0.0270 RECTANGLE -----       6 Flashes
+D224: 0.0157 x 0.0216 RECTANGLE -----       6 Flashes
+D225: 0.0216 x 0.0157 RECTANGLE -----       8 Flashes
+D226: 0.0236 x 0.0118 RECTANGLE -----       2 Flashes
+D227: 0.1150 x 0.0200 RECTANGLE -----      32 Flashes
+D228: 0.0453 x 0.0464 RECTANGLE -----       8 Flashes
+D229: 0.0464 x 0.0453 RECTANGLE -----       6 Flashes
+---------------------------------------------------------
+ 20 D-Codes      -----      83 Draws,     202 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SST
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SST:
+---------------------------------------------------------
+D81:  0.0200 ROUND  --      73 Draws,       0 Flashes
+D82:  0.0100 ROUND  --     524 Draws,       0 Flashes
+D84:  0.0300 ROUND  --      18 Draws,       0 Flashes
+D86:  0.0150 ROUND  --      35 Draws,       0 Flashes
+D87:  0.0080 ROUND  --    2207 Draws,       0 Flashes
+D109: 0.0550 ROUND  --       0 Draws,      14 Flashes
+D122: 0.0709 ROUND  --       0 Draws,       8 Flashes
+D230: 0.0060 ROUND  --    4983 Draws,       0 Flashes
+D231: 0.0030 ROUND  --     661 Draws,       0 Flashes
+D232: 0.0039 ROUND  --      15 Draws,       0 Flashes
+D233: 0.0079 ROUND  --      24 Draws,       0 Flashes
+D234: 0.0050 ROUND  --     471 Draws,       0 Flashes
+D235: 0.0059 ROUND  --      20 Draws,       0 Flashes
+D236: 0.0040 ROUND  --     475 Draws,       0 Flashes
+D237: 0.0070 ROUND  --      43 Draws,       0 Flashes
+D238: 0.0020 ROUND  --      19 Draws,       0 Flashes
+---------------------------------------------------------
+ 16 D-Codes      -----    9568 Draws,      22 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SSB
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.SSB:
+---------------------------------------------------------
+D82:  0.0100 ROUND  --     187 Draws,       0 Flashes
+D87:  0.0080 ROUND  --     142 Draws,       0 Flashes
+D109: 0.0550 ROUND  --       0 Draws,      14 Flashes
+D122: 0.0709 ROUND  --       0 Draws,       8 Flashes
+D230: 0.0060 ROUND  --    1035 Draws,       0 Flashes
+D231: 0.0030 ROUND  --     538 Draws,       0 Flashes
+D232: 0.0039 ROUND  --      12 Draws,       0 Flashes
+D234: 0.0050 ROUND  --     687 Draws,       0 Flashes
+D236: 0.0040 ROUND  --      32 Draws,       0 Flashes
+D239: 0.0029 ROUND  --       6 Draws,       0 Flashes
+---------------------------------------------------------
+ 10 D-Codes      -----    2639 Draws,      22 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.AST
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.AST:
+---------------------------------------------------------
+D82:  0.0100 ROUND  --    1900 Draws,       0 Flashes
+D87:  0.0080 ROUND  --    2958 Draws,       0 Flashes
+D96:  0.1200 x 0.0800 RECTANGLE -----       8 Flashes
+D97:  0.1000 x 0.1200 RECTANGLE -----       4 Flashes
+D98:  0.0320 x 0.0380 RECTANGLE -----      72 Flashes
+D99:  0.0380 x 0.0320 RECTANGLE -----      34 Flashes
+D100: 0.1200 x 0.1000 RECTANGLE -----       2 Flashes
+D101: 0.0800 x 0.1200 RECTANGLE -----      32 Flashes
+D102: 0.0500 SQUARE --       0 Draws,      82 Flashes
+D108: 0.1575 ROUND  --       0 Draws,       6 Flashes
+D109: 0.0550 ROUND  --       0 Draws,      24 Flashes
+D110: 0.0550 SQUARE --       0 Draws,      10 Flashes
+D111: 0.0710 ROUND  --       0 Draws,      50 Flashes
+D113: 0.0580 ROUND  --       0 Draws,      55 Flashes
+D114: 0.0580 SQUARE --       0 Draws,       7 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      15 Flashes
+D116: 0.0620 SQUARE --       0 Draws,      13 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D120: 0.0650 ROUND  --       0 Draws,       6 Flashes
+D121: 0.0650 SQUARE --       0 Draws,       3 Flashes
+D122: 0.0709 ROUND  --       0 Draws,       8 Flashes
+D123: 0.0340 x 0.0500 RECTANGLE -----       4 Flashes
+D124: 0.0340 x 0.0400 RECTANGLE -----       8 Flashes
+D125: 0.0220 SQUARE --       0 Draws,      85 Flashes
+D126: 0.0380 x 0.0440 RECTANGLE -----       6 Flashes
+D156: 0.0620 x 0.0900 RECTANGLE -----       2 Flashes
+D157: 0.0900 x 0.0620 RECTANGLE -----       2 Flashes
+D160: 0.0760 x 0.0480 RECTANGLE -----       8 Flashes
+D161: 0.0480 x 0.0760 RECTANGLE -----       8 Flashes
+D162: 0.0560 x 0.0920 RECTANGLE -----       2 Flashes
+D163: 0.0320 x 0.0170 OBLONG    -----      80 Flashes
+D164: 0.0320 x 0.0170 RECTANGLE -----      16 Flashes
+D165: 0.0920 x 0.0560 RECTANGLE -----       2 Flashes
+D166: 0.1000 x 0.0640 RECTANGLE -----       6 Flashes
+D170: 0.1420 x 0.0880 RECTANGLE -----       8 Flashes
+D171: 0.0480 x 0.0880 RECTANGLE -----      24 Flashes
+D172: 0.2300 x 0.2200 RECTANGLE -----       8 Flashes
+D173: 0.0720 x 0.0560 RECTANGLE -----      16 Flashes
+D174: 0.0880 x 0.1420 RECTANGLE -----       2 Flashes
+D175: 0.0880 x 0.0480 RECTANGLE -----       6 Flashes
+D176: 0.0500 x 0.0340 RECTANGLE -----       5 Flashes
+D177: 0.0400 x 0.0340 RECTANGLE -----      10 Flashes
+D178: 0.0600 SQUARE --       0 Draws,      40 Flashes
+D179: 0.0720 x 0.1020 RECTANGLE -----       2 Flashes
+D180: 0.0500 x 0.0600 RECTANGLE -----       2 Flashes
+D181: 0.0940 x 0.0440 RECTANGLE -----       1 Flashes
+D183: 0.0160 x 0.1000 OBLONG    -----      10 Flashes
+D184: 0.0160 x 0.0900 OBLONG    -----      28 Flashes
+D185: 0.0160 x 0.1000 RECTANGLE -----       1 Flashes
+D186: 0.0360 x 0.0160 RECTANGLE -----      80 Flashes
+D187: 0.0940 x 0.0250 OBLONG    -----      42 Flashes
+D188: 0.0940 x 0.0250 RECTANGLE -----       6 Flashes
+D189: 0.0900 x 0.0250 OBLONG    -----       7 Flashes
+D190: 0.0900 x 0.0250 RECTANGLE -----       1 Flashes
+D191: 0.0100 x 0.0700 OBLONG    -----       9 Flashes
+D192: 0.0100 x 0.0700 RECTANGLE -----       1 Flashes
+D193: 0.0256 x 0.0500 RECTANGLE -----       5 Flashes
+D194: 0.1779 SQUARE --       0 Draws,       1 Flashes
+D195: 0.0114 x 0.0330 RECTANGLE -----      20 Flashes
+D196: 0.0330 x 0.0114 RECTANGLE -----      20 Flashes
+D197: 0.0160 x 0.0900 RECTANGLE -----       1 Flashes
+D198: 0.0500 x 0.0256 RECTANGLE -----       5 Flashes
+D199: 0.0323 x 0.0579 RECTANGLE -----       1 Flashes
+D200: 0.0354 x 0.0140 OBLONG    -----       5 Flashes
+D201: 0.0354 x 0.0140 RECTANGLE -----       1 Flashes
+D202: 0.0394 x 0.0276 RECTANGLE -----       6 Flashes
+D216: 0.1000 x 0.1600 RECTANGLE -----       2 Flashes
+D217: 0.1400 x 0.0600 RECTANGLE -----       2 Flashes
+D230: 0.0060 ROUND  --    8603 Draws,       0 Flashes
+D232: 0.0039 ROUND  --      10 Draws,       0 Flashes
+---------------------------------------------------------
+ 70 D-Codes      -----   13471 Draws,    1042 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.ASB
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.ASB:
+---------------------------------------------------------
+D82:  0.0100 ROUND  --    1438 Draws,       0 Flashes
+D87:  0.0080 ROUND  --      65 Draws,       0 Flashes
+D96:  0.1200 x 0.0800 RECTANGLE -----       8 Flashes
+D97:  0.1000 x 0.1200 RECTANGLE -----       8 Flashes
+D98:  0.0320 x 0.0380 RECTANGLE -----      22 Flashes
+D99:  0.0380 x 0.0320 RECTANGLE -----       8 Flashes
+D100: 0.1200 x 0.1000 RECTANGLE -----       4 Flashes
+D101: 0.0800 x 0.1200 RECTANGLE -----       8 Flashes
+D102: 0.0500 SQUARE --       0 Draws,       4 Flashes
+D103: 0.0320 x 0.0531 RECTANGLE -----       8 Flashes
+D104: 0.0531 x 0.0320 RECTANGLE -----       6 Flashes
+D105: 0.0177 x 0.0236 RECTANGLE -----       6 Flashes
+D106: 0.0236 x 0.0177 RECTANGLE -----       8 Flashes
+D107: 0.0276 x 0.0197 RECTANGLE -----       2 Flashes
+D108: 0.1575 ROUND  --       0 Draws,       6 Flashes
+D109: 0.0550 ROUND  --       0 Draws,      24 Flashes
+D110: 0.0550 SQUARE --       0 Draws,      10 Flashes
+D111: 0.0710 ROUND  --       0 Draws,      50 Flashes
+D113: 0.0580 ROUND  --       0 Draws,      55 Flashes
+D114: 0.0580 SQUARE --       0 Draws,       7 Flashes
+D115: 0.0620 ROUND  --       0 Draws,      15 Flashes
+D116: 0.0620 SQUARE --       0 Draws,       5 Flashes
+D119: 0.0472 ROUND  --       0 Draws,       4 Flashes
+D120: 0.0650 ROUND  --       0 Draws,       6 Flashes
+D121: 0.0650 SQUARE --       0 Draws,       3 Flashes
+D122: 0.0709 ROUND  --       0 Draws,       8 Flashes
+D123: 0.0340 x 0.0500 RECTANGLE -----       1 Flashes
+D124: 0.0340 x 0.0400 RECTANGLE -----       2 Flashes
+D125: 0.0220 SQUARE --       0 Draws,      59 Flashes
+D126: 0.0380 x 0.0440 RECTANGLE -----       2 Flashes
+D129: 0.1200 x 0.0250 RECTANGLE -----      32 Flashes
+D132: 0.0480 x 0.0492 RECTANGLE -----       8 Flashes
+D133: 0.0492 x 0.0480 RECTANGLE -----       6 Flashes
+D230: 0.0060 ROUND  --    3677 Draws,       0 Flashes
+D234: 0.0050 ROUND  --     122 Draws,       0 Flashes
+D236: 0.0040 ROUND  --      32 Draws,       0 Flashes
+D240: 0.0430 x 0.0161 RECTANGLE -----      13 Flashes
+D241: 0.0430 x 0.0140 RECTANGLE -----       1 Flashes
+D242: 0.0161 x 0.0430 RECTANGLE -----      13 Flashes
+D243: 0.0140 x 0.0430 RECTANGLE -----       1 Flashes
+---------------------------------------------------------
+ 40 D-Codes      -----    5334 Draws,     423 Flashes
+
+*********************************************************
+
+Output file: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.DRD
+
+Aperture totals for E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\FABRICACION\DIFRASCOPE-V4.DRD:
+---------------------------------------------------------
+D82:  0.0100 ROUND  --    5486 Draws,       0 Flashes
+---------------------------------------------------------
+  1 D-Codes      -----    5486 Draws,       0 Flashes
+
+
+*********************************************************
+
+Aperture totals for entire project:
+---------------------------------------------------------
+D10:  0.0320 x 0.0380 RECTANGLE -----      72 Flashes
+D11:  0.0380 x 0.0320 RECTANGLE -----      34 Flashes
+D12:  0.1200 x 0.0800 RECTANGLE -----       8 Flashes
+D13:  0.0800 x 0.1200 RECTANGLE -----      32 Flashes
+D14:  0.1200 x 0.1000 RECTANGLE -----       2 Flashes
+D15:  0.0620 x 0.0900 RECTANGLE -----       2 Flashes
+D16:  0.0500 SQUARE --       0 Draws,      82 Flashes
+D17:  0.0900 x 0.0620 RECTANGLE -----       2 Flashes
+D18:  0.1000 x 0.1600 RECTANGLE -----       2 Flashes
+D19:  0.0620 SQUARE --       0 Draws,      13 Flashes
+D20:  0.1400 x 0.0600 RECTANGLE -----       2 Flashes
+D21:  0.0220 SQUARE --       0 Draws,      85 Flashes
+D22:  0.1000 x 0.1200 RECTANGLE -----       4 Flashes
+D23:  0.0760 x 0.0480 RECTANGLE -----       8 Flashes
+D24:  0.0480 x 0.0760 RECTANGLE -----       8 Flashes
+D25:  0.0600 SQUARE --       0 Draws,      40 Flashes
+D26:  0.0560 x 0.0920 RECTANGLE -----       2 Flashes
+D27:  0.0320 x 0.0170 OBLONG    -----      80 Flashes
+D28:  0.0320 x 0.0170 RECTANGLE -----      16 Flashes
+D29:  0.0920 x 0.0560 RECTANGLE -----       2 Flashes
+D30:  0.0340 x 0.0500 RECTANGLE -----       4 Flashes
+D31:  0.0340 x 0.0400 RECTANGLE -----       8 Flashes
+D32:  0.1000 x 0.0640 RECTANGLE -----       6 Flashes
+D33:  0.1575 ROUND  --       0 Draws,       6 Flashes
+D34:  0.0550 ROUND  --       0 Draws,      48 Flashes
+D35:  0.0550 SQUARE --       0 Draws,      10 Flashes
+D36:  0.0710 ROUND  --       0 Draws,      50 Flashes
+D37:  0.0300 ROUND  --       0 Draws,     215 Flashes
+D38:  0.0580 ROUND  --       0 Draws,      55 Flashes
+D39:  0.0580 SQUARE --       0 Draws,       7 Flashes
+D40:  0.0620 ROUND  --       0 Draws,      15 Flashes
+D41:  0.0500 ROUND  --       0 Draws,     218 Flashes
+D42:  0.0598 SQUARE --       0 Draws,       2 Flashes
+D43:  0.0472 ROUND  --       0 Draws,       4 Flashes
+D44:  0.0650 ROUND  --       0 Draws,       6 Flashes
+D45:  0.0650 SQUARE --       0 Draws,       3 Flashes
+D46:  0.0709 ROUND  --       0 Draws,       8 Flashes
+D47:  0.1420 x 0.0880 RECTANGLE -----       8 Flashes
+D48:  0.0480 x 0.0880 RECTANGLE -----      24 Flashes
+D49:  0.2300 x 0.2200 RECTANGLE -----       8 Flashes
+D50:  0.0720 x 0.0560 RECTANGLE -----      16 Flashes
+D51:  0.0880 x 0.1420 RECTANGLE -----       2 Flashes
+D52:  0.0880 x 0.0480 RECTANGLE -----       6 Flashes
+D53:  0.0500 x 0.0340 RECTANGLE -----       5 Flashes
+D54:  0.0400 x 0.0340 RECTANGLE -----      10 Flashes
+D55:  0.0720 x 0.1020 RECTANGLE -----       2 Flashes
+D56:  0.0500 x 0.0600 RECTANGLE -----       2 Flashes
+D57:  0.0940 x 0.0440 RECTANGLE -----       1 Flashes
+D58:  0.0380 x 0.0440 RECTANGLE -----       6 Flashes
+D59:  0.1080 x 0.0400 RECTANGLE -----       7 Flashes
+D60:  0.0160 x 0.1000 OBLONG    -----      10 Flashes
+D61:  0.0160 x 0.0900 OBLONG    -----      28 Flashes
+D62:  0.0160 x 0.1000 RECTANGLE -----       1 Flashes
+D63:  0.0360 x 0.0160 RECTANGLE -----      80 Flashes
+D64:  0.0940 x 0.0250 OBLONG    -----      42 Flashes
+D65:  0.0940 x 0.0250 RECTANGLE -----       6 Flashes
+D66:  0.0900 x 0.0250 OBLONG    -----       7 Flashes
+D67:  0.0900 x 0.0250 RECTANGLE -----       1 Flashes
+D68:  0.0100 x 0.0700 OBLONG    -----       9 Flashes
+D69:  0.0100 x 0.0700 RECTANGLE -----       1 Flashes
+D70:  0.0256 x 0.0500 RECTANGLE -----       5 Flashes
+D71:  0.1779 SQUARE --       0 Draws,       1 Flashes
+D72:  0.0114 x 0.0330 RECTANGLE -----      20 Flashes
+D73:  0.0330 x 0.0114 RECTANGLE -----      20 Flashes
+D74:  0.0160 x 0.0900 RECTANGLE -----       1 Flashes
+D75:  0.0500 x 0.0256 RECTANGLE -----       5 Flashes
+D76:  0.0323 x 0.0579 RECTANGLE -----       1 Flashes
+D77:  0.0354 x 0.0140 OBLONG    -----       5 Flashes
+D78:  0.0354 x 0.0140 RECTANGLE -----       1 Flashes
+D79:  0.0394 x 0.0276 RECTANGLE -----       6 Flashes
+D80:  0.0010 ROUND  --      26 Draws,       0 Flashes
+D81:  0.0200 ROUND  --    6690 Draws,       0 Flashes
+D82:  0.0100 ROUND  --  154117 Draws,       0 Flashes
+D83:  0.0160 ROUND  --     332 Draws,       0 Flashes
+D84:  0.0300 ROUND  --     683 Draws,       0 Flashes
+D85:  0.0240 ROUND  --     398 Draws,       0 Flashes
+D86:  0.0150 ROUND  --     453 Draws,       0 Flashes
+D87:  0.0080 ROUND  --    5431 Draws,       0 Flashes
+D88:  0.0110 ROUND  --      53 Draws,       0 Flashes
+D89:  0.0400 ROUND  --     288 Draws,       0 Flashes
+D90:  0.0600 ROUND  --      29 Draws,       0 Flashes
+D91:  0.0300 ROUND  --       0 Draws,      12 Flashes
+D92:  0.0180 ROUND  --       4 Draws,       0 Flashes
+D93:  0.0120 ROUND  --      13 Draws,       0 Flashes
+D94:  0.0500 ROUND  --       0 Draws,       4 Flashes
+D95:  0.0300 ROUND  --       0 Draws,       2 Flashes
+D96:  0.1200 x 0.0800 RECTANGLE -----      56 Flashes
+D97:  0.1000 x 0.1200 RECTANGLE -----      44 Flashes
+D98:  0.0320 x 0.0380 RECTANGLE -----     304 Flashes
+D99:  0.0380 x 0.0320 RECTANGLE -----     134 Flashes
+D100: 0.1200 x 0.1000 RECTANGLE -----      22 Flashes
+D101: 0.0800 x 0.1200 RECTANGLE -----     128 Flashes
+D102: 0.0500 SQUARE --       0 Draws,     262 Flashes
+D103: 0.0320 x 0.0531 RECTANGLE -----      16 Flashes
+D104: 0.0531 x 0.0320 RECTANGLE -----      12 Flashes
+D105: 0.0177 x 0.0236 RECTANGLE -----      12 Flashes
+D106: 0.0236 x 0.0177 RECTANGLE -----      16 Flashes
+D107: 0.0276 x 0.0197 RECTANGLE -----       4 Flashes
+D108: 0.1575 ROUND  --       0 Draws,      54 Flashes
+D109: 0.0550 ROUND  --       0 Draws,     436 Flashes
+D110: 0.0550 SQUARE --       0 Draws,     110 Flashes
+D111: 0.0710 ROUND  --       0 Draws,     550 Flashes
+D112: 0.0300 ROUND  --       0 Draws,     215 Flashes
+D113: 0.0580 ROUND  --       0 Draws,     605 Flashes
+D114: 0.0580 SQUARE --       0 Draws,      77 Flashes
+D115: 0.0620 ROUND  --       0 Draws,     193 Flashes
+D116: 0.0620 SQUARE --       0 Draws,      79 Flashes
+D117: 0.0500 ROUND  --       0 Draws,     470 Flashes
+D118: 0.0598 SQUARE --       0 Draws,       2 Flashes
+D119: 0.0472 ROUND  --       0 Draws,      52 Flashes
+D120: 0.0650 ROUND  --       0 Draws,      30 Flashes
+D121: 0.0650 SQUARE --       0 Draws,      17 Flashes
+D122: 0.0709 ROUND  --       0 Draws,      88 Flashes
+D123: 0.0340 x 0.0500 RECTANGLE -----      16 Flashes
+D124: 0.0340 x 0.0400 RECTANGLE -----      32 Flashes
+D125: 0.0220 SQUARE --       0 Draws,     491 Flashes
+D126: 0.0380 x 0.0440 RECTANGLE -----      26 Flashes
+D127: 0.0413 x 0.0138 RECTANGLE -----      13 Flashes
+D128: 0.0413 x 0.0118 RECTANGLE -----       1 Flashes
+D129: 0.1200 x 0.0250 RECTANGLE -----      64 Flashes
+D130: 0.0138 x 0.0413 RECTANGLE -----      13 Flashes
+D131: 0.0118 x 0.0413 RECTANGLE -----       1 Flashes
+D132: 0.0480 x 0.0492 RECTANGLE -----      16 Flashes
+D133: 0.0492 x 0.0480 RECTANGLE -----      12 Flashes
+D134: 0.0500 ROUND  --       0 Draws,       2 Flashes
+D135: 0.1772 ROUND  --       0 Draws,      24 Flashes
+D136: 0.0750 ROUND  --       0 Draws,     756 Flashes
+D137: 0.0750 SQUARE --       0 Draws,      20 Flashes
+D138: 0.0910 ROUND  --       0 Draws,     100 Flashes
+D139: 0.0360 ROUND  --       0 Draws,    2150 Flashes
+D140: 0.0780 ROUND  --       0 Draws,     110 Flashes
+D141: 0.0780 SQUARE --       0 Draws,      14 Flashes
+D142: 0.0820 ROUND  --       0 Draws,      30 Flashes
+D143: 0.0820 SQUARE --       0 Draws,      10 Flashes
+D144: 0.0540 ROUND  --       0 Draws,    1008 Flashes
+D145: 0.0677 SQUARE --       0 Draws,       4 Flashes
+D146: 0.0854 ROUND  --       0 Draws,      48 Flashes
+D147: 0.0854 SQUARE --       0 Draws,      24 Flashes
+D148: 0.0909 ROUND  --       0 Draws,      16 Flashes
+D149: 0.0590 ROUND  --       0 Draws,     276 Flashes
+D150: 0.0360 ROUND  --       0 Draws,       9 Flashes
+D151: 0.0750 ROUND  --       0 Draws,       5 Flashes
+D152: 0.0360 ROUND  --       0 Draws,      61 Flashes
+D153: 0.0750 ROUND  --       0 Draws,      19 Flashes
+D154: 0.0500 ROUND  --      44 Draws,       0 Flashes
+D155: 0.0610 SQUARE --       0 Draws,      12 Flashes
+D156: 0.0620 x 0.0900 RECTANGLE -----       6 Flashes
+D157: 0.0900 x 0.0620 RECTANGLE -----       6 Flashes
+D158: 0.1100 x 0.1800 RECTANGLE -----       2 Flashes
+D159: 0.1800 x 0.0700 RECTANGLE -----       2 Flashes
+D160: 0.0760 x 0.0480 RECTANGLE -----      24 Flashes
+D161: 0.0480 x 0.0760 RECTANGLE -----      24 Flashes
+D162: 0.0560 x 0.0920 RECTANGLE -----       6 Flashes
+D163: 0.0320 x 0.0170 OBLONG    -----     240 Flashes
+D164: 0.0320 x 0.0170 RECTANGLE -----      48 Flashes
+D165: 0.0920 x 0.0560 RECTANGLE -----       6 Flashes
+D166: 0.1000 x 0.0640 RECTANGLE -----      18 Flashes
+D167: 0.0646 SQUARE --       0 Draws,       4 Flashes
+D168: 0.0600 ROUND  --       0 Draws,      28 Flashes
+D169: 0.0811 ROUND  --       0 Draws,      16 Flashes
+D170: 0.1420 x 0.0880 RECTANGLE -----      24 Flashes
+D171: 0.0480 x 0.0880 RECTANGLE -----      72 Flashes
+D172: 0.2300 x 0.2200 RECTANGLE -----      24 Flashes
+D173: 0.0720 x 0.0560 RECTANGLE -----      48 Flashes
+D174: 0.0880 x 0.1420 RECTANGLE -----       6 Flashes
+D175: 0.0880 x 0.0480 RECTANGLE -----      18 Flashes
+D176: 0.0500 x 0.0340 RECTANGLE -----      15 Flashes
+D177: 0.0400 x 0.0340 RECTANGLE -----      30 Flashes
+D178: 0.0600 SQUARE --       0 Draws,     118 Flashes
+D179: 0.0720 x 0.1020 RECTANGLE -----       6 Flashes
+D180: 0.0500 x 0.0600 RECTANGLE -----       6 Flashes
+D181: 0.0940 x 0.0440 RECTANGLE -----       3 Flashes
+D182: 0.1150 x 0.0470 RECTANGLE -----       7 Flashes
+D183: 0.0160 x 0.1000 OBLONG    -----      30 Flashes
+D184: 0.0160 x 0.0900 OBLONG    -----      84 Flashes
+D185: 0.0160 x 0.1000 RECTANGLE -----       3 Flashes
+D186: 0.0360 x 0.0160 RECTANGLE -----     240 Flashes
+D187: 0.0940 x 0.0250 OBLONG    -----     126 Flashes
+D188: 0.0940 x 0.0250 RECTANGLE -----      18 Flashes
+D189: 0.0900 x 0.0250 OBLONG    -----      21 Flashes
+D190: 0.0900 x 0.0250 RECTANGLE -----       3 Flashes
+D191: 0.0100 x 0.0700 OBLONG    -----      27 Flashes
+D192: 0.0100 x 0.0700 RECTANGLE -----       3 Flashes
+D193: 0.0256 x 0.0500 RECTANGLE -----      15 Flashes
+D194: 0.1779 SQUARE --       0 Draws,       3 Flashes
+D195: 0.0114 x 0.0330 RECTANGLE -----      40 Flashes
+D196: 0.0330 x 0.0114 RECTANGLE -----      40 Flashes
+D197: 0.0160 x 0.0900 RECTANGLE -----       3 Flashes
+D198: 0.0500 x 0.0256 RECTANGLE -----      15 Flashes
+D199: 0.0323 x 0.0579 RECTANGLE -----       3 Flashes
+D200: 0.0354 x 0.0140 OBLONG    -----      15 Flashes
+D201: 0.0354 x 0.0140 RECTANGLE -----       3 Flashes
+D202: 0.0394 x 0.0276 RECTANGLE -----      12 Flashes
+D203: 0.0550 ROUND  --       0 Draws,       6 Flashes
+D204: 0.0370 x 0.0583 RECTANGLE -----       8 Flashes
+D205: 0.0583 x 0.0370 RECTANGLE -----       6 Flashes
+D206: 0.0197 x 0.0256 RECTANGLE -----       6 Flashes
+D207: 0.0256 x 0.0197 RECTANGLE -----       8 Flashes
+D208: 0.0315 x 0.0236 RECTANGLE -----       2 Flashes
+D209: 0.0433 x 0.0157 RECTANGLE -----      13 Flashes
+D210: 0.0433 x 0.0138 RECTANGLE -----       1 Flashes
+D211: 0.1250 x 0.0300 RECTANGLE -----      32 Flashes
+D212: 0.0157 x 0.0433 RECTANGLE -----      13 Flashes
+D213: 0.0138 x 0.0433 RECTANGLE -----       1 Flashes
+D214: 0.0508 x 0.0520 RECTANGLE -----       8 Flashes
+D215: 0.0520 x 0.0508 RECTANGLE -----       6 Flashes
+D216: 0.1000 x 0.1600 RECTANGLE -----       4 Flashes
+D217: 0.1400 x 0.0600 RECTANGLE -----       4 Flashes
+D218: 0.1080 x 0.0400 RECTANGLE -----       7 Flashes
+D219: 0.0102 x 0.0320 RECTANGLE -----      20 Flashes
+D220: 0.0320 x 0.0102 RECTANGLE -----      20 Flashes
+D221: 0.0390 x 0.0280 RECTANGLE -----       6 Flashes
+D222: 0.0270 x 0.0480 RECTANGLE -----       8 Flashes
+D223: 0.0480 x 0.0270 RECTANGLE -----       6 Flashes
+D224: 0.0157 x 0.0216 RECTANGLE -----       6 Flashes
+D225: 0.0216 x 0.0157 RECTANGLE -----       8 Flashes
+D226: 0.0236 x 0.0118 RECTANGLE -----       2 Flashes
+D227: 0.1150 x 0.0200 RECTANGLE -----      32 Flashes
+D228: 0.0453 x 0.0464 RECTANGLE -----       8 Flashes
+D229: 0.0464 x 0.0453 RECTANGLE -----       6 Flashes
+D230: 0.0060 ROUND  --   18298 Draws,       0 Flashes
+D231: 0.0030 ROUND  --    1199 Draws,       0 Flashes
+D232: 0.0039 ROUND  --      37 Draws,       0 Flashes
+D233: 0.0079 ROUND  --      24 Draws,       0 Flashes
+D234: 0.0050 ROUND  --    1280 Draws,       0 Flashes
+D235: 0.0059 ROUND  --      20 Draws,       0 Flashes
+D236: 0.0040 ROUND  --     539 Draws,       0 Flashes
+D237: 0.0070 ROUND  --      43 Draws,       0 Flashes
+D238: 0.0020 ROUND  --      19 Draws,       0 Flashes
+D239: 0.0029 ROUND  --       6 Draws,       0 Flashes
+D240: 0.0430 x 0.0161 RECTANGLE -----      13 Flashes
+D241: 0.0430 x 0.0140 RECTANGLE -----       1 Flashes
+D242: 0.0161 x 0.0430 RECTANGLE -----      13 Flashes
+D243: 0.0140 x 0.0430 RECTANGLE -----       1 Flashes
+---------------------------------------------------------
+234 D-Codes      -----  190026 Draws,   12683 Flashes
+
+
+No warnings or errors.

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<palette type="customized" mode="versatile" unit="%" valueMin="3.3268" valueMax="100.0" version="2.6">
+    <allColors>
+        <color red="1" green="0" blue="0"/>
+        <color red="1" green="0" blue="147"/>
+        <color red="1" green="0" blue="194"/>
+        <color red="1" green="121" blue="255"/>
+        <color red="1" green="190" blue="255"/>
+        <color red="1" green="255" blue="255"/>
+        <color red="1" green="255" blue="0"/>
+        <color red="1" green="182" blue="0"/>
+        <color red="254" green="255" blue="0"/>
+        <color red="233" green="206" blue="0"/>
+        <color red="254" green="130" blue="0"/>
+        <color red="234" green="73" blue="0"/>
+        <color red="184" green="77" blue="0"/>
+        <color red="129" green="50" blue="0"/>
+        <color red="112" green="0" blue="0"/>
+        <color red="254" green="255" blue="255"/>
+    </allColors>
+    <allMinColors>
+        <color red="0" green="0" blue="0"/>
+    </allMinColors>
+    <allMaxColors>
+        <color red="255" green="255" blue="255"/>
+    </allMaxColors>
+    <dimension width="1000" height="20"/>
+    <rectangleOfAllPalette x="0.0" y="0.0" width="1000.0" height="20.0"/>
+    <allRectangleOfColors>
+        <rectangle x="0.0" y="0.0" width="173.0" height="20.0"/>
+        <rectangle x="173.0" y="0.0" width="51.0" height="20.0"/>
+        <rectangle x="224.0" y="0.0" width="52.0" height="20.0"/>
+        <rectangle x="276.0" y="0.0" width="51.0" height="20.0"/>
+        <rectangle x="327.0" y="0.0" width="52.0" height="20.0"/>
+        <rectangle x="379.0" y="0.0" width="52.0" height="20.0"/>
+        <rectangle x="431.0" y="0.0" width="51.0" height="20.0"/>
+        <rectangle x="482.0" y="0.0" width="52.0" height="20.0"/>
+        <rectangle x="534.0" y="0.0" width="52.0" height="20.0"/>
+        <rectangle x="586.0" y="0.0" width="51.0" height="20.0"/>
+        <rectangle x="637.0" y="0.0" width="52.0" height="20.0"/>
+        <rectangle x="689.0" y="0.0" width="52.0" height="20.0"/>
+        <rectangle x="741.0" y="0.0" width="51.0" height="20.0"/>
+        <rectangle x="792.0" y="0.0" width="52.0" height="20.0"/>
+        <rectangle x="844.0" y="0.0" width="136.0" height="20.0"/>
+        <rectangle x="980.0" y="0.0" width="20.0" height="20.0"/>
+    </allRectangleOfColors>
+    <values>
+        <value>3.3</value>
+        <value>20.0</value>
+        <value>25.0</value>
+        <value>30.0</value>
+        <value>35.0</value>
+        <value>40.0</value>
+        <value>45.0</value>
+        <value>50.0</value>
+        <value>55.0</value>
+        <value>60.0</value>
+        <value>65.0</value>
+        <value>70.0</value>
+        <value>75.0</value>
+        <value>80.0</value>
+        <value>85.0</value>
+        <value>98.2</value>
+        <value>100.1</value>
+    </values>
+</palette>

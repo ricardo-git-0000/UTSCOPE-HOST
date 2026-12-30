@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<palette type="customized" mode="versatile" unit="%" valueMin="-100.0" valueMax="100.0" version="2.6">
+    <allColors>
+        <color red="254" green="255" blue="255"/>
+        <color red="112" green="0" blue="0"/>
+        <color red="129" green="50" blue="0"/>
+        <color red="184" green="77" blue="0"/>
+        <color red="234" green="73" blue="0"/>
+        <color red="254" green="130" blue="0"/>
+        <color red="233" green="206" blue="0"/>
+        <color red="254" green="255" blue="0"/>
+        <color red="1" green="182" blue="0"/>
+        <color red="1" green="255" blue="0"/>
+        <color red="1" green="255" blue="255"/>
+        <color red="1" green="190" blue="255"/>
+        <color red="1" green="121" blue="255"/>
+        <color red="1" green="0" blue="194"/>
+        <color red="1" green="0" blue="147"/>
+        <color red="1" green="0" blue="0"/>
+        <color red="1" green="0" blue="0"/>
+        <color red="1" green="0" blue="147"/>
+        <color red="1" green="0" blue="194"/>
+        <color red="1" green="121" blue="255"/>
+        <color red="1" green="190" blue="255"/>
+        <color red="1" green="255" blue="255"/>
+        <color red="1" green="255" blue="0"/>
+        <color red="1" green="182" blue="0"/>
+        <color red="254" green="255" blue="0"/>
+        <color red="233" green="206" blue="0"/>
+        <color red="254" green="130" blue="0"/>
+        <color red="234" green="73" blue="0"/>
+        <color red="184" green="77" blue="0"/>
+        <color red="129" green="50" blue="0"/>
+        <color red="112" green="0" blue="0"/>
+        <color red="254" green="255" blue="255"/>
+    </allColors>
+    <allMinColors>
+        <color red="254" green="255" blue="255"/>
+    </allMinColors>
+    <allMaxColors>
+        <color red="254" green="255" blue="255"/>
+    </allMaxColors>
+    <dimension width="1000" height="20"/>
+    <rectangleOfAllPalette x="0.0" y="0.0" width="1000.0" height="20.0"/>
+    <allRectangleOfColors>
+        <rectangle x="0.0" y="0.0" width="48.0" height="20.0"/>
+        <rectangle x="48.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="73.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="98.0" y="0.0" width="24.0" height="20.0"/>
+        <rectangle x="122.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="147.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="172.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="197.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="222.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="247.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="272.0" y="0.0" width="26.0" height="20.0"/>
+        <rectangle x="298.0" y="0.0" width="24.0" height="20.0"/>
+        <rectangle x="322.0" y="0.0" width="24.0" height="20.0"/>
+        <rectangle x="346.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="371.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="396.0" y="0.0" width="104.0" height="20.0"/>
+        <rectangle x="500.0" y="0.0" width="98.0" height="20.0"/>
+        <rectangle x="598.0" y="0.0" width="26.0" height="20.0"/>
+        <rectangle x="624.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="649.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="674.0" y="0.0" width="24.0" height="20.0"/>
+        <rectangle x="698.0" y="0.0" width="22.0" height="20.0"/>
+        <rectangle x="720.0" y="0.0" width="28.0" height="20.0"/>
+        <rectangle x="748.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="773.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="798.0" y="0.0" width="24.0" height="20.0"/>
+        <rectangle x="822.0" y="0.0" width="26.0" height="20.0"/>
+        <rectangle x="848.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="873.0" y="0.0" width="25.0" height="20.0"/>
+        <rectangle x="898.0" y="0.0" width="24.0" height="20.0"/>
+        <rectangle x="922.0" y="0.0" width="24.0" height="20.0"/>
+        <rectangle x="946.0" y="0.0" width="54.0" height="20.0"/>
+    </allRectangleOfColors>
+    <values>
+        <value>-100.0</value>
+        <value>-90.0</value>
+        <value>-85.0</value>
+        <value>-80.0</value>
+        <value>-75.0</value>
+        <value>-70.0</value>
+        <value>-65.0</value>
+        <value>-60.0</value>
+        <value>-55.0</value>
+        <value>-50.0</value>
+        <value>-45.0</value>
+        <value>-40.0</value>
+        <value>-35.0</value>
+        <value>-30.0</value>
+        <value>-25.0</value>
+        <value>-20.0</value>
+        <value>1.0</value>
+        <value>20.0</value>
+        <value>25.0</value>
+        <value>30.0</value>
+        <value>35.0</value>
+        <value>40.0</value>
+        <value>45.0</value>
+        <value>50.0</value>
+        <value>55.0</value>
+        <value>60.0</value>
+        <value>65.0</value>
+        <value>70.0</value>
+        <value>75.0</value>
+        <value>80.0</value>
+        <value>85.0</value>
+        <value>90.0</value>
+        <value>101.0</value>
+    </values>
+</palette>

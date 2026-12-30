@@ -1,0 +1,74 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\basedecod-v4.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (NoModify)
+    (Netlist_TAB "3")
+    (LAYOUT_Netlist_File "BASEDECOD-V4.MNL")
+    (LAYOUT_PCB_Footprint "{PCB Footprint}")
+    (TRUE)
+    (LAYOUT_Units "0")
+    (BOM_Scope "0")
+    (BOM_Mode "1")
+    (BOM_Report_File
+       "E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\Orcad\Difras.bom")
+    (BOM_Merge_Include "FALSE")
+    (BOM_Property_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_Header "Item\tQuantity\tReference\tPart")
+    (BOM_Include_File
+       "E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\BASEDECOD-V4.INC")
+    (BOM_Include_File_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_One_Part_Per_Line "FALSE")
+    (Open_BOM_in_Excel "FALSE")
+    (BOM_View_Output "TRUE")
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE))
+  (Folder "Outputs"
+    (File ".\basedecod-v4.mnl"
+      (Type "LAYOUT Netlist File"))
+    (File ".\difras.bom"
+      (Type "Report")))
+  (Folder "Referenced Projects")
+  (PartMRUSelector
+    ("SOURCE CURRENT"
+      (FullPartName "SOURCE CURRENT.Normal")
+      (LibraryName "C:\ORCAD\ORCAD_10.5\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    ("DIODE BREAKDOWN"
+      (FullPartName "DIODE BREAKDOWN.Normal")
+      (LibraryName "C:\ORCAD\ORCAD_10.5\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    ("DIODE TVS BI-DIR"
+      (FullPartName "DIODE TVS BI-DIR.Normal")
+      (LibraryName "C:\ORCAD\ORCAD_10.5\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    (DIODE
+      (FullPartName "DIODE.Normal")
+      (LibraryName "C:\ORCAD\ORCAD_10.5\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0")))
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\basedecod-v4.dsn")
+      (Path "Design Resources" ".\basedecod-v4.dsn" "DECOD")
+      (Path "Outputs")
+      (Select "Design Resources" ".\basedecod-v4.dsn" "DECOD"
+         "A/D, D/A, MINIMODULO, EXPANSION"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -4 -23 287 487 67 444"))
+      (Tab 0)))
+  (MPSSessionName "Ricardo")
+  (LastUsedLibraryBrowseDirectory "F:\EQUIPOS\BASE DE DATOS\LIBRERIAS ORCAD"))

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<palette type="normal" valueMin="0.0" valueMax="0.0" version="2.6">
+    <allColors>
+        <color red="255" green="255" blue="255"/>
+        <color red="180" green="210" blue="244"/>
+        <color red="170" green="204" blue="242"/>
+        <color red="160" green="198" blue="241"/>
+        <color red="150" green="192" blue="239"/>
+        <color red="140" green="186" blue="238"/>
+        <color red="131" green="181" blue="236"/>
+        <color red="121" green="175" blue="235"/>
+        <color red="111" green="167" blue="231"/>
+        <color red="99" green="151" blue="221"/>
+        <color red="87" green="136" blue="211"/>
+        <color red="75" green="121" blue="201"/>
+        <color red="62" green="105" blue="190"/>
+        <color red="51" green="90" blue="179"/>
+        <color red="40" green="74" blue="168"/>
+        <color red="29" green="58" blue="157"/>
+        <color red="17" green="42" blue="146"/>
+        <color red="16" green="43" blue="141"/>
+        <color red="19" green="51" blue="138"/>
+        <color red="22" green="59" blue="134"/>
+        <color red="25" green="67" blue="131"/>
+        <color red="30" green="79" blue="129"/>
+        <color red="38" green="95" blue="129"/>
+        <color red="45" green="111" blue="128"/>
+        <color red="53" green="127" blue="128"/>
+        <color red="62" green="142" blue="126"/>
+        <color red="78" green="153" blue="118"/>
+        <color red="94" green="164" blue="110"/>
+        <color red="110" green="175" blue="102"/>
+        <color red="126" green="187" blue="94"/>
+        <color red="145" green="195" blue="83"/>
+        <color red="165" green="203" blue="72"/>
+        <color red="185" green="212" blue="60"/>
+        <color red="205" green="220" blue="49"/>
+        <color red="216" green="221" blue="45"/>
+        <color red="223" green="219" blue="45"/>
+        <color red="230" green="216" blue="44"/>
+        <color red="237" green="213" blue="44"/>
+        <color red="239" green="205" blue="47"/>
+        <color red="235" green="192" blue="56"/>
+        <color red="230" green="179" blue="64"/>
+        <color red="226" green="166" blue="73"/>
+        <color red="222" green="154" blue="80"/>
+        <color red="219" green="146" blue="82"/>
+        <color red="216" green="138" blue="83"/>
+        <color red="213" green="130" blue="85"/>
+        <color red="209" green="121" blue="87"/>
+        <color red="209" green="120" blue="79"/>
+        <color red="208" green="119" blue="70"/>
+        <color red="207" green="118" blue="61"/>
+        <color red="206" green="117" blue="52"/>
+        <color red="204" green="113" blue="45"/>
+        <color red="201" green="109" blue="39"/>
+        <color red="198" green="105" blue="33"/>
+        <color red="196" green="101" blue="27"/>
+        <color red="191" green="93" blue="23"/>
+        <color red="185" green="82" blue="24"/>
+        <color red="179" green="70" blue="24"/>
+        <color red="172" green="59" blue="25"/>
+        <color red="165" green="48" blue="25"/>
+        <color red="156" green="36" blue="19"/>
+        <color red="147" green="24" blue="13"/>
+        <color red="138" green="12" blue="7"/>
+        <color red="129" green="1" blue="1"/>
+    </allColors>
+    <allMinColors>
+        <color red="0" green="0" blue="0"/>
+    </allMinColors>
+    <allMaxColors>
+        <color red="255" green="255" blue="255"/>
+    </allMaxColors>
+</palette>

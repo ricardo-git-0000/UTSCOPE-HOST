@@ -1,0 +1,240 @@
+(ExpressProject "BASEDECOD"
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (NoModify)
+    (File ".\basedecod.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (ANNOTATE_Scope "0")
+    (ANNOTATE_Mode "1")
+    (ANNOTATE_Action "0")
+    (ANNOTATE_Reset_References_to_1 "FALSE")
+    (ANNOTATE_No_Page_Number_Change "FALSE")
+    (ANNOTATE_Property_Combine "{Value}{Source Package}")
+    (DRC_Scope "0")
+    (DRC_Action "0")
+    (DRC_Create_Warnings "FALSE")
+    (DRC_Check_Ports "FALSE")
+    (DRC_Check_Off-Page_Connectors "FALSE")
+    (DRC_Identical_References "TRUE")
+    (DRC_Type_Mismatch "TRUE")
+    (DRC_Report_Ports_and_Off-page_Connectors "FALSE")
+    (DRC_SDT_Compatibility "FALSE")
+    (DRC_Report_Off-grid_Objects "FALSE")
+    (DRC_Check_Unconnected_Wires "FALSE")
+    (DRC_Report_Netnames "FALSE")
+    (DRC_View_Output "FALSE")
+    (DRC_Report_File
+       "C:\Documents and Settings\Carlos\Mis documentos\Orcad\DIFRASCOPE\BASEDECOD.DRC")
+    (Netlist_TAB "5")
+    (LAYOUT_Netlist_File "BASEDECOD.MNL")
+    (LAYOUT_PCB_Footprint "{PCB Footprint}")
+    (LAYOUT_Run_ECO "TRUE")
+    (LAYOUT_Units "0")
+    (DRC_Check_Unconnected_Nets "TRUE")
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (FALSE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (FLDSTUFF_Scope "0")
+    (FLDSTUFF_Action "0")
+    (FLDSTUFF_Report_File ".\basedecod.RPT")
+    (FLDSTUFF_Update_File ".\basedecod.UPD")
+    (FLDSTUFF__Uppercase_Result_Property "FALSE")
+    (FLDSTUFF_Uppercase_Update_Property "FALSE")
+    (FLDSTUFF_Uppercase_Unconditionally "FALSE")
+    (FLDSTUFF_Visibility "0")
+    (FLDSTUFF_inst_or_occurrence "0")
+    (FLDSTUFF_Create_Report_File "FALSE")
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (BOM_Scope "0")
+    (BOM_Mode "0")
+    (BOM_Report_File
+       "C:\Documents and Settings\Laboratorio\Escritorio\DIFRASCOPE.txt")
+    (BOM_Merge_Include "FALSE")
+    (BOM_Property_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_Header "Item\tQuantity\tReference\tPart")
+    (BOM_Include_File
+       "C:\DOCUMENTS AND SETTINGS\LABORATORIO\MIS DOCUMENTOS\DAVID\AT WORK\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\BASEDECOD.INC")
+    (BOM_Include_File_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_One_Part_Per_Line "FALSE")
+    (BOM_View_Output "TRUE"))
+  (Folder "Outputs"
+    (File ".\basedecod.mnl"
+      (Type "LAYOUT Netlist File"))
+    (File "c:\documents and settings\laboratorio\escritorio\difrascope.txt"
+      (Type "Report")))
+  (Folder "Referenced Projects")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\basedecod.dsn")
+      (Path "Design Resources" ".\basedecod.dsn" "DECOD")
+      (Path "Outputs")
+      (Select "Design Resources" ".\basedecod.dsn" "DECOD"
+         "FUENTES DE ALIMENTACIÓN"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 0 561 -4 -30 -3 240 -1 463"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -30 88 1352 116 652")
+        (Scroll "0 0")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "C:\DOCUMENTS AND SETTINGS\LABORATORIO\MIS DOCUMENTOS\DAVID\AT WORK\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V1\ORCAD\BASEDECOD.DSN")
+      (Schematic "DECOD")
+      (Page "A/D, D/A, MINIMODULO, EXPANSION"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -4 -30 110 1374 145 681")
+        (Scroll "0 0")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "C:\DOCUMENTS AND SETTINGS\LABORATORIO\MIS DOCUMENTOS\DAVID\AT WORK\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V1\ORCAD\BASEDECOD.DSN")
+      (Schematic "DECOD")
+      (Page "FUENTES DE ALIMENTACIÓN")))
+  (PartMRUSelector
+    (OFFPAGELEFT-L
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (CON26A
+      (FullPartName "CON26A.Normal")
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    (FDC608PZ
+      (FullPartName "FDC608PZ.Normal")
+      (LibraryName "\\SERVIDOR\LABORATORIO\ORCAD\TRENDS.OLB")
+      (DeviceIndex "0"))
+    (CAP
+      (FullPartName "CAP.Normal")
+      (LibraryName "\\SERVIDOR\LABORATORIO\ORCAD\TRENDS.OLB")
+      (DeviceIndex "0"))
+    (R
+      (FullPartName "R.Normal")
+      (LibraryName "\\SERVIDOR\LABORATORIO\ORCAD\TRENDS.OLB")
+      (DeviceIndex "0"))
+    (TPS73001DBV
+      (FullPartName "TPS73001DBV.Normal")
+      (LibraryName "\\SERVIDOR\LABORATORIO\ORCAD\TRENDS.OLB")
+      (DeviceIndex "0"))
+    (CON5
+      (FullPartName "CON5.Normal")
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    (C
+      (FullPartName "C.Normal")
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    (TPS73018DBV
+      (FullPartName "TPS73018DBV.Normal")
+      (LibraryName "\\SERVIDOR\LABORATORIO\ORCAD\TRENDS.OLB")
+      (DeviceIndex "0"))
+    (CON4
+      (FullPartName "CON4.Normal")
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    (CON3
+      (FullPartName "CON3.Normal")
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    (CON1
+      (FullPartName "CON1.Normal")
+      (LibraryName
+         "C:\ARCHIVOS DE PROGRAMA\ORCAD\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    (CON6
+      (FullPartName "CON6.Normal")
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    ("LDO03C-005W05-SJ "
+      (FullPartName "LDO03C-005W05-SJ .Normal")
+      (LibraryName "\\SERVIDOR\LABORATORIO\ORCAD\TRENDS.OLB")
+      (DeviceIndex "0"))
+    (CON20
+      (FullPartName "CON20.Normal")
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    (VCC_CIRCLE
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (NPNCBE
+      (FullPartName "NPNCBE.Normal")
+      (LibraryName "\\SERVIDOR\LABORATORIO\ORCAD\TRENDS.OLB")
+      (DeviceIndex "0"))
+    (JUMPER
+      (FullPartName "JUMPER.Normal")
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    (LED
+      (FullPartName "LED.Normal")
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    (VCC
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (PTH05000W
+      (FullPartName "PTH05000W.Normal")
+      (LibraryName "\\SERVIDOR\LABORATORIO\ORCAD\TRENDS.OLB")
+      (DeviceIndex "0"))
+    (BNC
+      (FullPartName "BNC.Normal")
+      (LibraryName "\\SERVIDOR\LABORATORIO\ORCAD\TRENDS.OLB")
+      (DeviceIndex "0"))
+    (BNC-EPY
+      (FullPartName "BNC-EPY.Normal")
+      (LibraryName "\\SERVIDOR\LABORATORIO\ORCAD\TRENDS.OLB")
+      (DeviceIndex "0"))
+    (ADG509A
+      (FullPartName "ADG509A.Normal")
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\MUXDECODER.OLB")
+      (DeviceIndex "0"))
+    (LTC2262-14
+      (FullPartName "LTC2262-14.Normal")
+      (LibraryName "\\SERVIDOR\LABORATORIO\ORCAD\TRENDS.OLB")
+      (DeviceIndex "0")))
+  (LastUsedLibraryBrowseDirectory "\\Servidor\laboratorio\ORCAD"))

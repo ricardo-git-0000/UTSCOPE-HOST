@@ -1,0 +1,28 @@
+AutoECO Report
+FILE-A: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\DIFRASCOPE-V4A\ORCAD\DIFRASCOPE-V4A.MAX
+FILE-B: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\DIFRASCOPE-V4A\ORCAD\BASEDECOD-V4A.MNL
+If "*EOF*" immediately follows, no changes were made
+Adding package ZM4736A/CYL_1
+Adding package ZM4736A/CYL_2
+Deleting D52.1 from net GND
+Deleting D53.1 from net GND
+Adding D53.2 to net GND
+Adding D52.2 to net GND
+Deleting D52.2 from net SINC
+Adding D52.1 to net SINC
+Deleting D53.2 from net TRGX+
+Adding D53.1 to net TRGX+
+Adding J6.16 to net N2600599
+Adding J6.15 to net N2600548
+Adding J94.78 to net PROGRAM
+Adding J94.107 to net IO-2-18-CLK0
+Adding J94.108 to net IO-2-19-CLK1
+Adding J94.109 to net IO-2-20-CLKP
+Adding J94.110 to net IO-2-21-CLKN
+Adding J94.7 to net MDF1
+Adding J94.8 to net MDF2
+Adding J94.9 to net MDF3
+Adding J94.10 to net MDF4
+Adding J94.14 to net MDF5
+*EOF*
+No errors found

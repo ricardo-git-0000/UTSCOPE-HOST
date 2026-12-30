@@ -1,0 +1,67 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\alog_v2a.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (DRC_Scope "0")
+    (DRC_Action "0")
+    (DRC_Create_Warnings "FALSE")
+    (DRC_Check_Ports "FALSE")
+    (DRC_Check_Off-Page_Connectors "FALSE")
+    (DRC_Identical_References "TRUE")
+    (DRC_Type_Mismatch "TRUE")
+    (DRC_Report_Ports_and_Off-page_Connectors "FALSE")
+    (DRC_SDT_Compatibility "FALSE")
+    (DRC_Report_Off-grid_Objects "FALSE")
+    (DRC_Check_Unconnected_Wires "FALSE")
+    (DRC_Report_Netnames "FALSE")
+    (DRC_View_Output "FALSE")
+    (DRC_Report_File "H:\MisDocumentos\DocumentosW2K\Orcad\ALOG\ALOG_V2A.DRC")
+    (Netlist_TAB "5")
+    (LAYOUT_Netlist_File "ALOG_V2A.MNL")
+    (LAYOUT_PCB_Footprint "{PCB Footprint}")
+    (LAYOUT_Run_ECO "TRUE")
+    (LAYOUT_Units "0")
+    (NoModify)
+    (TRUE)
+    (DRC_Check_Unconnected_Nets "TRUE")
+    (TRUE)
+    ( "TRUE"))
+  (Folder "Outputs"
+    (File ".\alog_v2a.drc"
+      (Type "Report"))
+    (File ".\alog_v2a.mnl"
+      (Type "Report")))
+  (Folder "Referenced Projects")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "H:\MisDocumentos\DocumentosW2K\Orcad\ALOG\alog_v2a.dsn")
+      (Path "Design Resources"
+         "H:\MisDocumentos\DocumentosW2K\Orcad\ALOG\alog_v2a.dsn" "SCHEMATIC1")
+      (Path "Outputs")
+      (Select "Design Resources"
+         "H:\MisDocumentos\DocumentosW2K\Orcad\ALOG\alog_v2a.dsn" "SCHEMATIC1"
+         "PAGE1"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -30 0 200 0 399"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -30 44 1104 58 660")
+        (Scroll "0 0")
+        (Zoom "117")
+        (Occurrence "/"))
+      (Path "H:\MISDOCUMENTOS\DOCUMENTOSW2K\ORCAD\ALOG\ALOG_V2A.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1")))
+  (PartMRUSelector))

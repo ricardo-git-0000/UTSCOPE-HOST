@@ -1,0 +1,5 @@
+TCP_Port=55902
+UDP_Port=50460 
+
+TCP_Port=5001
+UDP_Port=6008

@@ -1,0 +1,359 @@
+***********************************************************************
+*                                                                     *
+* INSERTION LIST REPORT                                               *
+*                                                                     *
+* C:\DOCUMENTS AND SETTINGS\DAVID\ESCRITORIO\ORCAD\DIFRASCOPE-V3.MAX  *
+* Thu Nov 22 16:12:40 2012                                            *
+*                                                                     *
+***********************************************************************
+
+REF DES    VALUE            FOOTPRINT                      XCOORD       YCOORD       ROTATION BOARDSIDE    
+-----------------------------------------------------------------------------------------------------------
+565                         LOGO DASEL                      3197.00 m    -427.00 m   0        <undefined>               
+566                         COPYRIGHT                       3425.00 m    -379.00 m   0        <undefined>               
+C1         100N             SM/C_0603                       1826.00 m    -728.00 m   180      TOP                       
+C2         100NF            SM/C_0603                       1754.00 m    -351.00 m   180      TOP                       
+C3         100NF            SM/C_0603                       1698.00 m    -48.00 m    270      TOP                       
+C4         100NF            SM/C_0603                       1754.00 m    -277.00 m   180      TOP                       
+C5         100NF            SM/C_0603                       2194.00 m    -290.00 m   180      TOP                       
+C6         4.7NF            SM/C_0603                       1986.00 m    -423.00 m   0        TOP                       
+C7         4.7NF            SM/C_0603                       1862.00 m    -425.00 m   0        TOP                       
+C8         100NF            SM/C_0603                       2191.00 m    -33.00 m    0        TOP                       
+C9         100N             SM/C_0603                       1745.00 m    -476.00 m   90       TOP                       
+C10        100N             SM/C_0603                       2147.00 m    -1306.00 m  90       TOP                       
+C11        100N             SM/C_0603                       2146.00 m    -1002.00 m  90       TOP                       
+C12        4.7NF            SM/C_0603                       417.00 m     -767.00 m   180      TOP                       
+C13        33N/630V         SM/C_1812                       571.00 m     -295.00 m   90       TOP                       
+C14        33N/630V         SM/C_1812                       1293.00 m    -371.00 m   0        TOP                       
+C15        100N             SM/C_0603                       844.00 m     -758.00 m   180      TOP                       
+C16        4.7NF            SM/C_0603                       440.00 m     -1674.00 m  180      TOP                       
+C17        33N/630V         SM/C_1812                       568.00 m     -1141.00 m  90       TOP                       
+C18        33N/630V         SM/C_1812                       1284.00 m    -1281.00 m  0        TOP                       
+C19        100N             SM/C_0603                       864.00 m     -1671.00 m  180      TOP                       
+C20        4.7NF            SM/C_0603                       420.00 m     -2586.00 m  180      TOP                       
+C21        33N/630V         SM/C_1812                       576.00 m     -2071.00 m  90       TOP                       
+C22        33N/630V         SM/C_1812                       1286.00 m    -2171.00 m  0        TOP                       
+C23        100N             SM/C_0603                       889.00 m     -2573.00 m  180      TOP                       
+C24        100N             SM/C_0603                       2237.00 m    -398.00 m   90       TOP                       
+C26        4.7NF            SM/C_0603                       444.00 m     -3516.00 m  180      TOP                       
+C27        33N/630V         SM/C_1812                       573.00 m     -2981.00 m  90       TOP                       
+C29        33N/630V         SM/C_1812                       1283.00 m    -3086.00 m  0        TOP                       
+C30        100N             SM/C_0603                       886.00 m     -3500.00 m  180      TOP                       
+C31        33N/630V         SM/C_1812                       1268.00 m    -27.00 m    0        TOP                       
+C32        33N/630V         SM/C_1812                       1204.00 m    -941.00 m   0        TOP                       
+C33        33N/630V         SM/C_1812                       1184.00 m    -1831.00 m  0        TOP                       
+C34        33N/630V         SM/C_1812                       1184.00 m    -2741.00 m  0        TOP                       
+C35        100U/6.3V        TANTALO_SMD_CASE_C_REV1         2252.00 m    -2622.75 m  270      TOP                       
+C36        10UF 6.3V        TANTALO_SMD_CASE_B              1727.50 m    -2521.00 m  180      TOP                       
+C37        0,47UF, CER      SM/C_0805_REV1                  2117.00 m    -2761.00 m  270      TOP                       
+C38        0,47UF, CER      SM/C_0805_REV1                  2123.00 m    -2591.00 m  270      TOP                       
+C39        15U/16V          TANTALO_SMD_CASE_B              1694.00 m    -2774.50 m  270      TOP                       
+C40        220N             SM/C_0603                       4930.00 m    -3412.00 m  0        TOP                       
+C41        220N             SM/C_0603                       3769.00 m    -3269.00 m  180      TOP                       
+C42        4.7UF 450V       CAP-ELECTRO-SMD-CASE_D12.5_R..  1748.00 m    -3236.00 m  270      TOP                       
+C43        4.7U             TANTALO_SMD_CASE_A              4260.50 m    -3535.00 m  180      TOP                       
+C44        220P             SM/C_0603                       4767.00 m    -3513.00 m  0        TOP                       
+C45        470PF            SM/C_0603                       4761.00 m    -3422.00 m  0        TOP                       
+C46        1000U/6.3V       CAPPOL_REV1                     4229.00 m    -3396.00 m  0        TOP                       
+C50        100N             SM/C_0603                       2145.00 m    -1605.00 m  90       TOP                       
+C51        100NF            SM/C_0603                       2119.00 m    -2385.00 m  0        TOP                       
+C52        100NF            SM/C_0603                       1952.00 m    -2088.00 m  90       TOP                       
+C53        150pF            SM/C_0402                       2156.00 m    -378.00 m   90       TOP                       
+C54        100N             SM/C_0402                       2541.00 m    -850.00 m   270      TOP                       
+C55        2.2 UF/CER       SM/C_0603                       2476.00 m    -863.00 m   270      TOP                       
+C56        100N             SM/C_0402                       2448.00 m    -774.00 m   180      TOP                       
+C57        100N             SM/C_0402                       2468.00 m    -973.00 m   270      TOP                       
+C58        100N             SM/C_0402                       2552.00 m    -631.00 m   90       TOP                       
+C59        100N             SM/C_0402                       2533.00 m    -975.00 m   270      TOP                       
+C60        1UF/CER          SM/C_0603                       2615.00 m    -618.00 m   90       TOP                       
+C61        100NF            SM/C_0603                       2681.00 m    -170.00 m   180      TOP                       
+C62        68PF             SM/C_0603                       2533.00 m    -741.00 m   270      TOP                       
+C63        100NF            SM/C_0603                       2483.00 m    -173.00 m   0        TOP                       
+C64        100N             SM/C_0402                       2682.00 m    -631.00 m   90       TOP                       
+C65        100N             SM/C_0402                       2912.00 m    -827.00 m   0        TOP                       
+C66        100N             SM/C_0402                       2643.00 m    -1026.00 m  270      TOP                       
+C67        100N             SM/C_0402                       2588.00 m    -1026.00 m  270      TOP                       
+C68        10NF             SM/C_0402                       2278.00 m    -900.00 m   90       TOP                       
+C69        100NF            SM/C_0402                       2390.00 m    -835.00 m   180      TOP                       
+C72        2.2UF/10V        TANTALO_SMD_CASE_A_REV2         2418.50 m    -1063.00 m  180      TOP                       
+C73        470UF            TANTALO_SMD_CASE_C              4037.00 m    -2241.25 m  180      TOP                       
+C76        470UF            TANTALO_SMD_CASE_C              3553.00 m    -2062.25 m  90       TOP                       
+C77        470UF/6.3V       TANTALO_SMD_CASE_C              4576.25 m    -574.00 m   180      TOP                       
+C78        1UF/6.3V         SM/C_0603                       4632.00 m    -914.00 m   180      TOP                       
+C79        470UF/6.3V       TANTALO_SMD_CASE_C              5341.75 m    -956.00 m   0        BOTTOM                    
+C80        1UF/6.3V         SM/C_0603                       5421.00 m    -913.00 m   180      TOP                       
+C81        470UF/6.3V       TANTALO_SMD_CASE_C              4632.75 m    -1573.00 m  0        BOTTOM                    
+C82        1UF/6.3V         SM/C_0603                       4723.00 m    -1605.00 m  180      TOP                       
+C85        470UF            TANTALO_SMD_CASE_C              4033.00 m    -2716.25 m  180      TOP                       
+C86        470UF/6.3V       TANTALO_SMD_CASE_C              5325.75 m    -1578.00 m  0        BOTTOM                    
+C87        1UF/6.3V         SM/C_0603                       5419.00 m    -1608.00 m  180      TOP                       
+C88        100NF            SM/C_0402                       2930.00 m    -1401.00 m  180      TOP                       
+C89        10NF             SM/C_0402                       2752.00 m    -1267.00 m  180      TOP                       
+C90        2.2UF/10V        TANTALO_SMD_CASE_A_REV3         2641.50 m    -1334.00 m  180      TOP                       
+C91        1UF              SM/C_0402                       2618.00 m    -2746.00 m  180      TOP                       
+C92        2.2UF            SM/C_0402                       2619.00 m    -2803.00 m  180      TOP                       
+C93        10NF             SM/C_0402                       2768.00 m    -2587.00 m  270      TOP                       
+C94        10UF             SM/C_0402                       2579.00 m    -2583.00 m  270      TOP                       
+C95        2.2UF            TANTALO_SMD_CASE_A_REV4         2754.50 m    -2492.00 m  0        TOP                       
+D1         BZX284C15 (15V)  BZX585-C15                      1194.00 m    -201.50 m   270      TOP                       
+D5         MURS160T         MURS160                         636.00 m     -58.00 m    0        TOP                       
+D6         BZX284C15 (15V)  BZX585-C15_REV1                 1077.50 m    -533.00 m   180      TOP                       
+D7         BZX284C15 (15V)  BZX585-C15_REV2                 1189.00 m    -1116.50 m  270      TOP                       
+D11        MURS160T         MURS160                         634.00 m     -911.00 m   0        TOP                       
+D12        BZX284C15 (15V)  BZX585-C15_REV3                 1065.50 m    -1421.00 m  180      TOP                       
+D13        BZX284C15 (15V)  BZX585-C15_REV4                 1214.00 m    -2011.50 m  270      TOP                       
+D17        MURS160T         MURS160                         654.00 m     -1831.00 m  0        TOP                       
+D18        BZX284C15 (15V)  BZX585-C15_REV5                 1049.50 m    -2331.00 m  180      TOP                       
+D19        BZX284C15 (15V)  BZX585-C15_REV6                 1193.00 m    -2921.50 m  270      TOP                       
+D23        MURS160T         MURS160                         654.00 m     -2741.00 m  0        TOP                       
+D24        BZX284C15 (15V)  BZX585-C15_REV7                 1042.50 m    -3259.00 m  180      TOP                       
+D25        5.1V             DIODE-Z-1206                    1955.25 m    -2572.75 m  180      TOP                       
+D26        MURS160T         MURS160                         2300.00 m    -3322.00 m  180      TOP                       
+D27        MURS160T         MURS160                         2301.00 m    -3492.00 m  0        TOP                       
+D28        MURS160T         MURS160                         2307.00 m    -3150.00 m  180      TOP                       
+D29        MURS160T         MURS160                         2314.00 m    -2977.00 m  0        TOP                       
+D30        MMSZ2V7          SM/D_1206_21                    1905.00 m    -835.50 m   180      TOP                       
+D36        BAV99S           SOT363_REV7                     418.30 m     -120.58 m   270      TOP                       
+D37        BAV99S           SOT363_REV8                     418.32 m     -5.60 m     90       TOP                       
+D38        BAV99S           SOT363_REV6                     409.30 m     -1001.58 m  270      TOP                       
+D39        BAV99S           SOT363_REV6                     409.70 m     -887.42 m   90       TOP                       
+D40        BAV99S           SOT363_REV9                     426.58 m     -1919.68 m  270      TOP                       
+D41        BAV99S           SOT363_REV9                     426.42 m     -1805.32 m  90       TOP                       
+D42        BAV99S           SOT363_REV10                    412.30 m     -2715.58 m  270      TOP                       
+D43        BAV99S           SOT363_REV10                    413.70 m     -2832.42 m  90       TOP                       
+D44        BAV99S           SOT363_REV7                     419.30 m     -349.58 m   270      TOP                       
+D45        BAV99S           SOT363_REV7                     418.70 m     -235.42 m   90       TOP                       
+D46        BAV99S           SOT363_REV6                     411.30 m     -1230.58 m  270      TOP                       
+D47        BAV99S           SOT363_REV6                     411.42 m     -1116.32 m  90       TOP                       
+D48        BAV99S           SOT363_REV9                     420.30 m     -2148.58 m  270      TOP                       
+D49        BAV99S           SOT363_REV9                     426.70 m     -2034.42 m  90       TOP                       
+D50        BAV99S           SOT363_REV10                    412.60 m     -2945.70 m  90       TOP                       
+D51        BAV99S           SOT363_REV10                    412.30 m     -3060.58 m  270      TOP                       
+D52        MMSZ3V6T1G       SMC0805                         5053.00 m    -456.00 m   90       TOP                       
+D53        MMSZ3V6T1G       SMC0805                         5058.00 m    -156.00 m   270      TOP                       
+D54        4V7 (ZENER)      SM/D_1206_21                    4630.00 m    -2869.50 m  90       TOP                       
+D57        LED              LED_SMC0805                     3074.00 m    -2581.00 m  90       TOP                       
+D58        LED              LED_SMC0805                     4273.00 m    -1934.00 m  180      TOP                       
+D59        LED              LED_SMC0805                     3868.00 m    -2057.00 m  90       TOP                       
+D60        LED              LED_SMC0805                     4692.00 m    -319.00 m   0        TOP                       
+D62        LED              LED_SMC0805_REV1                3918.00 m    -2403.00 m  270      TOP                       
+D63        LM4041 (2V5)     SM/SOT23_123_REV4               1946.00 m    -2246.50 m  0        TOP                       
+D64        5.1V             DIODE-Z-1206                    2782.00 m    -2857.00 m  180      TOP                       
+F1         FUSE 0.5A        SMC_1210                        5496.50 m    -2970.00 m  270      TOP                       
+H-1                         HOLE_M3                         -356.00 m    0.00 m      0        TOP                       
+H-2                         HOLE_M3_REV1                    -356.00 m    -3520.00 m  0        TOP                       
+H-3                         HOLE_M3                         4653.00 m    0.00 m      0        TOP                       
+H-4                         HOLE_M3                         3228.00 m    -2551.00 m  0        TOP                       
+J1         CON2             SIP/TM/L.200/2                  0.00 m       -591.00 m   90       TOP                       
+J2         BNC              LEMO-EPL-00-250                 -326.00 m    -831.00 m   90       TOP                       
+J3         CON1             TPPEQUE-MINI                    4150.00 m    -209.00 m   90       TOP                       
+J4         CON1             TPPEQUE-MINI                    4101.00 m    -264.00 m   0        TOP                       
+J5         CON1             TPPEQUE-MINI                    2312.00 m    -625.00 m   90       TOP                       
+J6         CON20            BLKCON.100/VH/TM2OE/W.200/20    2762.00 m    -2341.00 m  90       TOP                       
+J7         CON2             SIP/TM/L.200/2                  0.00 m       -1491.00 m  90       TOP                       
+J8         BNC              LEMO-EPL-00-250                 -326.00 m    -1571.00 m  90       TOP                       
+J10        CON6             BLKCON.100/VH/TM1SQ/W.100/6     5406.00 m    -1927.00 m  180      TOP                       
+J100       BNC              LEMO-EPL-00-250                 5400.00 m    -123.00 m   270      TOP                       
+J101       CON26A           BLKCON.100/VH/TM2OE/W.200/26    4302.00 m    -18.00 m    180      TOP                       
+J13        CON2             SIP/TM/L.200/2                  0.00 m       -2391.00 m  90       TOP                       
+J15        BNC              LEMO-EPL-00-250                 -326.00 m    -2311.00 m  90       TOP                       
+J17        CON2             SIP/TM/L.200/2                  0.00 m       -3291.00 m  90       TOP                       
+J19        BNC              LEMO-EPL-00-250                 -326.00 m    -3051.00 m  90       TOP                       
+J21        CON1             TPPEQUE-MINI                    2313.00 m    -487.00 m   90       TOP                       
+J23        CON1             TPPEQUE-MINI_REV4               4050.00 m    -347.00 m   90       TOP                       
+J25        CON1             TPPEQUE-MINI                    4002.00 m    -420.00 m   90       TOP                       
+J26        CON1             TPPEQUE-MINI                    3947.00 m    -420.00 m   90       TOP                       
+J27        CON1             TPPEQUE-MINI                    2787.00 m    -499.00 m   0        TOP                       
+J28        CON1             TPPEQUE-MINI                    3653.00 m    -478.00 m   90       TOP                       
+J29        CON1             TPPEQUE-MINI_REV3               2390.00 m    -2000.00 m  90       TOP                       
+J30        CON1             TPPEQUE-MINI                    3748.00 m    -475.00 m   90       TOP                       
+J31        CON1             TPPEQUE-MINI                    3802.00 m    -434.00 m   90       TOP                       
+J32        BNC              LEMO-EPL-00-250                 -326.00 m    -461.00 m   90       TOP                       
+J33        BNC              LEMO-EPL-00-250                 -326.00 m    -1201.00 m  90       TOP                       
+J34        CON1             CON1                            1500.00 m    -1911.00 m  0        TOP                       
+J35        CON1             CON1                            0.00 m       -3491.00 m  0        TOP                       
+J36        CON1             CON1                            0.00 m       0.00 m      0        TOP                       
+J37        BNC              LEMO-EPL-00-250                 -326.00 m    -1941.00 m  90       TOP                       
+J38        CON2             SIP/TM/L.200/2                  1500.00 m    -91.00 m    90       TOP                       
+J39        CON2             SIP/TM/L.200/2                  1500.00 m    -2685.00 m  270      TOP                       
+J40        BNC              LEMO-EPL-00-250                 -326.00 m    -2681.00 m  90       TOP                       
+J41        CON1             TPPEQUE-MINI_REV1               2676.00 m    -544.00 m   90       TOP                       
+J42        CON1             TPPEQUE-MINI                    4529.00 m    -2927.00 m  270      TOP                       
+J43        CON1             TPPEQUE-MINI_REV5               4532.00 m    -2837.00 m  270      TOP                       
+J44        CON1             TPPEQUE-MINI_REV5               5085.00 m    -3225.00 m  270      TOP                       
+J45        CON1             TPPEQUE-MINI_REV5               5085.00 m    -3175.00 m  270      TOP                       
+J50        CON3             BLKCON.100/VH/TM1SQS/W.100/5    1500.00 m    -906.00 m   90       TOP                       
+J51        CON3             BLKCON.100/VH/TM1SQS/W.100/5    1500.00 m    -1646.00 m  90       TOP                       
+J52        CON3             BLKCON.100/VH/TM1SQS/W.100/5    1500.00 m    -2424.00 m  90       TOP                       
+J53        CON3             BLKCON.100/VH/TM1SQ/W.100/5     1500.00 m    -3294.00 m  90       TOP                       
+J94        MINIMODULO VIR.. MINIMODULO VIRTEX-4 FX12        4255.53 m    -1274.50 m  270      TOP                       
+J97        POWER-JACK-2,5MM POWER-JACK-5MM                  5392.00 m    -3752.00 m  90       TOP                       
+J99        BNC              LEMO-EPL-00-250                 5399.00 m    -487.00 m   270      TOP                       
+JP1        HEADER 5X2       LEMO-EPG.0B.307.HLN             5007.00 m    -2764.00 m  0        TOP                       
+JP3        HEADER 11        LEMO-EPG.0B.307.HLN             5007.00 m    -2273.00 m  0        TOP                       
+L1         BEAD             SMC0805                         4969.00 m    -3497.00 m  0        TOP                       
+L2         BEAD             SMC0805                         3255.00 m    -2890.00 m  0        TOP                       
+L5         300 NH           SMC_1210                        2647.00 m    -402.50 m   270      TOP                       
+L6         300NH            SMC_1210                        2499.00 m    -403.50 m   270      TOP                       
+Q1         BSP135           SM/SOT223_1234                  204.00 m     -129.00 m   0        TOP                       
+Q2         BSP135           SM/SOT223_1234                  204.00 m     -593.00 m   180      TOP                       
+Q3         IRFR9310         TO252AA/DPAK                    934.00 m     -303.50 m   180      TOP                       
+Q4         IRFR420          TO252AA/DPAK                    774.00 m     -583.50 m   180      TOP                       
+Q5         BSP135           SM/SOT223_1234                  204.00 m     -1019.00 m  0        TOP                       
+Q6         BSP135           SM/SOT223_1234                  204.00 m     -1473.00 m  180      TOP                       
+Q7         IRFR9310         TO252AA/DPAK                    928.00 m     -1213.50 m  180      TOP                       
+Q8         IRFR420          TO252AA/DPAK                    769.00 m     -1493.50 m  180      TOP                       
+Q9         BSP135           SM/SOT223_1234                  214.00 m     -1929.00 m  0        TOP                       
+Q10        BSP135           SM/SOT223_1234                  214.00 m     -2383.00 m  180      TOP                       
+Q11        IRFR9310         TO252AA/DPAK                    936.00 m     -2123.50 m  180      TOP                       
+Q12        IRFR420          TO252AA/DPAK                    742.00 m     -2400.50 m  180      TOP                       
+Q13        BSP135           SM/SOT223_1234                  204.00 m     -2839.00 m  0        TOP                       
+Q14        BSP135           SM/SOT223_1234                  204.00 m     -3323.00 m  180      TOP                       
+Q15        IRFR9310         TO252AA/DPAK                    933.00 m     -3033.50 m  180      TOP                       
+Q16        IRFR420          TO252AA/DPAK                    728.00 m     -3323.50 m  180      TOP                       
+Q17        IRLL2705         SM/SOT223_1234                  3767.00 m    -3035.00 m  90       TOP                       
+Q18        IRLL2705         SM/SOT223_1234                  3767.00 m    -3461.00 m  90       TOP                       
+Q19        FDV301N          SM/SOT23_123_REV1               1479.50 m    -1041.00 m  90       TOP                       
+Q20        FDV301N          SM/SOT23_123_REV1               1478.50 m    -1780.00 m  90       TOP                       
+Q21        FDV301N          SM/SOT23_123_REV1               1448.50 m    -2554.00 m  90       TOP                       
+Q22        FDV301N          SM/SOT23_123_REV1               1452.50 m    -3424.00 m  90       TOP                       
+Q24        NPNCBE           SM/SOT23_123_REV2               3742.50 m    -2043.00 m  270      TOP                       
+Q25        NPNCBE           SM/SOT23_123_REV1               4827.00 m    -576.50 m   0        TOP                       
+Q26        BC847C           SM/SOT23_123_REV3               4112.00 m    -1982.50 m  0        TOP                       
+Q27        BC847C           SM/SOT23_123_REV3               4074.50 m    -2485.00 m  0        TOP                       
+R1         470              SM/R_0603                       1957.00 m    -725.00 m   0        TOP                       
+R2         3K3              SMC0805                         1775.00 m    -71.00 m    90       TOP                       
+R3         27               SMC0805                         1919.00 m    48.00 m     0        TOP                       
+R4         27               SMC0805                         2086.00 m    48.00 m     0        TOP                       
+R5         3K               SMC0805                         2173.00 m    -169.00 m   90       TOP                       
+R6         6K8              SMC0805                         1733.00 m    -198.00 m   180      TOP                       
+R7         33K              SMC1206_REV1                    1048.00 m    -46.00 m    90       TOP                       
+R8         27K              SMC0805                         1305.00 m    -204.00 m   270      TOP                       
+R9         100R             SMC0805                         202.00 m     -361.00 m   180      TOP                       
+R10        10K              SMC0805                         1355.00 m    -679.00 m   270      TOP                       
+R11        33K              SMC1206_REV1                    947.00 m     -48.00 m    270      TOP                       
+R12        10K              SMC0805                         1286.00 m    -543.00 m   0        TOP                       
+R13        1K2              SM/C_1206                       413.00 m     -558.00 m   90       TOP                       
+R14        33K              SMC1206_REV1                    1004.00 m    -956.00 m   90       TOP                       
+R15        27K              SMC0805                         1304.00 m    -1113.00 m  270      TOP                       
+R16        100R             SMC0805                         202.00 m     -1241.00 m  180      TOP                       
+R17        10K              SMC0805                         1363.00 m    -1569.00 m  270      TOP                       
+R18        33K              SMC1206_REV1                    894.00 m     -956.00 m   270      TOP                       
+R19        10K              SMC0805                         1276.00 m    -1421.00 m  0        TOP                       
+R20        1K2              SM/C_1206                       412.00 m     -1459.00 m  90       TOP                       
+R21        33K              SMC1206_REV1                    974.00 m     -1871.00 m  90       TOP                       
+R22        27K              SMC0805                         1334.00 m    -2003.00 m  270      TOP                       
+R23        100R             SMC0805                         222.00 m     -2161.00 m  180      TOP                       
+R24        10K              SMC0805                         1327.00 m    -2478.00 m  270      TOP                       
+R25        33K              SMC1206_REV1                    864.00 m     -1871.00 m  270      TOP                       
+R26        10K              SMC0805                         1245.00 m    -2325.00 m  0        TOP                       
+R27        1K2              SM/C_1206                       407.00 m     -2373.00 m  90       TOP                       
+R28        33K              SMC1206_REV1                    984.00 m     -2782.00 m  90       TOP                       
+R29        27K              SMC0805                         1318.00 m    -2918.00 m  270      TOP                       
+R30        100R             SMC0805                         202.00 m     -3071.00 m  180      TOP                       
+R31        10K              SMC0805                         1318.00 m    -3416.00 m  270      TOP                       
+R32        33K              SMC1206_REV1                    864.00 m     -2782.00 m  270      TOP                       
+R33        10K              SMC0805                         1251.00 m    -3266.00 m  0        TOP                       
+R34        1K2              SM/C_1206                       394.00 m     -3324.00 m  90       TOP                       
+R35        33               SM/R_0805_REV1                  1920.00 m    -2480.00 m  0        TOP                       
+R36        51               SM/R_0603                       2060.00 m    -754.00 m   90       TOP                       
+R37        2K7              SM/R_0603                       2083.00 m    -854.00 m   0        TOP                       
+R38        22               SMC1206_REV1                    840.00 m     -50.00 m    270      TOP                       
+R39        22               SMC1206_REV1                    659.00 m     -783.00 m   0        TOP                       
+R40        22               SMC1206_REV1                    679.00 m     -1697.00 m  0        TOP                       
+R41        22               SMC1206_REV1                    674.00 m     -2612.00 m  0        TOP                       
+R42        0R0              SM/C_0603                       5038.00 m    -1614.00 m  0        TOP                       
+R43        20               SM/R_0805_REV2                  2752.00 m    -2768.00 m  180      TOP                       
+R44        665K             SM/C_0603                       2592.00 m    -2496.00 m  0        TOP                       
+R45        30.1K            SM/C_0603                       2514.00 m    -2596.00 m  270      TOP                       
+R52        1K               SMC0805                         4585.00 m    -3189.00 m  90       TOP                       
+R53        510K             SMC1206_REV1                    4435.00 m    -3006.00 m  0        TOP                       
+R54        510K             SMC1206_REV1                    2047.00 m    -2910.00 m  0        TOP                       
+R55        33K              SMC1206_REV1                    4589.00 m    -3323.00 m  180      TOP                       
+R56        2R2              SMC0805                         4502.00 m    -3189.00 m  90       TOP                       
+R57        5K1              SMC0805                         4686.00 m    -3181.00 m  270      TOP                       
+R58        10K              SMC0805                         5050.00 m    -3339.00 m  270      TOP                       
+R59        10K              SMC0805                         4917.00 m    -3296.00 m  0        TOP                       
+R60        2R2              SMC0805                         4032.00 m    -3551.00 m  0        TOP                       
+R61        0R2              SM/R_2010                       4114.50 m    -2994.00 m  180      TOP                       
+R64        27K              SM/R_0603                       1491.00 m    -1149.00 m  180      TOP                       
+R65        27K              SM/R_0603                       1597.00 m    -1845.00 m  270      TOP                       
+R66        27K              SM/R_0603                       1555.00 m    -2564.00 m  90       TOP                       
+R67        27K              SM/R_0603                       1464.00 m    -3530.00 m  180      TOP                       
+R70        470              SM/R_0603                       5164.00 m    -487.00 m   180      TOP                       
+R71        2K7              SM/R_0603                       5546.00 m    -2787.00 m  270      TOP                       
+R72        100R             SM/R_0603                       5494.00 m    -2535.00 m  0        TOP                       
+R73        100R             SM/R_0603                       5469.00 m    -2787.00 m  90       TOP                       
+R74        10K              SM/R_0603                       5163.00 m    -413.00 m   180      TOP                       
+R75        100R             SM/R_0603                       5494.00 m    -2687.00 m  180      TOP                       
+R76        470              SM/R_0603                       5164.00 m    -123.00 m   180      TOP                       
+R77        100R             SM/R_0603                       5545.00 m    -2200.00 m  270      TOP                       
+R78        10K              SM/R_0603                       5164.00 m    -198.00 m   180      TOP                       
+R79        100R             SM/R_0603                       5488.00 m    -2093.00 m  0        TOP                       
+R80        100R             SM/R_0603                       5467.00 m    -2241.00 m  90       TOP                       
+R81        22K              SM/R_0805                       4795.00 m    -2812.00 m  0        TOP                       
+R82        47K              SM/R_0805                       4791.00 m    -2928.00 m  180      TOP                       
+R83        2K7              SM/R_0805                       1969.00 m    -2381.00 m  0        TOP                       
+R84        3K/1%            SM/R_0805                       2307.00 m    -2388.00 m  0        TOP                       
+R85        POT 500          VRES36                          2493.00 m    -2249.25 m  0        TOP                       
+R86        2K/1%            SM/R_0805                       2508.00 m    -2416.00 m  180      TOP                       
+R87        24               SM/C_0603                       2681.00 m    -246.00 m   0        TOP                       
+R88        24               SM/C_0603                       2483.00 m    -250.00 m   180      TOP                       
+R89        200              SM/C_0603                       2582.00 m    -211.00 m   90       TOP                       
+R90        200              SM/C_0603                       2788.00 m    -289.00 m   90       TOP                       
+R92        820              SM/C_0603                       3123.00 m    -2731.00 m  90       TOP                       
+R93        330              SM/C_0603                       4571.00 m    -1933.00 m  0        TOP                       
+R95        475              SM/C_0603                       4430.00 m    -1934.00 m  0        TOP                       
+R96        330              SM/C_0603                       3782.00 m    -2176.00 m  90       TOP                       
+R97        26K1             SM/C_0603                       3767.00 m    -2316.00 m  270      TOP                       
+R98        4K7              SM/C_0603                       3703.00 m    -2175.00 m  90       TOP                       
+R99        470              SM/C_0603                       4762.00 m    -427.00 m   0        TOP                       
+R100       22K              SM/C_0603                       5037.00 m    -616.00 m   180      TOP                       
+R102       ???              SM/C_0603                       4158.00 m    -2363.00 m  180      TOP                       
+R103       330              SM/C_0603                       4023.00 m    -2359.00 m  180      TOP                       
+R104       100R             SM/C_0603                       5494.00 m    -2612.00 m  0        TOP                       
+R105       2K7              SM/C_0603                       5538.00 m    -2378.00 m  270      TOP                       
+R106       100R             SM/C_0603                       5463.00 m    -2378.00 m  90       TOP                       
+R107       22K              SM/C_0603                       4151.00 m    -2105.00 m  180      TOP                       
+R108       22K              SM/C_0603                       3939.00 m    -2524.00 m  0        TOP                       
+R109       10K              SMC0805                         4544.00 m    -2274.00 m  0        BOTTOM                    
+R110       10K              SMC0805                         4626.00 m    -2604.00 m  0        BOTTOM                    
+R111       10K              SMC0805                         4546.00 m    -2357.00 m  0        BOTTOM                    
+R112       10K              SMC0805                         4523.00 m    -2191.00 m  0        BOTTOM                    
+R113       10K              SMC0805                         4572.00 m    -2439.00 m  0        BOTTOM                    
+R114       10K              SMC0805                         4573.00 m    -2521.00 m  0        BOTTOM                    
+R115       10K              SMC0805                         4797.00 m    -2056.00 m  90       BOTTOM                    
+R116       10K              SMC0805                         4916.00 m    -2087.00 m  90       BOTTOM                    
+R117       0R0 1%           SM/R_0402                       2392.00 m    -49.00 m    0        TOP                       
+R118       0R0 1%           SM/R_0402                       2387.00 m    -95.00 m    0        TOP                       
+R119       0R0 1%           SM/R_0402                       2371.00 m    -143.00 m   0        TOP                       
+R120       0R0 1%           SM/R_0402                       4741.00 m    -909.00 m   0        TOP                       
+R121       0R0 1%           SM/R_0402                       4740.00 m    -964.00 m   0        TOP                       
+R122       0R0 1%           SM/R_0402                       4739.00 m    -1018.00 m  0        TOP                       
+R123       0R0 1%           SM/R_0402                       2782.00 m    -20.00 m    0        TOP                       
+R124       0R0 1%           SM/R_0402                       2655.00 m    -34.00 m    270      TOP                       
+R125       0R0 1%           SM/R_0402                       2607.00 m    27.00 m     270      TOP                       
+T1         CTX210603        TRAFO-CTX                       2999.00 m    -3571.00 m  270      TOP                       
+U1         AD8331ARQ        SOG.65M/20/WG8.20/L7.62_REV1    1972.20 m    -191.00 m   0        TOP                       
+U2         ADG708/SO        TSSOP16_REV1                    2062.00 m    -469.00 m   270      TOP                       
+U3         ADG708/SO        TSSOP16_REV3                    2088.00 m    -1246.00 m  270      TOP                       
+U4         ADG708/SO        TSSOP16_REV2                    2089.00 m    -945.00 m   270      TOP                       
+U5         TC4428           SOG.050/8/WG.244/L.200          1146.00 m    -696.00 m   90       TOP                       
+U6         TC4428           SOG.050/8/WG.244/L.200          1156.00 m    -1586.00 m  90       TOP                       
+U7         TC4428           SOG.050/8/WG.244/L.200          1118.00 m    -2495.00 m  90       TOP                       
+U8         TC4428           SOG.050/8/WG.244/L.200          1110.00 m    -3433.00 m  90       TOP                       
+U9         MAX662A          SOG.050/8/WG.244/L.200          1914.00 m    -2732.00 m  90       TOP                       
+U10        XC9C104          SOG.050/8/WG.244/L.200          4890.00 m    -3150.00 m  90       TOP                       
+U11        UCC2808-2        SOG.050/8/WG.275/L.200          4533.00 m    -3478.00 m  90       TOP                       
+U13        ADG736           RM-10                           2161.00 m    -696.00 m   0        TOP                       
+U14        ADG708/SO        TSSOP16_REV4                    2088.00 m    -1543.00 m  270      TOP                       
+U15        TPS73018DBV      SOT23-5                         2372.60 m    -932.25 m   180      TOP                       
+U17        LTC2262-14       LTC2262-14_REV1                 2716.53 m    -826.57 m   0        TOP                       
+U18        AD7801BR         SOG.65M/20/WG8.20/L7.62         2175.80 m    -2140.00 m  180      TOP                       
+U20        ADG709           TSSOP16                         2714.00 m    71.00 m     270      TOP                       
+U24        LDO03C-005W05-.. LDO03C-005W05-SJ                3719.00 m    -2864.00 m  180      TOP                       
+U26        LDO03C-005W05-.. LDO03C-005W05-SJ                4830.00 m    -1986.00 m  270      TOP                       
+U27        LDO03C-005W05-.. LDO03C-005W05-SJ                4831.00 m    -2382.00 m  270      TOP                       
+U28        TPS73018DBV      SOT23-5                         2891.72 m    -1304.43 m  90       TOP                       
+U29        TPS73001DBV      SOT23-6                         2676.40 m    -2624.95 m  0        TOP                       
+U35        FDC608PZ         SSOT-6_REV1                     5125.00 m    -3062.00 m  90       TOP                       

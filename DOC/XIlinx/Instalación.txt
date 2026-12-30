@@ -1,0 +1,70 @@
+1. Instalar Xilinx Platform Studio, Xilinx Platform Studio SDK con todos sus Service Packs
+
+Compilar y generar el .BIT.-
+
+2. En Xilinx Platform Studio cargar el proyecto system.xmp
+3 Genera el .BIT: Hardware->Generate Bitstream
+
+4 En Xilinx Platform Studio SDK cargar el proyecto system.xmp
+
+4.1. Cuando se modifica el HW hay que generar las librarías: Xilinx Tools->Generate Libraries and BSPs
+
+Compilar programa y cargar
+
+5. En Xilinx Platform Studio SDK cargar el proyecto system.xmp
+6. Cargar el .BIT: Device Configuration-->Program FPGA
+7. Ejecutar el programa Run->Run...
+
+Configuración del puerto serie.-
+--------------------------------
+- 9600
+- 8 nits de datos
+- Paridad impar
+- 1 bit de parada
+- Sin control de flujo
+
+En Xilinx Platform Studio: System Assembly View ->xps_uartlite_0
+
+Configuración del Ethernet.-
+----------------------------
+
+---> DISPATCH.C
+
+* Network_Initialize()
+DSC IP:      IP4_ADDR(&ipaddr,  192, 168, 1,   10);
+DSC NETMASK: IP4_ADDR(&netmask, 255, 255, 255, 0);
+DSC GATEWAY: IP4_ADDR(&gw,      192, 168, 1,   1);
+
+---> CLIENT.C
+
+* client_start_application()
+PC IP:       IP4_ADDR(&ipaddr,  192, 168, 1, 12);
+UDP PORT:    u16_t uport = 6005;
+
+---> SERVER.C
+* server_start_application()
+TCP PORT: unsigned tcpip_port = 5001;
+
+Conector JTAG.-
+---------------
+
+IAI
+Pin 1: NEGRO (GND)
+Pin 2: ROJO (VCC)
+Pin 3: AZUL (TMS) - (D/P)
+Pin 4: AMARILLO (TCLK) - (CCLK)
+Pin 5: NARANJA (TDO) / (PROG)
+Pin 6: VERDE (TDI) / (DIN)
+
+DASEL
+Pin 1: NEGRO (GND)
+Pin 2: ROJO (VCC)
+Pin 3: VERDE (TMS) - (D/P)
+Pin 4: AMARILLO (TCLK) - (CCLK)
+Pin 5: AZUL (TDO) / (PROG)
+Pin 6: BLANCO (TDI) / (DIN)
+
+
+* carga de la IP de usuario puenteando pines 17 y 19. Es poner en el pin 17 3,3 V
+
+

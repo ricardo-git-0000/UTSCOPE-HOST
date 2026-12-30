@@ -1,0 +1,37 @@
+Elsie circuit file 712073300
+Untitled
+16/05/2018 12:39:45 
+* Added information:
+ 
+* Family, order, stages, topology, Cauer:
+ 11  3  4  0 
+* Width, center, Fstop normalized:
+ 1000000  1000000  0 
+* Apass, Astop:
+ 0  0 
+* Rsource, Rload, Rratio, Rstandard:
+ 250  1000  1  1 
+* Qind, Qcap:
+ 200  2000 
+* Gj, Hj:
+ 1  0 
+ 2  0 
+ 1  0 
+* Element type, L, Ltolerance, C, Ctolerance
+*            or  R, Rtolerance:
+ 5  .000039  0  5.6E-10  0 
+ 8  .000018  0  1.2E-09  0 
+ 10  330  0 
+ 5  .000039  0  5.6E-10  0 
+* Lin or log, Fstart, Fstop, Fstep or NrIntervals:
+ 2  100000  1E+08  1000 
+* Graph scales:
+-60  0  0  5.956E-06  1.05  2000  10  20 
+* Limits Y/N:
+N
+* Markers Y/N:
+Y
+* Marker frequencies:
+ 1000000  700000  1670000 
+* M-derived zeros Y/N:
+N

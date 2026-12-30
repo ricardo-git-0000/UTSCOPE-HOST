@@ -1,0 +1,16 @@
+Activar cuando patron coincide --> H
+Activar en Magic packet --> H
+Activar PME --> H
+Ahorro de energía con el sistema inactivo --> I
+Configuración Wake on link --> I
+Control d eflujo --> recepción y transmison habilitada
+Descarga de ARP protocolo --> H
+Descarga de NS de protocolo --> H
+Esperar enlace --> Detección Automática
+Moderación de interrupciones --> H
+Paquete Jumbo --> I
+Receive Side Scaling --> H
+reducción de velocidad del enlace para ahorro --> I
+Reducir velocidad al apagar --> H
+Separación entre tramas ajustables --> I
+velocidad de obstrucción de inerrupción --> Adaptación

@@ -1,0 +1,46 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\basedecod-v2.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (NoModify)
+    (Netlist_TAB "5")
+    (LAYOUT_Netlist_File "BASEDECOD-V2.MNL")
+    (LAYOUT_PCB_Footprint "{PCB Footprint}")
+    (TRUE)
+    (LAYOUT_Units "0")
+    (TRUE)
+    (TRUE)
+    (TRUE)
+    (TRUE))
+  (Folder "Outputs"
+    (File ".\basedecod-v2.mnl"
+      (Type "LAYOUT Netlist File")))
+  (Folder "Referenced Projects")
+  (PartMRUSelector)
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Outputs"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 0 557 -4 -23 15 215 7 509"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -30 132 1168 132 754")
+        (Scroll "1047 304")
+        (Zoom "152")
+        (Occurrence "/"))
+      (Path
+         "\\SERVIDOR\DOCUMENTACION TECNICA\TECNOLOGIA\DIFRASCOPE\ELECTRONICA\DIFRASCOPE\DIFRASCOPE-V2\ORCAD\BASEDECOD-V2.DSN")
+      (Schematic "DECOD")
+      (Page "ANALÓGICA EN PLACA BASE (4 CH)")))
+  (MPSSessionName "david"))

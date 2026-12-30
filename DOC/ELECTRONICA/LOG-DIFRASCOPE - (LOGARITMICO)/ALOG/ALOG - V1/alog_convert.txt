@@ -1,0 +1,9 @@
+The conversion of the project was successful.
+
+The new directory structure is as follows:
+
+d:/david/at work/difrascope/log-difrascope - (logaritmico)/alog/alog - v1
+    alog.opj
+    alog.dsn
+d:/david/at work/difrascope/log-difrascope - (logaritmico)/alog/alog - v1/alog-PSpiceFiles
+d:/david/at work/difrascope/log-difrascope - (logaritmico)/alog/alog - v1/alog-PSpiceFiles/SCHEMATIC1

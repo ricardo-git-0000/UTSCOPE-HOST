@@ -1,0 +1,155 @@
+AutoECO Report
+FILE-A: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\DIFRASCOPE-V4.MAX
+FILE-B: E:\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE\DIFRASCOPE-V4\ORCAD\BASEDECOD-V4.MNL
+If "*EOF*" immediately follows, no changes were made
+Adding package DIODE_TVS_BI-DIR
+Adding package SOURCE_CURRENT_1
+Adding package PESD24VS1ULD,315
+Adding component D85
+Adding component D8
+Adding component V2
+Adding component D31
+Adding component D84
+Adding component D86
+Adding component D83
+Adding component D81
+Adding component V1
+Adding component V3
+Adding component D14
+Adding component V4
+Adding component D82
+Adding component D80
+Adding component D79
+Adding component V5
+Adding component D20
+Adding component V7
+Adding component V6
+Net AL1 renamed to ALRM
+Net ALA1 renamed to ALAR
+Net A0 renamed to IO-2-27
+Net A2 renamed to IO-2-29
+Net A3 renamed to IO-2-28
+Net /WR renamed to IO-2-22
+Net /RD renamed to IO-2-25
+Net AUX1 renamed to IO-2-17
+Adding net N4510003
+Net N3378599 renamed to N3378607
+Adding net N4519876
+Adding net N4528849
+Adding net N4534108
+Adding net N3505200
+Net N3505196 renamed to N4548312
+Adding net N3505878
+Net N3505740 renamed to N4559055
+Net N3378683 renamed to N4610269
+Adding net N4624639
+Net N3505212 renamed to N4653896
+Deleting R148.2 from net 3.3V
+Deleting R46.1 from net A+(X)
+Adding D80.2 to net A+(X)
+Adding D65.1 to net A+(X)
+Deleting R175.1 from net A+(Y)
+Adding D83.2 to net A+(Y)
+Adding D70.1 to net A+(Y)
+Deleting D65.1 from net A-(X)
+Adding D80.1 to net A-(X)
+Deleting D70.1 from net A-(Y)
+Adding D83.1 to net A-(Y)
+Deleting R148.1 from net ALRM
+Deleting R157.1 from net ALRM
+Adding U21.11 to net ALRM
+Adding R148.1 to net ALARM
+Adding D86.1 to net ALARM
+Deleting R49.1 from net B+(X)
+Adding D79.2 to net B+(X)
+Adding D66.1 to net B+(X)
+Deleting R159.1 from net B+(Y)
+Adding D84.2 to net B+(Y)
+Adding D69.1 to net B+(Y)
+Deleting D66.1 from net B-(X)
+Adding D79.1 to net B-(X)
+Deleting D69.1 from net B-(Y)
+Adding D84.1 to net B-(Y)
+Deleting D68.1 from net GND
+Adding D82.1 to net GND
+Adding D86.2 to net GND
+Adding D8.1 to net N1367056
+Adding D14.1 to net N2144963
+Adding D20.1 to net N2145781
+Adding D31.1 to net N2145913
+Adding D8.2 to net N2233684
+Adding D14.2 to net N2237627
+Adding D20.2 to net N2239062
+Adding D31.2 to net N2241711
+Deleting D67.2 from net N3378153
+Deleting R94.2 from net N3378153
+Adding V3.1 to net N3378153
+Deleting D68.2 from net N3378453
+Deleting R132.2 from net N3378453
+Adding V4.1 to net N3378453
+Deleting R49.2 from net N3378607
+Deleting D66.2 from net N3378607
+Adding V2.1 to net N3378607
+Deleting U16.1 from net N4610269
+Deleting R46.2 from net N4610269
+Adding V1.2 to net N4610269
+Deleting U19.3 from net N4548312
+Deleting R159.2 from net N4548312
+Adding V6.2 to net N4548312
+Deleting D70.2 from net N4653896
+Deleting R175.2 from net N4653896
+Adding V5.1 to net N4653896
+Deleting U19.5 from net N4559055
+Deleting R164.2 from net N4559055
+Adding V7.2 to net N4559055
+Deleting R132.1 from net TRGX+
+Adding D82.2 to net TRGX+
+Adding D68.1 to net TRGX+
+Adding R148.2 to net VPD
+Deleting R94.1 from net Z+(X)
+Adding D67.1 to net Z+(X)
+Adding D81.2 to net Z+(X)
+Deleting R164.1 from net Z+(Y)
+Adding D71.1 to net Z+(Y)
+Adding D85.2 to net Z+(Y)
+Deleting D67.1 from net Z-(X)
+Adding D81.1 to net Z-(X)
+Deleting D71.1 from net Z-(Y)
+Adding D85.1 to net Z-(Y)
+Adding J6.16 to net N2600599
+Adding J6.15 to net N2600548
+Adding J94.78 to net PROGRAM
+Adding J94.107 to net IO-2-18-CLK0
+Adding J94.108 to net IO-2-19-CLK1
+Adding J94.109 to net IO-2-20-CLKP
+Adding J94.110 to net IO-2-21-CLKN
+Adding V2.2 to net N4510003
+Adding D66.2 to net N4510003
+Adding V3.2 to net N4519876
+Adding D67.2 to net N4519876
+Adding V4.2 to net N4528849
+Adding D68.2 to net N4528849
+Adding V1.1 to net N4534108
+Adding U16.1 to net N4534108
+Adding U19.3 to net N3505200
+Adding V6.1 to net N3505200
+Adding V7.1 to net N3505878
+Adding U19.5 to net N3505878
+Adding V5.2 to net N4624639
+Adding D70.2 to net N4624639
+Adding J94.7 to net MDF1
+Adding J94.8 to net MDF2
+Adding J94.9 to net MDF3
+Adding J94.10 to net MDF4
+Adding J94.14 to net MDF5
+Deleting component R175
+Deleting component R164
+Deleting component R159
+Deleting component R157
+Deleting component R132
+Deleting component R94
+Deleting component R49
+Deleting component R46
+Deleting net N4382567
+*EOF*
+No errors found

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<palette type="normal" valueMin="0.0" valueMax="0.0" version="2.6">
+    <allColors>
+        <color red="0" green="0" blue="0"/>
+        <color red="20" green="34" blue="6"/>
+        <color red="29" green="50" blue="9"/>
+        <color red="37" green="63" blue="11"/>
+        <color red="47" green="79" blue="15"/>
+        <color red="56" green="94" blue="18"/>
+        <color red="63" green="107" blue="20"/>
+        <color red="73" green="121" blue="25"/>
+        <color red="88" green="136" blue="41"/>
+        <color red="109" green="151" blue="67"/>
+        <color red="130" green="165" blue="94"/>
+        <color red="151" green="181" blue="122"/>
+        <color red="167" green="192" blue="142"/>
+        <color red="190" green="208" blue="171"/>
+        <color red="209" green="223" blue="197"/>
+        <color red="255" green="0" blue="0"/>
+    </allColors>
+    <allMinColors>
+        <color red="0" green="0" blue="0"/>
+    </allMinColors>
+    <allMaxColors>
+        <color red="255" green="0" blue="0"/>
+    </allMaxColors>
+</palette>

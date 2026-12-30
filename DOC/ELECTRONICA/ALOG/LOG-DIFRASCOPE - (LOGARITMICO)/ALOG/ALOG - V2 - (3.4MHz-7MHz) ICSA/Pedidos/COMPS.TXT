@@ -1,0 +1,64 @@
+*******************************************************************************************
+*                                                                                         *
+* Component List (Generic)                                                                *
+*                                                                                         *
+* D:\DAVID\AT WORK\DIFRASCOPE\LOG-DIFRASCOPE - (LOGARITMICO)\ALOG\ALOG - V2\ALOG_V2A.MAX  *
+* Tue Jun 06 16:43:43 2017                                                                *
+*                                                                                         *
+*******************************************************************************************
+
+ REF DES    VALUE            PACKAGE          FOOTPRINT                      X LOC      Y LOC      ROTATION
+------------------------------------------------------------------------------------------------------------
+C1         10 U/CER         C                SM/C_0603                       906.25 m   437.50 m  180     
+C2         180P             C                SM/C_0603                       606.25 m   231.25 m  90      
+C3         180P             C                SM/C_0603                       764.67 m   273.52 m  0       
+C4         33P              C                SM/C_0603                       693.75 m   68.75 m   270     
+C5         10N              C                SM/C_0603                       770.92 m   154.77 m  0       
+C6         NO MONTAR        C                SM/C_0603                       927.17 m   79.77 m   0       
+C7         NO MONTAR        C                SM/C_0603                       1020.92 m  317.27 m  0       
+C8         10 U/CER         C                SM/C_0603                       1275.00 m  462.50 m  90      
+C9         180P             C                SM/C_0603                       743.75 m   518.75 m  0       
+C10        180P             C                SM/C_0603                       1025.00 m  518.75 m  0       
+C11        33P              C                SM/C_0603                       868.75 m   518.75 m  0       
+C12        10N              C                SM/C_0603                       1020.92 m  242.27 m  0       
+C13        NO MONTAR        C                SM/C_0603                       1281.25 m  318.75 m  0       
+C14        NO MONTAR        C                SM/C_0603                       1150.00 m  525.00 m  0       
+C15        10U              CAP              SM/C_0603                       800.00 m   81.25 m   0       
+D1         BAV99S           BAV99S_2         SOT363_REV8                     542.87 m   -57.43 m  90      
+D2         BAV99S           BAV99S_2         SOT363_REV8                     456.25 m   87.50 m   270     
+D3         BAV99S           BAV99S_2         SOT363_REV8                     468.75 m   518.75 m  270     
+D4         BAV99S           BAV99S_2         SOT363_REV8                     556.25 m   562.50 m  90      
+J1         MMCX             BNC_0            MMCX-ACODADO                    -12.50 m   31.25 m   0       
+J2         MMCX             BNC_0            MMCX-ACODADO                    -12.50 m   556.25 m  0       
+J3         CON1             CON1             CON1                            1208.42 m  -13.98 m  0       
+J4         CON1             CON1             CON1                            1308.42 m  -13.98 m  0       
+J5         CON1             CON1             CON1                            808.42 m   -13.98 m  0       
+J6         CON1             CON1             CON1                            908.42 m   -13.98 m  0       
+J7         HOLE             CON1             HOLE_M3                         1527.27 m  466.15 m  0       
+J8         HOLE             CON1             HOLE_M3                         1527.27 m  33.12 m   0       
+J10        MMCX             BNC_0            MMCX-ACODADO                    -12.50 m   212.50 m  0       
+J11        MMCX             BNC_0            MMCX-ACODADO                    -12.50 m   387.50 m  0       
+L1         10UH             INDUCTOR         SM/C_0805                       1512.50 m  262.50 m  180     
+L2         15UH             INDUCTOR         SM/C_0805                       606.25 m   68.75 m   90      
+L3         15UH             INDUCTOR         SM/C_0805                       687.50 m   356.25 m  0       
+L4         82UH             INDUCTOR         SM/C_0805                       687.50 m   143.75 m  90      
+L5         10UH             INDUCTOR         SM/C_0805                       1356.25 m  406.25 m  90      
+L6         15UH             INDUCTOR         SM/C_0805                       625.00 m   437.50 m  0       
+L7         15UH             INDUCTOR         SM/C_0805                       981.25 m   437.50 m  0       
+L8         82UH             INDUCTOR         SM/C_0805                       956.25 m   600.00 m  180     
+Q1         DN3545           2N6660           SM/SOT89_123                    225.00 m   112.50 m  180     
+Q2         DN3545           2N6660           SM/SOT89_123                    106.25 m   300.00 m  0       
+Q3         DN3545           2N6660           SM/SOT89_123                    418.75 m   256.25 m  180     
+Q4         DN3545           2N6660           SM/SOT89_123                    293.75 m   443.75 m  0       
+R1         3K               R                SMC0805                         1058.42 m  98.52 m   270     
+R2         4K7              R                SMC0805                         1150.00 m  168.75 m  270     
+R3         3K               R                SMC0805                         1325.00 m  168.75 m  270     
+R4         4K7              R                SMC0805                         1237.50 m  168.75 m  270     
+R5         100              R                SMC0805                         112.50 m   206.25 m  0       
+R6         100R             R                SMC0805                         325.00 m   350.00 m  0       
+R9         10K              R                SMC0805                         493.75 m   150.00 m  90      
+R10        10K              R                SMC0805                         493.75 m   400.00 m  270     
+TP1        T POINT R        T_POINT_R        TPPEQUE-MINI                    1058.42 m  173.52 m  0       
+TP2        T POINT R        T_POINT_R        TPPEQUE-MINI                    1306.25 m  243.75 m  0       
+U1         AD8310           AD8310           MSOP_8_REV1                     883.42 m   154.77 m  0       
+U2         AD8310           AD8310           MSOP_8_REV1                     1139.67 m  248.52 m  0       

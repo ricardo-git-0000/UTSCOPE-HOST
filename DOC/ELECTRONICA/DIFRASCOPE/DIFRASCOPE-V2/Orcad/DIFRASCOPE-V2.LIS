@@ -1,0 +1,35 @@
+AutoECO Report
+FILE-A: C:\DOCUMENTS AND SETTINGS\JOSE\ESCRITORIO\DIFRASCOPE\DIFRASCOPE-V2.MAX
+FILE-B: C:\DOCUMENTS AND SETTINGS\JOSE\ESCRITORIO\DIFRASCOPE\BASEDECOD-V2.MNL
+If "*EOF*" immediately follows, no changes were made
+Deleting J94.39 from net DA8
+Adding J94.40 to net DA8
+Deleting J94.38 from net DA9
+Adding J94.39 to net DA9
+Deleting J94.37 from net DA10
+Adding J94.38 to net DA10
+Deleting J94.36 from net DA11
+Adding J94.37 to net DA11
+Deleting J94.35 from net DA12
+Adding J94.36 to net DA12
+Deleting J94.34 from net DA13
+Adding J94.35 to net DA13
+Deleting J94.40 from net TRANS
+Adding J94.34 to net TRANS
+Adding J6.16 to net N2600599
+Adding J6.15 to net N2600548
+Adding J94.78 to net PROGRAM
+Adding J94.107 to net IO-2-18-CLK0
+Adding J94.108 to net IO-2-19-CLK1
+Adding J94.109 to net IO-2-20-CLKP
+Adding J94.110 to net IO-2-21-CLKN
+Adding J97.4 to net CENTER
+Adding J6.18 to net N2600701
+Adding J94.7 to net MDF1
+Adding J94.8 to net MDF2
+Adding J94.9 to net MDF3
+Adding J94.10 to net MDF4
+Adding JP3.1 to net VPP_F
+Adding J94.14 to net MDF5
+*EOF*
+No errors found

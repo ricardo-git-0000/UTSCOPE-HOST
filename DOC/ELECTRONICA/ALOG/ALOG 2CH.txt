@@ -1,0 +1,112 @@
+---> Canal 2.- 100 MHz FIR: NONE
+
+Entrada: 4 Vpp -10 dB, 10 ciclos
+Pico: 5071 5079 5103 5079 5079 5095 5079 --> 5084
+
+Entrada: 1.30 Vpp -20 dB, 10 ciclos
+Pico: 4095 4087 4103 4095 4095 4087 4103 --> 4095
+
+Entrada: 0.42 Vpp -30 dB, 10 ciclos
+Pico: 3159 3159 3167 3159 3175 3159 3167 --> 3164
+
+Entrada: 0.14 Vpp -40 dB, 10 ciclos
+pico: 2175 2183 2191 2175 2183 2175 2191 --> 2182
+
+Entrada: 0.044 Vpp -50 dB, 10 ciclos
+Pico: 1191 1191 1191 1199 1215 1191 1191 --> 1196
+
+Entrada: ? -60 dB, 10 cilcos
+Pico: 311  311  319  303  295  303  303  --> 306
+
+Entrada: Sin entrada
+Pico: -2648 -2584 -2568 -2560 -2672 -2664 -2592 --> -2613
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---> Canal 1.- 100 MHz FIR: NONE
+
+Entrada: 4 Vpp -10 dB, 10 ciclos
+Pico: 5111 5119 5111 5103 5111 5111 5103 --> 5110
+
+Entrada: 1.32 Vpp -20 dB, 10 ciclos
+Pico: 4143 4151 4143 4167 4151 4143 4143 --> 4149
+
+Entrada: 0.42 Vpp -30 dB, 10 ciclos
+Pico: 3175 3199 3183 3191 3191 3191 3183 --> 3188
+
+Entrada: 0.14 Vpp -40 dB, 10 ciclos
+pico: 2183 2175 2183 2183 2183 2199 2175 --> 2183
+
+Entrada: 0.044 Vpp -50 dB, 10 ciclos
+Pico: 1159 1159 1151 1159 1159 1159 1175 --> 1160
+
+Entrada: ? -60 dB, 10 cilcos
+Pico: 255  247  247  239  239  255  263  --> 249
+
+Entrada: Sin entrada
+Pico: -3664 -3664 -3656 -3672 -3664 -3672 -3672 --> -3666
+
+
+---> Canal 1.- 100 MHz FIR: 0 .. 2 MHz
+
+Entrada: 4 Vpp -10 dB, 10 ciclos
+Pico: 4819 4818 4818 4819 4819 4816 4821 --> 4819
+
+Entrada: 1.32 Vpp -20 dB, 10 ciclos
+Pico: 3859 3860 3861 3860 3861 3860 3858 --> 3860
+
+Entrada: 0.42 Vpp -30 dB, 10 ciclos
+Pico: 2885 2883 2886 2890 2889 2888 2888 --> 2887
+
+Entrada: 0.14 Vpp -40 dB, 10 ciclos
+pico: 1898 1901 1893 1896 1894 1890 1902 --> 1896
+
+Entrada: 0.044 Vpp -50 dB, 10 ciclos
+Pico: 882  890  888  883  880  885  883  --> 884
+
+Entrada: ? -60 dB, 10 cilcos
+Pico: -50  -47  -52  -47  -47  -49  -54  --> -49
+
+Entrada: Sin entrada
+Pico: -3691 -3693 -3691 -3692 -3692 -3693 -3687 --> -3691
+
+

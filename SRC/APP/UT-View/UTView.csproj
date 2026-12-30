@@ -1,0 +1,475 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B1CF8BEC-D0E9-44B1-BFA0-E2A4A0486DAC}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>UTView</RootNamespace>
+    <AssemblyName>UTView</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;_BScan;_CScan;n_LOGARITHMIC;_HISTOGRAM</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE;_BScan;_CScan;n_LOGARITHMIC;_HISTOGRAM</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>APP\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;_BScan;_CScan;n_LOGARITHMIC;_HISTOGRAM;no_OrionUT_1</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>APP\</OutputPath>
+    <DefineConstants>TRACE;_BScan;_CScan;n_LOGARITHMIC;_HISTOGRAM</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>
+    </ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>APP\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;_BScan;_CScan;n_LOGARITHMIC;_HISTOGRAM</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>13.0</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>APP\</OutputPath>
+    <DefineConstants>TRACE;_BScan;_CScan;n_LOGARITHMIC;_HISTOGRAM</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="apiut_csWrapper, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>APP\apiut_csWrapper.dll</HintPath>
+    </Reference>
+    <Reference Include="IPAddressControlLib">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\packages\IPAddressControl.1.2.4446.28646\lib\IPAddressControlLib.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>packages\Microsoft.Bcl.AsyncInterfaces.10.0.8\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Buffers">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\packages\System.Buffers.4.6.1\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.IO.Pipelines">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\packages\System.IO.Pipelines.10.0.8\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\packages\System.Memory.4.6.3\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Messaging" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\packages\System.Numerics.Vectors.4.6.1\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\packages\System.Runtime.CompilerServices.Unsafe.6.1.2\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\packages\System.Text.Encodings.Web.10.0.8\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\packages\System.Text.Json.10.0.8\lib\net462\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Channels">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\packages\System.Threading.Channels.8.0.0\lib\net462\System.Threading.Channels.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>.\packages\System.Threading.Tasks.Extensions.4.6.3\lib\net462\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WeifenLuo.WinFormsUI.Docking">
+      <HintPath>GUI DLL\WeifenLuo.WinFormsUI.Docking.dll</HintPath>
+    </Reference>
+    <Reference Include="WinControl, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>GUI DLL\WinControl.dll</HintPath>
+    </Reference>
+    <Reference Include="WinGraph, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>GUI DLL\WinGraph.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="GUI\CBackgroundWorker.cs" />
+    <Compile Include="GUI\DockPanel_AcqParametersInformation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\DockPanel_ToolWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormAcquisitionInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormAcquisitionInfo.Designer.cs">
+      <DependentUpon>FormAcquisitionInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\FormBase.cs" />
+    <Compile Include="GUI\FormComment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormComment.Designer.cs">
+      <DependentUpon>FormComment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\FormEncoderCalibration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormEncoderCalibration.Designer.cs">
+      <DependentUpon>FormEncoderCalibration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormMain.Designer.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\FormProgress.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormProgress.Designer.cs">
+      <DependentUpon>FormProgress.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\FormScanConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormScanConfig.Designer.cs">
+      <DependentUpon>FormScanConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\FormScanConfig_OrionUT_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormScanConfig_OrionUT_1.Designer.cs">
+      <DependentUpon>FormScanConfig_OrionUT_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\FormScanPlanningConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormScanPlanningConfig.Designer.cs">
+      <DependentUpon>FormScanPlanningConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\FormSWGateScanMeasure.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormSWGateScanMeasure.Designer.cs">
+      <DependentUpon>FormSWGateScanMeasure.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\FormUTConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormUTConfig.designer.cs">
+      <DependentUpon>FormUTConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\FormUTConfig_Acquisition.cs" />
+    <Compile Include="GUI\FormUTConfig_DSP.cs" />
+    <Compile Include="GUI\FormUTConfig_HWGate.cs" />
+    <Compile Include="GUI\FormUTConfig_Probe.cs" />
+    <Compile Include="GUI\FormUTConfig_Pulser.cs" />
+    <Compile Include="GUI\FormUTConfig_Range.cs" />
+    <Compile Include="GUI\FormUTConfig_SWGate.cs" />
+    <Compile Include="GUI\FormUTConfig_TGC.cs" />
+    <Compile Include="GUI\FormVirtualChannels.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormVirtualChannels.designer.cs">
+      <DependentUpon>FormVirtualChannels.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\Form_IncrementalSave.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\Form_IncrementalSave.Designer.cs">
+      <DependentUpon>Form_IncrementalSave.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\FormVersion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FormVersion.Designer.cs">
+      <DependentUpon>FormVersion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\Form_NetConfig.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\Form_NetConfig.Designer.cs">
+      <DependentUpon>Form_NetConfig.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\Form_UTConfig_1\FormUTConfig_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\Form_UTConfig_1\FormUTConfig_1.designer.cs">
+      <DependentUpon>FormUTConfig_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\Form_UTConfig_1\FormUTConfig_1_Acquisition.cs" />
+    <Compile Include="GUI\Form_UTConfig_1\FormUTConfig_1_Gate.cs" />
+    <Compile Include="GUI\Form_UTConfig_1\FormUTConfig_1_Pulser.cs" />
+    <Compile Include="GUI\Form_UTConfig_1\FormUTConfig_1_Range.cs" />
+    <Compile Include="GUI\Form_UTSCOPEClient.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\Form_UTSCOPEClient.designer.cs">
+      <DependentUpon>Form_UTSCOPEClient.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\Form_UTSCOPEServer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\Form_UTSCOPEServer.designer.cs">
+      <DependentUpon>Form_UTSCOPEServer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\Options.cs" />
+    <Compile Include="IMAGE\ConversorRGB666.cs" />
+    <Compile Include="IMAGE\CPaint.cs" />
+    <Compile Include="IMAGE\CPaintList.cs" />
+    <Compile Include="IMAGE\FormConfigImageView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IMAGE\FormConfigImageView.Designer.cs">
+      <DependentUpon>FormConfigImageView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JSON\DecimalNullablePrecisionConverter.cs" />
+    <Compile Include="JSON\DecimalPrecisionAttribute.cs" />
+    <Compile Include="JSON\DecimalPrecisionConverter.cs" />
+    <Compile Include="JSON\IJSONService.cs" />
+    <Compile Include="JSON\T_JSONGateRangeList.cs" />
+    <Compile Include="JSON\T_JSONGateList.cs" />
+    <Compile Include="JSON\T_JSONGateRange.cs" />
+    <Compile Include="PipeClient.cs" />
+    <Compile Include="PLCProtocol.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Settings.cs" />
+    <Compile Include="TOOLS\Constants.cs" />
+    <Compile Include="JSON\JSONService.cs" />
+    <Compile Include="TOOLS\Log.cs" />
+    <Compile Include="TOOLS\TCPClient.cs" />
+    <Compile Include="TOOLS\Utils.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TOOLS\XMLAPPConfig.cs" />
+    <Compile Include="TOOLS\XMLINIConfig.cs" />
+    <Compile Include="UTViewServer\Form_UTViewServer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UTViewServer\Form_UTViewServer.Designer.cs">
+      <DependentUpon>Form_UTViewServer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UTViewServer\UTViewServer.cs" />
+    <Compile Include="UTView_Version.cs" />
+    <Compile Include="TOOLS\XMLFile.cs" />
+    <EmbeddedResource Include="GUI\FormAcquisitionInfo.resx">
+      <DependentUpon>FormAcquisitionInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FormComment.resx">
+      <DependentUpon>FormComment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FormEncoderCalibration.resx">
+      <DependentUpon>FormEncoderCalibration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FormMain.resx">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FormProgress.resx">
+      <DependentUpon>FormProgress.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FormScanConfig.resx">
+      <DependentUpon>FormScanConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FormScanConfig_OrionUT_1.resx">
+      <DependentUpon>FormScanConfig_OrionUT_1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FormScanPlanningConfig.resx">
+      <DependentUpon>FormScanPlanningConfig.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FormSWGateScanMeasure.resx">
+      <DependentUpon>FormSWGateScanMeasure.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FormUTConfig.resx">
+      <DependentUpon>FormUTConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FormVirtualChannels.resx">
+      <DependentUpon>FormVirtualChannels.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\Form_IncrementalSave.resx">
+      <DependentUpon>Form_IncrementalSave.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FormVersion.resx">
+      <DependentUpon>FormVersion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\Form_NetConfig.resx">
+      <DependentUpon>Form_NetConfig.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\Form_UTConfig_1\FormUTConfig_1.resx">
+      <DependentUpon>FormUTConfig_1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\Form_UTSCOPEClient.resx">
+      <DependentUpon>Form_UTSCOPEClient.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\Form_UTSCOPEServer.resx">
+      <DependentUpon>Form_UTSCOPEServer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IMAGE\FormConfigImageView.resx">
+      <DependentUpon>FormConfigImageView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UTViewServer\Form_UTViewServer.resx">
+      <DependentUpon>Form_UTViewServer.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\run_16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stop_16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tools_ut_c_16.bmp" />
+    <None Include="Resources\floppy2_16.bmp" />
+    <Content Include="Resources\floppy2_inc_16.bmp" />
+    <None Include="Resources\Tools_enc_a_16.bmp" />
+    <None Include="Resources\folder1_16.bmp" />
+    <None Include="Resources\Tools_net_b_16.bmp" />
+    <None Include="Resources\Logo.JPG" />
+    <None Include="Resources\Logo_red70.jpg" />
+    <None Include="Resources\Logo_red40.jpg" />
+    <Content Include="Resources\Tools_scan_16.bmp" />
+    <None Include="Resources\Tools_vch_a_16.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\LIB\INTERPLIB\interplib_csWrapper\interplib_csWrapper.csproj">
+      <Project>{ad802ecd-338d-49ec-af98-60b4666c173f}</Project>
+      <Name>interplib_csWrapper</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\LIB\UTViewConnect\UTViewConnect.csproj">
+      <Project>{109b4f57-2e9d-4b2e-b793-53355727919c}</Project>
+      <Name>UTViewConnect</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+  </PropertyGroup>
+  <Import Project="packages\System.ValueTuple.4.6.2\buildTransitive\net471\System.ValueTuple.targets" Condition="Exists('packages\System.ValueTuple.4.6.2\buildTransitive\net471\System.ValueTuple.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\System.ValueTuple.4.6.2\buildTransitive\net471\System.ValueTuple.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\System.ValueTuple.4.6.2\buildTransitive\net471\System.ValueTuple.targets'))" />
+  </Target>
+</Project>

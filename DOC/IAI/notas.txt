@@ -1,0 +1,105 @@
+--  La parte del diseño más crítica en cuanto a temporización es el datapath de 
+--  salida hacia la DDR. Con el fin de reducir el número de recursos empleados
+--  y unificar las señales de reloj a emplear los datos de escritura se reciben
+--  sincronizados con el reloj clk_0 realizandose el cambio de fase a clk_90 y
+--  clk_270 en el interior del controlador de memoria.
+--  
+--  Este cambio de fase se realiza en dos pasos: 0º->270º->90º. En el primer paso
+--  se reciben los datos en 0º y se registran en 270º. Esto supone reducir el
+--  periodo efectivo en un 25%. Si los datos de entrada fuesen salida de un registro
+--  no habría mayor problema, pero en realidad son la salida del multiplexor del
+--  árbitro de memoria compartida. Es decir, existe un nivel lógico.
+--  El principal problema aparece cuando los datos de escritura de un determinado
+--  canal proceden de una BRAM (p.e. una fifo). Según indica el datasheet, para
+--  una BRAM el retardo de lectura es: 
+--    Sin salida registrada: TRCKO_DOA_NC   2.80 ns
+--    Con salida registrada: TRCKO_DOA      1.45 ns
+--  Este retardo es mucho menor para fifos distribuidas ya que su salida corresponde
+--  directamente a la salida de un biestable, siendo el retardo en este caso:
+--    TCKO 0.68 ns
+--  
+--  En definitiva, hay dos opciones:
+--  1.- Utilizo BRAMs con saldia registrada
+--  2.- Registro la salida del multiplexor del árbitro.
+
+process(clk_270)   -- clk_270
+begin
+  if (clk_270'event and clk_270 = '1') then   -- clk_270
+    wrdata_270 <= wrdata;
+    wrmask_270 <= not wrdata_be;
+
+    wrdata_fall_270 <= wrdata_270(2*DQ_WIDTH-1 downto DQ_WIDTH);
+    wrmask_fall_270 <= wrmask_270(2*DM_WIDTH-1 downto DM_WIDTH);
+  end if;
+end process;
+
+process(clk_90)   -- clk_90
+begin
+  if (clk_90'event and clk_90 = '1') then   -- clk_90
+    wrdata_rise_90 <= wrdata_270(DQ_WIDTH-1 downto 0);
+    wrmask_rise_90 <= wrmask_270(DM_WIDTH-1 downto 0);
+  end if;
+end process;
+
+cd implementation; bitgen -w -f bitgen.ut system
+
+DSP48A_X
+
+External carry input to the post-adder/subtracter. Should only be
+connected to the CARRYOUT pin of another DSP48A block.
+
+ERROR:PhysDesignRules:1619 - DSP48A block xxxx has the setting CARRYIN for 
+attribute CARRYINSEL which indicates that the CARRYIN pin should be driven 
+by the CARRYOUT pin of the DSP48A directly below it. The connectivity for 
+the CARRYIN pin is static or unconnected and must changed to be driven by 
+CARRYOUT or the CARRYINSEL attribute must be changed.
+
+-- NOTA: Según indica los mensajes de salida de la herramienta DRC, para
+-- las celdas DSP48A:
+-- "The connectivity for the CARRYIN pin is static or unconnected and 
+-- must changed to be driven by CARRYOUT or the CARRYINSEL attribute 
+-- must be changed".
+-- Por tanto, si no se utiliza el terminal CARRYIN:
+--  1.- Se fija el atributo CARRYINSEL a OPMODE5
+--  2.- Se fija a cero el bit opmode[5]
+--  3.- Se fija a cero el terminal CARRYIN
+
+-- Una fifo asincrona basada en memoria distribuida consume por cada bit
+-- un SLICE M para implementar la memoria y 1/2 SLICE L para implementar
+-- el registro de salida. Para una wrdata fifo (32 bits datos + 4 bits 
+-- mask = 36 bits) de tamaño mínimo (depth = 15) esto supone 54 slices.
+-- Por otro lado, una fifo SINCRONA basada en SRL16 consume 1/2 SLICE por
+-- bit (incluyendo la 'memoria' y el registro de salida) lo que supone 
+-- para una wrdata fifo de tamaño mínimo (depth = 16) 18 slices.
+-- A parte del considerable ahorro en lo referente al bloque de 
+-- almacenamiento, la lógica de control en una fifo síncrona es mucho más
+-- sencilla que el de una asíncrona (en la que hay utilizar dos contadores
+-- por puerto, uno gray para el estado y otro binario para las direcciones).
+-- Si tenemos en cuenta que en nuestro diseño utilizaremos 4 puertos el
+-- ahorro es de (54-18)*4 = 144 slices.
+-- El uso de fifos asíncronas en el diseño se debe a la flexibilidad que
+-- supone la posibilidad de extraer los datos de escritura directamente 
+-- con la fase de 90º. Se necesitan sólo 18 biestables (9 slices) adicionales
+-- para hacer el cambio a 270º en los datos/mascara de la fase descendente 
+-- DDR.
+-- Si se utilizan fifos síncronas es preciso hacer el cambio de fase de
+-- 0º a 90º en dos pasos: 0º->270º->90. Para ello se requieren 36*2 
+-- biestables, es decir, 36 slices. Esto supone un aumento del consumo
+-- de 36-9 = 27 slices.
+-- En cualquier caso, el ahorro neto que supone usar fifos síncronas es 
+-- de 144-27 = 117 slices. Esto sin contabilizar el ahorro de la lógica
+-- de control de las fifos, una mayor flexibilidad del proceso de place
+-- & routing, etc.
+
+Hay serios problemas con el datapath de escritura de la DDR.
+
+Trcko_DOWB  2.600 ns
+
+En el datasheet se indica que el tiempo de retardo del bus de datos
+de salida es:
+
+Sin salida registrada: TRCKO_DOA_NC   2.80 ns
+Con salida registrada: TRCKO_DOA      1.45 ns
+
+Sin embargo esto no ocurre con las fifos distribuidas ya que el retardo del
+biestable es TCKO 0.68 ns

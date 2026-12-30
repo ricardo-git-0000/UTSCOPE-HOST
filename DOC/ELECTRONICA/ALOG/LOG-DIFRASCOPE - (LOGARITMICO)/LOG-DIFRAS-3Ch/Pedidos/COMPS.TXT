@@ -1,0 +1,112 @@
+***********************************************************************************
+*                                                                                 *
+* Component List (Generic)                                                        *
+*                                                                                 *
+* E:\DIFRASCOPE\LOG-DIFRASCOPE - (LOGARITMICO)\LOG-DIFRAS-3CH\LOG-DIFRAS-3CH.MAX  *
+* Thu Jan 23 12:00:11 2020                                                        *
+*                                                                                 *
+***********************************************************************************
+
+ REF DES    VALUE            PACKAGE          FOOTPRINT                      X LOC      Y LOC      ROTATION
+------------------------------------------------------------------------------------------------------------
+162                                          LOGO DASEL                      881.03 m   -900.50 m 0       
+163                                          COPYRIGHT                       1110.03 m  -852.50 m 0       
+C1         4,7 uF 16V       C                SMC_0603                        939.00 m   -408.00 m 180     
+C2         100pF            C                SMC_0603                        635.00 m   -510.00 m 0       
+C3         100pF            C                SMC_0603                        802.00 m   -494.00 m 0       
+C4         330pF            C                SMC_0603                        798.00 m   -610.00 m 0       
+C5         10n              C                SMC_0603                        797.00 m   -687.00 m 0       
+C6         No montar        C                SMC_0603                        965.10 m   -782.00 m 180     
+C7         No montar        C                SMC_0603                        1066.95 m  -494.05 m 0       
+C8         4,7 uF 16V       C                SMC_0603                        1017.10 m  -1046.0.. 180     
+C9         100pF            C                SMC_0603                        717.00 m   -1142.0.. 0       
+C10        100pF            C                SMC_0603                        877.00 m   -1130.0.. 0       
+C11        330pF            C                SMC_0603                        873.00 m   -1245.0.. 0       
+C12        10nF             C                SMC_0603                        876.00 m   -1323.0.. 0       
+C13        No montar        C                SMC_0603                        1043.00 m  -1413.0.. 180     
+C14        No montar        C                SMC_0603                        1149.90 m  -1135.0.. 0       
+C15        10u              CAP              SM/C_1210                       1229.50 m  -298.50 m 90      
+C16        No montar        C                SMC_0603                        1051.10 m  -2023.0.. 180     
+C17        10nF             C                SMC_0603                        888.00 m   -1922.0.. 0       
+C18        100pF            C                SMC_0603                        735.00 m   -1741.0.. 0       
+C19        100pF            C                SMC_0603                        886.00 m   -1729.0.. 0       
+C20        No montar        C                SMC_0603                        1156.00 m  -1730.0.. 0       
+C21        330pF            C                SMC_0603                        884.00 m   -1843.0.. 0       
+C22        4,7 uF 16V       C                SMC_0603                        1027.00 m  -1647.0.. 180     
+D1         BAV99S           BAV99S_2         SOT363_REV8                     523.90 m   -804.28 m 90      
+D2         BAV99S           BAV99S_2         SOT363_REV8                     436.28 m   -650.10 m 270     
+D3         BAV99S           BAV99S_2         SOT363_REV8                     605.00 m   -1424.0.. 90      
+D4         BAV99S           BAV99S_2         SOT363_REV8                     519.28 m   -1268.1.. 270     
+D5         BAV99S           BAV99S_2         SOT363_REV8                     612.90 m   -2023.2.. 90      
+D6         BAV99S           BAV99S_2         SOT363_REV8                     527.28 m   -1877.1.. 270     
+J1         CON2             CON2             SIP/TM/L.200/2                  0.00 m     -591.00 m 90      
+J2         MMCX             BNC_0            MMCX-ACODADO                    10.00 m    -759.00 m 0       
+J3         MMCX             BNC_0            MMCX-ACODADO                    13.00 m    -1653.0.. 0       
+J4         MMCX             BNC_0            MMCX-ACODADO                    1255.00 m  -545.00 m 0       
+J5         MMCX             BNC_0            MMCX-ACODADO                    1339.00 m  -1187.0.. 0       
+J6         MMCX             BNC_0            MMCX-ACODADO                    1353.00 m  -1787.0.. 0       
+J7         CON2             CON2             SIP/TM/L.200/2                  0.00 m     -1491.0.. 90      
+J8         HOLE             CON1             HOLE_M3                         1270.00 m  -2270.0.. 0       
+J9         HOLE             CON1             HOLE_M3                         370.00 m   -2270.0.. 0       
+J10        MMCX             BNC_0            MMCX-ACODADO                    154.00 m   -257.00 m 0       
+J11        MMCX             BNC_0            MMCX-ACODADO                    156.00 m   -1119.0.. 0       
+J12        VPP              CON2             CON2-CLEMA-PASO2.54             763.00 m   -2242.0.. 0       
+J13        CON2             CON2             SIP/TM/L.200/2                  0.00 m     -2391.0.. 90      
+J14        MMCX             CON2             SIP/TM/L.200/2                  0.00 m     -257.00 m 90      
+J15        MMCX             BNC_0            MMCX-ACODADO                    19.00 m    -2140.0.. 0       
+J16        CON2             CON2             SIP/TM/L.200/2                  0.00 m     -1120.0.. 90      
+J18        CON2             CON2             SIP/TM/L.200/2                  0.00 m     -1941.0.. 90      
+J19        HOLE             CON1             HOLE_M3                         1019.00 m  -190.00 m 0       
+J34        CON1             CON1             CON1                            1500.00 m  -1911.0.. 0       
+J36        CON1             CON1             CON1                            0.00 m     0.00 m    0       
+J38        CON2             CON2             SIP/TM/L.200/2                  1500.00 m  -91.00 m  90      
+J46        CON1             CON1             CON1                            1386.00 m  -198.00 m 0       
+J47        CON1             CON1             CON1                            1608.00 m  9.00 m    0       
+J50        CON4             CON5             BLKCON.100/VH/TM1SQ/W.100/5     1500.00 m  -906.00 m 90      
+J51        CON5             CON5             BLKCON.100/VH/TM1SQ/W.100/5     1500.00 m  -1646.0.. 90      
+J52        CON4             CON5             BLKCON.100/VH/TM1SQ/W.100/5     1500.00 m  -2424.0.. 90      
+J104       CON2             CON2             SIP/TM/L.200/2                  1500.00 m  -387.00 m 90      
+J105       HOLE             CON1             HOLE_M3                         400.00 m   -190.00 m 0       
+J106       MMCX             BNC_0            MMCX-ACODADO                    155.00 m   -1941.0.. 0       
+L1         10uH             INDUCTOR         SM/C_0805                       1121.00 m  -408.00 m 180     
+L2         10uH             INDUCTOR         SM/C_0805                       616.00 m   -686.00 m 90      
+L3         10uH             INDUCTOR         SM/C_0805                       712.00 m   -409.00 m 0       
+L4         3,3uH            INDUCTOR         SM/C_0805                       710.00 m   -684.00 m 90      
+L5         10uH             INDUCTOR         SM/C_0805                       1189.00 m  -1044.0.. 180     
+L6         10uH             INDUCTOR         SM/C_0805                       701.00 m   -1315.0.. 90      
+L7         10uH             INDUCTOR         SM/C_0805                       786.00 m   -1050.0.. 0       
+L8         3,3uH            INDUCTOR         SM/C_0805                       791.00 m   -1318.0.. 90      
+L9         10uH             INDUCTOR         SM/C_0805                       719.00 m   -1920.0.. 90      
+L10        10uH             INDUCTOR         SM/C_0805                       1198.00 m  -1646.0.. 180     
+L11        10uH             INDUCTOR         SM/C_0805                       796.00 m   -1650.0.. 0       
+L12        3,3uH            INDUCTOR         SM/C_0805                       806.00 m   -1919.0.. 90      
+Q1         DN3545           2N6660           SM/SOT89_123                    333.00 m   -721.00 m 180     
+Q2         DN3545           2N6660           SM/SOT89_123                    226.00 m   -510.00 m 0       
+Q3         DN3545           2N6660           SM/SOT89_123                    411.00 m   -1340.0.. 180     
+Q4         DN3545           2N6660           SM/SOT89_123                    300.00 m   -1103.0.. 0       
+Q5         DN3545           2N6660           SM/SOT89_123                    409.00 m   -1949.0.. 180     
+Q6         DN3545           2N6660           SM/SOT89_123                    305.00 m   -1731.0.. 0       
+R1         3k               R                SMC0805                         1065.00 m  -687.00 m 0       
+R2         4k7              R                SMC0805                         1066.00 m  -781.00 m 0       
+R3         3k               R                SMC0805                         1143.00 m  -1324.0.. 0       
+R4         4k7              R                SMC0805                         1143.00 m  -1414.0.. 0       
+R5         100              R                SMC0805                         237.00 m   -618.00 m 0       
+R6         100R             R                SMC0805                         313.00 m   -1228.0.. 0       
+R7         3k               R                SMC0805                         1156.00 m  -1923.0.. 0       
+R8         4k7              R                SMC0805                         1156.00 m  -2009.0.. 0       
+R9         10k              R                SMC0805                         434.00 m   -534.00 m 90      
+R10        10k              R                SMC0805                         507.05 m   -1147.0.. 90      
+R11        10k              R                SMC0805                         524.00 m   -1758.0.. 90      
+R12        100R             R                SMC0805                         320.00 m   -1834.0.. 0       
+R13        330R             R                SMC0805                         539.00 m   -409.00 m 0       
+R14        330R             R                SMC0805                         602.00 m   -1050.0.. 0       
+R15        330R             R                SMC0805                         621.00 m   -1650.0.. 0       
+R19        0R0              RESISTOR_SIP_3   SMC0805-SELECION                137.00 m   -672.00 m 90      
+R20        0R0              RESISTOR_SIP_3   SMC0805-SELECION                155.00 m   -2159.0.. 270     
+R21        0R0              RESISTOR_SIP_3   SMC0805-SELECION                156.00 m   -1339.0.. 270     
+TP1        T POINT R        T_POINT_R        TPPEQUE-MINI                    1065.00 m  -613.00 m 0       
+TP2        T POINT R        T_POINT_R        TPPEQUE-MINI                    1145.00 m  -1249.0.. 0       
+TP3        T POINT R        T_POINT_R        TPPEQUE-MINI                    1156.00 m  -1851.0.. 0       
+U1         AD8310           AD8310           MSOP_8_REV1                     920.00 m   -687.00 m 0       
+U2         AD8310           AD8310           MSOP_8_REV1                     998.00 m   -1323.0.. 0       
+U3         AD8310           AD8310           MSOP_8_REV1                     1008.00 m  -1922.0.. 0       

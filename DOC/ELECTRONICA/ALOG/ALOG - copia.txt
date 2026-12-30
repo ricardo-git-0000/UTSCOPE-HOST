@@ -1,0 +1,86 @@
+Entrada: 3.78 Vpp -10 dB
+Pico: 5267 5151 5159 5159 5167 --> 5180
+
+Entrada: 1.25 Vpp -20 dB
+Pico: 4175 4199 4175 4183 4199 --> 4186
+
+Entrada: 0.440 Vpp -30 dB
+Pico: 3247 3239 3255 3239 3247 --> 3245
+
+Entrada: 0.220 Vpp -40 dB
+pico: 2263 2239 2255 2279 2255 --> 2258
+
+Entrada: 0.130 Vpp -50 dB
+Pico: 1263 1255 1279 1287 1263 --> 1269
+
+Entrada: ? -60 dB
+Pico: 407 391 367 375 399 --> 388
+
+
+
+
+
+100 MHz - Filto (0..2 MHz)
+Entrada: 4 Vpp @-10 dB, 5 MHz, 1 ciclo
+Pico: 4527 4523 4535 4529 4523 --> 4527
+ 
+Entrada: 1.28 Vpp @-20 dB, 5 MHz, 1 ciclo
+Pico: 3536 3555 3542 3537 3541 --> 3542
+
+Entrada: 0.4 Vpp @-30 dB, 5 MHz, 1 ciclo
+Pico: 2549 2556 2542 2545 2549 --> 2548
+
+Entrada: 0.13 Vpp @-40 dB, 5 MHz, 1 ciclo
+Pico: 1577 1571 1570 1568 1591 --> 1575
+
+Entrada: 0.044 Vpp @-50 dB, 5 MHz, 1 ciclo
+Pico: 583 598 584 593 586 --> 589
+
+Entrada: ? Vpp @-60 dB, 5 MHz, 1 ciclo
+Pico: -370 -347 -368 -361 -350 --> -359
+
+
+
+
+20 MHz - Filto (0..2 MHz)
+Entrada: 4 Vpp @-10 dB, 5 MHz, 1 ciclo
+Pico: 5113 5107 5040 5155 5124 5141 5106 --> 5112
+
+Entrada: 1.28 Vpp @-20 dB, 5 MHz, 1 ciclo
+Pico: 4099 4123 4073 4037 4107 4137 4130 --> 4101
+
+Entrada: 0.4 Vpp @-30 dB, 5 MHz, 1 ciclo
+Pico: 3084 3098 3078 3077 3082 3095 3055 --> 3081
+
+Entrada: 0.134 Vpp @-40 dB, 5 MHz, 1 ciclo
+Pico: 2049 2044 2066 2065 2057 2042 2070 --> 2056
+
+Entrada: 0.044 Vpp @-50 dB, 5 MHz, 1 ciclo
+Pico: 991 995 986 1018 976 989 986 --> 991
+
+Entrada: ? Vpp @-60 dB, 5 MHz, 1 ciclo
+Pico: 7 -13 12 -3 -2 24 11 --> 5
+
+
+
+
+
+20 MHz - Filto (0..1 MHz)
+Entrada: 4 Vpp @-10 dB, 5 MHz, 1 ciclo
+Pico: 3975 3978 3940 3958 3976 3954 3881 --> 3952
+
+Entrada: 1.28 Vpp @-20 dB, 5 MHz, 1 ciclo
+Pico: 2897 2926 2951 2931 2937 2947 2890 --> 2926
+
+Entrada: 0.4 Vpp @-30 dB, 5 MHz, 1 ciclo
+Pico: 1873 1858 1885 1878 1840 1867 1860 --> 1866
+
+Entrada: 0.13 Vpp @-40 dB, 5 MHz, 1 ciclo
+Pico: 885 879 862 865 877 867 875 --> 873
+
+Entrada: 0.045 Vpp @-50 dB, 5 MHz, 1 ciclo
+Pico: -147 -155 -134 -146 -147 -130 --> -143
+
+Entrada: ? Vpp @-60 dB, 5 MHz, 1 ciclo
+Pico: -1092 -1107 -1112 -1116 -1106 -1088 --> -1103
+

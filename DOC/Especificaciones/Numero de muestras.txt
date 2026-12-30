@@ -1,0 +1,5 @@
+	AVR / EMI / VIDEO: 16385 = 2^14
+Frecuencia de muestreo > 25 MHz
+	RF: 21846
+Frecuencia de muestreo <= 25 MHz
+	RF: 65535
