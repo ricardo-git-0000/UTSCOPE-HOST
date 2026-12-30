@@ -1,0 +1,12 @@
+
+Thu Apr  9 16:43:03 2026
+ Thread Status Information
+ ----------------------------------------------------------
+Thu Apr  9 16:43:03 2026
+ TThread_Acq (id: 22868) -> Start
+Thu Apr  9 16:43:03 2026
+ TThread_AcqScan (id: 14188) -> Start
+Thu Apr  9 16:43:21 2026
+ TThread_AcqScan (id: 14188) -> End
+Thu Apr  9 16:43:21 2026
+ TThread_Acq (id: 22868) -> End

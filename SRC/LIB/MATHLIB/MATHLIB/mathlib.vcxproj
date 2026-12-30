@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\c_hilbert.cpp" />
+    <ClCompile Include="src\c_logarithmic.cpp" />
+    <ClCompile Include="src\c_speckle.cpp" />
+    <ClCompile Include="src\c_wavelet.cpp" />
+    <ClCompile Include="src\c_xml_config.cpp" />
+    <ClCompile Include="src\c_xml_hilbert.cpp" />
+    <ClCompile Include="src\c_xml_speckle.cpp" />
+    <ClCompile Include="src\c_xml_wavelet.cpp" />
+    <ClCompile Include="src\global.cpp" />
+    <ClCompile Include="src\log.cpp" />
+    <ClCompile Include="src\mathlib.cpp" />
+    <ClCompile Include="src\mathlib_arma.cpp" />
+    <ClCompile Include="src\math_error_code.cpp" />
+    <ClCompile Include="src\utils.cpp" />
+    <ClCompile Include="src\version.cpp" />
+    <ClCompile Include="src\XML\cxml.cpp" />
+    <ClCompile Include="src\XML\pugixml.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\c_hilbert.h" />
+    <ClInclude Include="src\c_logarithmic.h" />
+    <ClInclude Include="src\c_speckle.h" />
+    <ClInclude Include="src\c_wavelet.h" />
+    <ClInclude Include="src\c_xml_config.h" />
+    <ClInclude Include="src\c_xml_hilbert.h" />
+    <ClInclude Include="src\c_xml_speckle.h" />
+    <ClInclude Include="src\c_xml_wavelet.h" />
+    <ClInclude Include="src\global.h" />
+    <ClInclude Include="src\log.h" />
+    <ClInclude Include="src\mathlib.h" />
+    <ClInclude Include="src\mathlib_arma.h" />
+    <ClInclude Include="src\math_error_code.h" />
+    <ClInclude Include="src\utils.h" />
+    <ClInclude Include="src\version.h" />
+    <ClInclude Include="src\XML\cxml.h" />
+    <ClInclude Include="src\XML\pugiconfig.hpp" />
+    <ClInclude Include="src\XML\pugixml.hpp" />
+    <ClInclude Include="src\XML\xml_err.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="src\OpenBLAS\lib\libopenblas.lib" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{8B004498-5D45-49CC-9500-09578819ADD4}</ProjectGuid>
+    <TargetFrameworkVersion>
+    </TargetFrameworkVersion>
+    <Keyword>ManagedCProj</Keyword>
+    <RootNamespace>interplib</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>false</CLRSupport>
+    <CharacterSet>NotSet</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>false</CLRSupport>
+    <CharacterSet>NotSet</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <TargetExt>.dll</TargetExt>
+    <OutDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>$(ProjectName)_x86</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>
+    </LinkIncremental>
+    <TargetExt>.dll</TargetExt>
+    <IntDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</OutDir>
+    <SourcePath>$(SourcePath)</SourcePath>
+    <TargetName>$(ProjectName)_x64</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <TargetExt>.dll</TargetExt>
+    <OutDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>$(ProjectName)_x86</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>
+    </LinkIncremental>
+    <TargetExt>.dll</TargetExt>
+    <IntDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</OutDir>
+    <TargetName>$(ProjectName)_x64</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_DLLCode;n_ICSA;_CRT_SECURE_NO_WARNINGS;WIN32;_DEBUG;%(PreprocessorDefinitions);_DLLCode</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(MSBuildProjectDirectory)\src\armadillo\armadillo_bits\;$(MSBuildProjectDirectory)\src\armadillo\;$(MSBuildProjectDirectory)\src\XML\;$(MSBuildProjectDirectory)\src;$(MSBuildProjectDirectory)\src\OpenBLAS\include\;$(MSBuildProjectDirectory)\src\OpenBLAS\lib\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <CompileAsWinRT>false</CompileAsWinRT>
+      <EnableEnhancedInstructionSet>NotSet</EnableEnhancedInstructionSet>
+      <CompileAsManaged>true</CompileAsManaged>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+    <PostBuildEvent>
+      <Command>copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.lib" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.exp" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.pdb" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)src\mathlib.h" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)src\openBLAS\bin\libopenblas.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.dll" "$(ProjectDir)..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.pdb" "$(ProjectDir)..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\..\INTERPLIB\interplib\src\MATHLIB Library\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\..\APIUT\MATHLIB Library\"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>ARMA_USE_OPENMP;ARMA_USE_LAPACK;ARMA_USE_BLAS;_CRT_SECURE_NO_WARNINGS;_DLLCode</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(MSBuildProjectDirectory)\src\armadillo\armadillo_bits\;$(MSBuildProjectDirectory)\src\armadillo\;$(MSBuildProjectDirectory)\src\XML\;$(MSBuildProjectDirectory)\src;$(MSBuildProjectDirectory)\src\OpenBLAS\include\;$(MSBuildProjectDirectory)\src\OpenBLAS\lib\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <CompileAsManaged>false</CompileAsManaged>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>libopenblas.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(MSBuildProjectDirectory)\src\OpenBLAS\lib\;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.lib" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.exp" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.pdb" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)src\mathlib.h" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)src\openBLAS\bin\libopenblas.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.dll" "$(ProjectDir)..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.pdb" "$(ProjectDir)..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\..\INTERPLIB\interplib\src\MATHLIB Library\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\..\APIUT\MATHLIB Library\"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_DLLCode;n_ICSA;_CRT_SECURE_NO_WARNINGS;WIN32;NDEBUG;%(PreprocessorDefinitions);_DLLCode</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(MSBuildProjectDirectory)\src\armadillo\armadillo_bits\;$(MSBuildProjectDirectory)\src\armadillo\;$(MSBuildProjectDirectory)\src\XML\;$(MSBuildProjectDirectory)\src;$(MSBuildProjectDirectory)\src\OpenBLAS\include\;$(MSBuildProjectDirectory)\src\OpenBLAS\lib\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <CompileAsWinRT>false</CompileAsWinRT>
+      <EnableEnhancedInstructionSet>NotSet</EnableEnhancedInstructionSet>
+      <CompileAsManaged>true</CompileAsManaged>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+    <PostBuildEvent>
+      <Command>copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.lib" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.exp" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.pdb" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)src\mathlib.h" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)src\openBLAS\bin\libopenblas.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.dll" "$(ProjectDir)..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.pdb" "$(ProjectDir)..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\..\INTERPLIB\interplib\src\MATHLIB Library\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\..\APIUT\MATHLIB Library\"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>ARMA_USE_LAPACK;ARMA_USE_BLAS;_CRT_SECURE_NO_WARNINGS;_DLLCode</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(MSBuildProjectDirectory)\src\armadillo\armadillo_bits\;$(MSBuildProjectDirectory)\src\armadillo\;$(MSBuildProjectDirectory)\src\XML\;$(MSBuildProjectDirectory)\src;$(MSBuildProjectDirectory)\src\OpenBLAS\include\;$(MSBuildProjectDirectory)\src\OpenBLAS\lib\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <IntrinsicFunctions>false</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Neither</FavorSizeOrSpeed>
+      <Optimization>MaxSpeed</Optimization>
+      <CompileAsManaged>false</CompileAsManaged>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>libopenblas.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(MSBuildProjectDirectory)\src\OpenBLAS\lib\;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.lib" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.exp" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.pdb" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)src\mathlib.h" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)src\openBLAS\bin\libopenblas.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.dll" "$(ProjectDir)..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.pdb" "$(ProjectDir)..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\..\INTERPLIB\interplib\src\MATHLIB Library\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\..\APIUT\MATHLIB Library\"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,79 @@
+HARDWARE CONFIGURATION - Thu Apr  9 16:43:03 2026
+APIUT Library Version: 2.0.0.26 (24/05/2024)
+-----------------------------------------------------------------
+
+=================================================================
+Serial Number:    ----------
+Model:            DifraScope
+Manufacture Date: --/--/----
+Calibration Date: --/--/----
+
+=================================================================
+Bandwidth:                 Standard Frequency
+High Voltage Maximum:      400 V
+
+Number of encoders: 2
+
+   0. ENCODER ('Enc 0') - (Id. 0)
+
+   1. ENCODER ('Enc 1') - (Id. 1)
+
+Channels Number: 8
+
+   0. CONNECTOR ('Ch 1') - (Emitter-Receiver)
+      Amplifier Type:           Linear-Logarithmic
+      Id. Emitter:              0
+      Id. Linear Receiver:      0
+      Id. Logarithmic Receiver: 8      ...........................................................      ALOG Config Name: 1 MHz (Smoothing Off)      Decimate Factor: 1      FIR Filter: DISABLED [0.000000 KHz.. 30.000000 KHz]      db Points (10): 0.0 -10.0 -20.0 -30.0 -40.0 -50.0 -60.0 -70.0 -80.0 -95.0       AD Value Points (10): 4434.0 3735.0 2840.0 1945.0 963.0 14.0 -829.0 -1792.0 -2722.0 -3727.0       Error: (0.0 dB)0.00 (-10.0 dB)-10.00 (-20.0 dB)-20.20 (-30.0 dB)-29.60 (-40.0 dB)-40.10 (-50.0 dB)-50.50 (-60.0 dB)-59.70 (-70.0 dB)-69.80 (-80.0 dB)-80.20 (-95.0 dB)-90.30       Coefficients (degree 5): -50.658039 0.010978 0.000000 -0.000000 -0.000000 0.000000       Max. Signal:           4434 (0 dB)      Dynamic Range:         -90.3 dB      Conversion Table Size: 65536 [29314..37200]      ...........................................................      ALOG Config Name: 1 MHz (Smoothing On)      Decimate Factor: 5      FIR Filter: ENABLED [0.000000 KHz.. 0.500000 KHz]      db Points (10): 0.0 -10.0 -20.0 -30.0 -40.0 -50.0 -60.0 -70.0 -80.0 -95.0       AD Value Points (10): 3836.0 3148.0 2239.0 1338.0 390.0 -578.0 -1460.0 -2369.0 -3319.0 -3762.0       Error: (0.0 dB)-0.20 (-10.0 dB)-9.40 (-20.0 dB)-20.90 (-30.0 dB)-29.70 (-40.0 dB)-39.30 (-50.0 dB)-50.60 (-60.0 dB)-60.60 (-70.0 dB)-68.80 (-80.0 dB)-81.00 (-95.0 dB)-94.60       Coefficients (degree 6): -43.669189 0.011692 -0.000001 -0.000000 0.000000 0.000000 -0.000000       Max. Signal:           3836 (0 dB)      Dynamic Range:         -96.0 dB      Conversion Table Size: 65536 [28973..36618]
+
+   1. CONNECTOR ('Ch 2') - (Emitter-Receiver)
+      Amplifier Type:           Linear-Logarithmic
+      Id. Emitter:              1
+      Id. Linear Receiver:      1
+      Id. Logarithmic Receiver: 16      ...........................................................      ALOG Config Name: 5 MHz (Smoothing Off)      Decimate Factor: 1      FIR Filter: DISABLED [0.000000 KHz.. 30.000000 KHz]      db Points (10): 0.0 -10.0 -20.0 -30.0 -40.0 -50.0 -60.0 -70.0 -80.0 -95.0       AD Value Points (10): 4560.0 3652.0 2711.0 1782.0 800.0 -159.0 -1026.0 -1941.0 -2862.0 -3720.0       Error: (0.0 dB)0.00 (-10.0 dB)-10.30 (-20.0 dB)-19.90 (-30.0 dB)-29.60 (-40.0 dB)-40.20 (-50.0 dB)-50.60 (-60.0 dB)-59.70 (-70.0 dB)-69.40 (-80.0 dB)-80.60 (-95.0 dB)-94.80       Coefficients (degree 5): -48.864677 0.010753 0.000000 -0.000000 -0.000000 0.000000       Max. Signal:           4560 (0 dB)      Dynamic Range:         -96.0 dB      Conversion Table Size: 65536 [28991..37321]      ...........................................................      ALOG Config Name: 5 MHz (Smoothing On)      Decimate Factor: 1      FIR Filter: ENABLED [0.000000 KHz.. 2.500000 KHz]      db Points (10): 0.0 -10.0 -20.0 -30.0 -40.0 -50.0 -60.0 -70.0 -80.0 -95.0       AD Value Points (10): 4243.0 3354.0 2407.0 1477.0 514.0 -457.0 -1345.0 -2259.0 -3163.0 -3750.0       Error: (0.0 dB)-0.10 (-10.0 dB)-9.70 (-20.0 dB)-20.50 (-30.0 dB)-29.80 (-40.0 dB)-39.60 (-50.0 dB)-50.40 (-60.0 dB)-60.30 (-70.0 dB)-69.30 (-80.0 dB)-80.50 (-95.0 dB)-94.80       Coefficients (degree 6): -45.233006 0.011278 -0.000000 -0.000000 0.000000 0.000000 -0.000000       Max. Signal:           4243 (0 dB)      Dynamic Range:         -96.0 dB      Conversion Table Size: 65536 [28984..37018]
+
+   2. CONNECTOR ('Ch 3') - (Emitter-Receiver)
+      Amplifier Type:           Linear-Logarithmic
+      Id. Emitter:              2
+      Id. Linear Receiver:      2
+      Id. Logarithmic Receiver: 24      ...........................................................      ALOG Config Name: Wide-Band (Smoothing Off)      Decimate Factor: 1      FIR Filter: DISABLED [0.000000 KHz.. 30.000000 KHz]      db Points (10): 0.0 -10.0 -20.0 -30.0 -40.0 -50.0 -60.0 -70.0 -80.0 -95.0       AD Value Points (10): 4925.0 3960.0 3014.0 2084.0 1108.0 183.0 -664.0 -1606.0 -2470.0 -3710.0       Error: (0.0 dB)0.00 (-10.0 dB)-10.10 (-20.0 dB)-20.00 (-30.0 dB)-29.80 (-40.0 dB)-40.20 (-50.0 dB)-50.30 (-60.0 dB)-59.60 (-70.0 dB)-70.10 (-80.0 dB)-80.00 (-95.0 dB)-95.00       Coefficients (degree 5): -52.262474 0.010978 -0.000000 0.000000 -0.000000 0.000000       Max. Signal:           4925 (0 dB)      Dynamic Range:         -96.0 dB      Conversion Table Size: 65536 [28977..37690]      ...........................................................      ALOG Config Name: Wide-Band (Smoothing On)      Decimate Factor: 1      FIR Filter: ENABLED [0.000000 KHz.. 1.000000 KHz]      db Points (10): 0.0 -10.0 -20.0 -30.0 -40.0 -50.0 -60.0 -70.0 -80.0 -95.0       AD Value Points (10): 4426.0 3472.0 2504.0 1574.0 627.0 -313.0 -1173.0 -2082.0 -2946.0 -3755.0       Error: (0.0 dB)0.00 (-10.0 dB)-9.90 (-20.0 dB)-20.30 (-30.0 dB)-29.80 (-40.0 dB)-39.80 (-50.0 dB)-50.30 (-60.0 dB)-60.00 (-70.0 dB)-69.80 (-80.0 dB)-80.10 (-95.0 dB)-95.00       Coefficients (degree 6): -46.767529 0.011235 -0.000000 -0.000000 0.000000 0.000000 -0.000000       Max. Signal:           4426 (0 dB)      Dynamic Range:         -96.0 dB      Conversion Table Size: 65536 [28972..37196]
+
+   3. CONNECTOR ('Ch 4') - (Emitter-Receiver)
+      Amplifier Type:      Linear
+      Id. Emitter:         3
+      Id. Linear Receiver: 3
+
+   4. CONNECTOR ('Ch 5') - (Emitter-Receiver)
+      Amplifier Type:      Linear
+      Id. Emitter:         4
+      Id. Linear Receiver: 4
+
+   5. CONNECTOR ('Ch 6') - (Emitter-Receiver)
+      Amplifier Type:      Linear
+      Id. Emitter:         5
+      Id. Linear Receiver: 5
+
+   6. CONNECTOR ('Ch 7') - (Emitter-Receiver)
+      Amplifier Type:      Linear
+      Id. Emitter:         6
+      Id. Linear Receiver: 6
+
+   7. CONNECTOR ('Ch 8') - (Emitter-Receiver)
+      Amplifier Type:      Linear
+      Id. Emitter:         7
+      Id. Linear Receiver: 7
+
+=================================================================
+Virtual Channels Number:   32
+TOFD Software:             1
+TGC Curve:                 1
+External Trigger:          1
+Encoder Trigger:           1
+PRF Trigger:               1
+B-Scan Image:              1
+C-Scan Image:              1
+
+=================================================================
+WINSOCK DLL Version:     2.2
+WINSOCK DLL Description: WinSock 2.0
+WINSOCK DLL Status:      Running

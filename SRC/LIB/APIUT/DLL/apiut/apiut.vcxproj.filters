@@ -1,0 +1,633 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="HW">
+      <UniqueIdentifier>{9c14f659-48fe-4015-b61a-0473b6da81b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="HW\DifraScope HW">
+      <UniqueIdentifier>{de4320d5-206f-487f-a9e4-4e13190569dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="c_tgc">
+      <UniqueIdentifier>{469ee029-5f63-484d-afdd-1a38bf5cfbdc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="c_vch">
+      <UniqueIdentifier>{6e071135-6394-4a7a-8889-d30366f7da1e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="c_buffer">
+      <UniqueIdentifier>{99226eed-e276-4e1a-9cad-21b5b45f6cbd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TOOLS">
+      <UniqueIdentifier>{e46b7e2c-3de9-473f-9ce2-41c79e831a2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TOOLS\XML">
+      <UniqueIdentifier>{bf85aecf-889f-42e8-997e-83ce85f2f548}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="c_fat">
+      <UniqueIdentifier>{9a240fc6-fc07-4440-95ba-6c8d1a668a92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="c_interpolator">
+      <UniqueIdentifier>{b7b17856-0dc1-473b-b507-d2b18fa81796}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NDTKit">
+      <UniqueIdentifier>{2fdf5a63-4bea-4590-ba54-f374d60e6a64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="server">
+      <UniqueIdentifier>{3fda6cf8-acc1-4139-8768-57ae36e0b9bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="client">
+      <UniqueIdentifier>{f1e2b679-0d4a-4b51-97a5-1735fbfe472b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TOOLS\Winsock">
+      <UniqueIdentifier>{f58b2482-0b5a-4cc2-aa25-465685e0f7a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MATHLIB Library">
+      <UniqueIdentifier>{22a18e8b-9809-4708-807e-3c1fbbed9634}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="c_log_file">
+      <UniqueIdentifier>{1a3cee4e-7c55-458f-81bd-e563afb30772}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\..\TOOLS\XML\cxml.cpp">
+      <Filter>TOOLS\XML</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\TOOLS\XML\pugixml.cpp">
+      <Filter>TOOLS\XML</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\TOOLS\c_critical_section.cpp">
+      <Filter>TOOLS</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\TOOLS\common_error_code.cpp">
+      <Filter>TOOLS</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\TOOLS\ctimer.cpp">
+      <Filter>TOOLS</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\TOOLS\fileformat.cpp">
+      <Filter>TOOLS</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\TOOLS\utils.cpp">
+      <Filter>TOOLS</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\buffer_error_code.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_dsp_tgc.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_acq_data.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_buffer_acq.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_buffer_hw.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_buffer_ptr.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_buffer_scan.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_buffer_scan_hw_ut.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_fft.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_fir.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_log.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_tgc\c_tgc.cpp">
+      <Filter>c_tgc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_tgc\c_tgc_config.cpp">
+      <Filter>c_tgc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_tgc\c_tgc_hw.cpp">
+      <Filter>c_tgc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_tgc\c_tgc_sw.cpp">
+      <Filter>c_tgc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_tgc\c_tgc_sw_config.cpp">
+      <Filter>c_tgc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_tgc\tgc_error_code.cpp">
+      <Filter>c_tgc</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_vch\c_vch_tgc.cpp">
+      <Filter>c_vch</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_vch\ut_vch_tgc.cpp">
+      <Filter>c_vch</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_vch\vch_error_code.cpp">
+      <Filter>c_vch</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_fat\cfat.cpp">
+      <Filter>c_fat</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_fat\cfat_v1.cpp">
+      <Filter>c_fat</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_fat\cfat_v2.cpp">
+      <Filter>c_fat</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_fat\cfat_v3.cpp">
+      <Filter>c_fat</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_fat\cfat_v4.cpp">
+      <Filter>c_fat</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_fat\cfat_v5.cpp">
+      <Filter>c_fat</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_fat\cfat_v6.cpp">
+      <Filter>c_fat</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\c_xml_dsc_hw.cpp">
+      <Filter>HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\CFG_HW.cpp">
+      <Filter>HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_calc.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_comm.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_command.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_config.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_config_v0.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_config_v1.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_get.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_info.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_load.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_protocol.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_range.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_reg.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_reg_ch.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_reg_gb.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_set.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_usrflash.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Thread_acq.cpp" />
+    <ClCompile Include="..\..\Thread_scan.cpp" />
+    <ClCompile Include="..\..\ut_calc.cpp" />
+    <ClCompile Include="..\..\ut_config.cpp" />
+    <ClCompile Include="..\..\ut_config_v1.cpp" />
+    <ClCompile Include="..\..\ut_config_v2.cpp" />
+    <ClCompile Include="..\..\ut_config_v3.cpp" />
+    <ClCompile Include="..\..\ut_config_v4.cpp" />
+    <ClCompile Include="..\..\ut_config_v5.cpp" />
+    <ClCompile Include="..\..\ut_error_code.cpp" />
+    <ClCompile Include="..\..\ut_get.cpp" />
+    <ClCompile Include="..\..\ut_info.cpp" />
+    <ClCompile Include="..\..\ut_load.cpp" />
+    <ClCompile Include="..\..\ut_range.cpp" />
+    <ClCompile Include="..\..\ut_reg.cpp" />
+    <ClCompile Include="..\..\ut_set.cpp" />
+    <ClCompile Include="..\..\ut_statistics.cpp" />
+    <ClCompile Include="..\..\c_xml_config.cpp" />
+    <ClCompile Include="..\..\c_vch\c_vch_config.cpp">
+      <Filter>c_vch</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\ut_alog.cpp" />
+    <ClCompile Include="..\..\ut_acq_file.cpp" />
+    <ClCompile Include="..\..\c_buffer\buffer_data.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_vch\c_virtual_channel.cpp">
+      <Filter>c_vch</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_fat\cfat_v7.cpp">
+      <Filter>c_fat</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_buffer_dsp.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_dsp_gate.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_dsp_tgc_old.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_vch\c_vch_utils.cpp">
+      <Filter>c_vch</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_error_code.cpp">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\NDTKit\c_ndtkit_nka.cpp">
+      <Filter>NDTKit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\NDTKit\c_ndtkit_nkc.cpp">
+      <Filter>NDTKit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\NDTKit\ndtkit_error_code.cpp">
+      <Filter>NDTKit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\NDTKit\ndtkit.cpp">
+      <Filter>NDTKit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_buffer\c_buffer_frame.cpp">
+      <Filter>c_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_vch\c_vch_acq_file.cpp">
+      <Filter>c_vch</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\server\c_buffer_receive_server.cpp">
+      <Filter>server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\server\c_buffer_send_server.cpp">
+      <Filter>server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\server\Thread_server.cpp">
+      <Filter>server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\server\ut_server.cpp">
+      <Filter>server</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\TOOLS\cstatistics.cpp">
+      <Filter>TOOLS</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\client\c_buffer_receive_client.cpp">
+      <Filter>client</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\client\c_buffer_send_client.cpp">
+      <Filter>client</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\client\Thread_client.cpp">
+      <Filter>client</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\client\ut_client.cpp">
+      <Filter>client</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\TOOLS\Winsock\eth.cpp">
+      <Filter>TOOLS\Winsock</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\TOOLS\Winsock\eth_error_code.cpp">
+      <Filter>TOOLS\Winsock</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\TOOLS\Winsock\eth_global.cpp">
+      <Filter>TOOLS\Winsock</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\TOOLS\Winsock\winsock_api.cpp">
+      <Filter>TOOLS\Winsock</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\log.cpp" />
+    <ClCompile Include="..\..\ut_acq_file_v0.cpp" />
+    <ClCompile Include="..\..\ut_config_v6.cpp" />
+    <ClCompile Include="..\..\ut_config_v7.cpp" />
+    <ClCompile Include="..\..\c_log_file\c_log_file.cpp">
+      <Filter>c_log_file</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\c_log_file\c_log_message.cpp">
+      <Filter>c_log_file</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\..\TOOLS\XML\cxml.h">
+      <Filter>TOOLS\XML</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\XML\pugiconfig.hpp">
+      <Filter>TOOLS\XML</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\XML\pugixml.hpp">
+      <Filter>TOOLS\XML</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\XML\xml_err.h">
+      <Filter>TOOLS\XML</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\c_critical_section.h">
+      <Filter>TOOLS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\common_error_code.h">
+      <Filter>TOOLS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\ctimer.h">
+      <Filter>TOOLS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\fileformat.h">
+      <Filter>TOOLS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\utils.h">
+      <Filter>TOOLS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\buffer_error_code.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_dsp_tgc.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_acq_data.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_buffer_acq.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_buffer_hw.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_buffer_ptr.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_buffer_scan.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_buffer_scan_hw_ut.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_fft.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_fir.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_log.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_tgc\c_tgc.h">
+      <Filter>c_tgc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_tgc\c_tgc_config.h">
+      <Filter>c_tgc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_tgc\c_tgc_hw.h">
+      <Filter>c_tgc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_tgc\c_tgc_sw.h">
+      <Filter>c_tgc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_tgc\c_tgc_sw_config.h">
+      <Filter>c_tgc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_tgc\tgc_error_code.h">
+      <Filter>c_tgc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_vch\t_vch_data.h">
+      <Filter>c_vch</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_vch\t_vch_tad.h">
+      <Filter>c_vch</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_vch\ut_vch_tgc.h">
+      <Filter>c_vch</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_vch\vch_error_code.h">
+      <Filter>c_vch</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_fat\cfat.h">
+      <Filter>c_fat</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_fat\cfat_v1.h">
+      <Filter>c_fat</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_fat\cfat_v2.h">
+      <Filter>c_fat</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_fat\cfat_v3.h">
+      <Filter>c_fat</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_fat\cfat_v4.h">
+      <Filter>c_fat</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_fat\cfat_v5.h">
+      <Filter>c_fat</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_fat\cfat_v6.h">
+      <Filter>c_fat</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\c_xml_dsc_hw.h">
+      <Filter>HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\CFG_HW.h">
+      <Filter>HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\CFG_HWerr.h">
+      <Filter>HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\hw_common.h">
+      <Filter>HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_calc.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_comm.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_command.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_config.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_config_v0.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_config_v1.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_get.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_info.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_load.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_protocol.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_range.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_reg.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_reg_ch.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_reg_gb.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_set.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_usrflash.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\apiut.h" />
+    <ClInclude Include="..\..\apiut_dev.h" />
+    <ClInclude Include="..\..\Thread_acq.h" />
+    <ClInclude Include="..\..\Thread_scan.h" />
+    <ClInclude Include="..\..\ut_calc.h" />
+    <ClInclude Include="..\..\ut_config.h" />
+    <ClInclude Include="..\..\ut_config_v1.h" />
+    <ClInclude Include="..\..\ut_config_v2.h" />
+    <ClInclude Include="..\..\ut_config_v3.h" />
+    <ClInclude Include="..\..\ut_config_v4.h" />
+    <ClInclude Include="..\..\ut_config_v5.h" />
+    <ClInclude Include="..\..\ut_err.h" />
+    <ClInclude Include="..\..\ut_error_code.h" />
+    <ClInclude Include="..\..\ut_get.h" />
+    <ClInclude Include="..\..\ut_info.h" />
+    <ClInclude Include="..\..\ut_load.h" />
+    <ClInclude Include="..\..\ut_range.h" />
+    <ClInclude Include="..\..\ut_reg.h" />
+    <ClInclude Include="..\..\ut_set.h" />
+    <ClInclude Include="..\..\ut_statistics.h" />
+    <ClInclude Include="..\..\ut_tad.h" />
+    <ClInclude Include="..\..\c_xml_config.h" />
+    <ClInclude Include="..\..\c_vch\c_vch_config.h">
+      <Filter>c_vch</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\ut_alog.h" />
+    <ClInclude Include="..\..\ut_acq_file.h" />
+    <ClInclude Include="..\..\c_buffer\buffer_data.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_vch\c_virtual_channel.h">
+      <Filter>c_vch</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_fat\cfat_v7.h">
+      <Filter>c_fat</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_buffer_dsp.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\dsp_error_code.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_dsp_gate.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_dsp_tgc_old.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_vch\c_vch_utils.h">
+      <Filter>c_vch</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_error_code.h">
+      <Filter>HW\DifraScope HW</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\NDTKit\c_ndtkit_nka.h">
+      <Filter>NDTKit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\NDTKit\c_ndtkit_nkc.h">
+      <Filter>NDTKit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\NDTKit\ndtkit_error_code.h">
+      <Filter>NDTKit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\NDTKit\ndtkit.h">
+      <Filter>NDTKit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\NDTKit\ndtkit_tad.h">
+      <Filter>NDTKit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_buffer\c_buffer_frame.h">
+      <Filter>c_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_vch\c_vch_acq_file.h">
+      <Filter>c_vch</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\server\c_buffer_receive_server.h">
+      <Filter>server</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\server\c_buffer_send_server.h">
+      <Filter>server</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\server\protocol_server.h">
+      <Filter>server</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\server\Thread_server.h">
+      <Filter>server</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\cstatistics.h">
+      <Filter>TOOLS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\client\c_buffer_receive_client.h">
+      <Filter>client</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\client\c_buffer_send_client.h">
+      <Filter>client</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\client\protocol_client.h">
+      <Filter>client</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\client\Thread_client.h">
+      <Filter>client</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\tad.h">
+      <Filter>TOOLS</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\Winsock\eth.h">
+      <Filter>TOOLS\Winsock</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\Winsock\eth_error_code.h">
+      <Filter>TOOLS\Winsock</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\Winsock\eth_global.h">
+      <Filter>TOOLS\Winsock</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\TOOLS\Winsock\winsock_api.h">
+      <Filter>TOOLS\Winsock</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\log.h" />
+    <ClInclude Include="..\..\MATHLIB Library\mathlib.h">
+      <Filter>MATHLIB Library</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\ut_acq_file_v0.h" />
+    <ClInclude Include="..\..\ut_config_v6.h" />
+    <ClInclude Include="..\..\ut_config_v7.h" />
+    <ClInclude Include="..\..\c_log_file\c_log_file.h">
+      <Filter>c_log_file</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\c_log_file\c_log_message.h">
+      <Filter>c_log_file</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\..\MATHLIB Library\mathlib_x64.lib">
+      <Filter>MATHLIB Library</Filter>
+    </Library>
+  </ItemGroup>
+</Project>

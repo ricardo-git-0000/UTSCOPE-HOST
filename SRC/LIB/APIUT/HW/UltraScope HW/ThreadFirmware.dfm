@@ -1,0 +1,53 @@
+object FormFirmware: TFormFirmware
+  Left = 516
+  Top = 176
+  Anchors = []
+  BorderIcons = []
+  BorderStyle = bsDialog
+  Caption = 'UltraScope Loading Firmware...'
+  ClientHeight = 56
+  ClientWidth = 433
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  FormStyle = fsStayOnTop
+  Icon.Data = {
+    0000010001001010100001000400280100001600000028000000100000002000
+    0000010004000000000080000000000000000000000000000000000000000000
+    0000800000000080000080800000000080008000800000808000C0C0C0008080
+    8000FF00000000FF0000FFFF00000000FF00FF00FF0000FFFF00FFFFFF00000E
+    EEEE00EE0000000EE0EE00EE0000000EE0EE00EE0000000EE0EE0EEEE0000000
+    00000000000000000000DD0000000000000DDDD00000000000DDDD0D00000000
+    0DDDD0DDD000DDDDDDDD0DDDDDDDDDDDDDD0DDDDDDDD0000DD0DDDD000000000
+    00DDDD000000000000DDD00000000000000D000000000000000000000000E0CF
+    0000E4CF0000E4CF0000E4870000FFFF0000FF3F0000FE1F0000FC2F0000F847
+    00000080000001000000F21F0000FC3F0000FC7F0000FEFF0000FFFF0000}
+  OldCreateOrder = False
+  Position = poScreenCenter
+  PixelsPerInch = 96
+  TextHeight = 13
+  object StatusBar: TStatusBar
+    Left = 0
+    Top = 32
+    Width = 433
+    Height = 24
+    Panels = <
+      item
+        Width = 50
+      end>
+    SimplePanel = True
+  end
+  object ProgressBar: TProgressBar
+    Left = 0
+    Top = 0
+    Width = 433
+    Height = 32
+    Align = alClient
+    MarqueeInterval = 1
+    Step = 1
+    TabOrder = 1
+  end
+end

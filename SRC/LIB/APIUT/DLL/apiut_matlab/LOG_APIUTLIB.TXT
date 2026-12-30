@@ -1,0 +1,12 @@
+OPEN ERROR LOG FILE - 09/04/2026 16:43:03
+APIUT Library Version: 2.0.0.26 (24/05/2024)
+-----------------------------------------------------------------
+
+Thu Apr  9 16:43:03 2026
+(App Error Code:  -1901) Error, '.\DSC_HW.XML' doesn't exist
+                    FILE:     C:\WORK\UTSCOPE\HOST\trunk\SRC\LIB\APIUT\HW\CFG_HW.cpp 
+                    LINE:     1359 
+OPEN ERROR LOG FILE - 09/04/2026 16:43:21
+
+-----------------------------------------------------------------
+CLOSE LIBRARY ERROR LOG FILE - 09/04/2026 16:43:21

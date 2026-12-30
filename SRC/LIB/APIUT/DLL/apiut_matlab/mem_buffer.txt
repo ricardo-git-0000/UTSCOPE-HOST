@@ -1,0 +1,135 @@
+
+Date: Thu Apr  9 16:43:03 2026
+
+APIUT Library v2.0.0.26 ((24/05/2024)) - Buffer Data Information
+________________________________________________________________________
+______ APIUT Library Memory Size _______________________________________
+========================================================================
+
+------ HW Acquisition Buffer -------------------------------------------
+
+---> 'HW Acquisition Buffer'
+   Size:                        2.00 MBytes
+   Acquisition Size:            920 Bytes
+   Offset Alignment (Ch 0):     6
+   Acquisition Size Alignment:  920
+   Acquisitin Images:           0
+   Acquisitin Images size:      0 samples
+........................................................................
+Total Memory Size (HW Acquisition Buffer): 2.10 MBytes
+
+------ HW Channel Data -------------------------------------------------
+
+---> '(ch 0) Original Data' 
+   Size:           207.13 MBytes
+   Capacity:       108594486 Data (2 Bytes/Data)
+   Data Blocks:    123123 Blocks (882 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> '(ch 0) Data Lost' 
+   Size:           120.24 KBytes
+   Capacity:       123123 Data (1 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> '(Ch 0) SW Gate 0 - Peak AD value' 
+   Size:           240.47 KBytes
+   Capacity:       123123 Data (2 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> '(Ch 0) SW Gate 0 - Position Sample' 
+   Size:           240.47 KBytes
+   Capacity:       123123 Data (2 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> '(Ch 0) SW Gate 0 - Start Sample' 
+   Size:           240.47 KBytes
+   Capacity:       123123 Data (2 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> '(Ch 0) SW Gate 0 - Alarm' 
+   Size:           240.47 KBytes
+   Capacity:       123123 Data (2 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> 'Acq. Counter' 
+   Size:           480.95 KBytes
+   Capacity:       123123 Data (4 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> 'Trg. Counter' 
+   Size:           480.95 KBytes
+   Capacity:       123123 Data (4 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> 'Time Stamp' 
+   Size:           480.95 KBytes
+   Capacity:       123123 Data (4 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> 'Status Word' 
+   Size:           240.47 KBytes
+   Capacity:       123123 Data (2 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> 'Trg. Counter' 
+   Size:           240.47 KBytes
+   Capacity:       123123 Data (2 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> 'Encoder Value 0' 
+   Size:           480.95 KBytes
+   Capacity:       123123 Data (4 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> 'Encoder Value 1' 
+   Size:           480.95 KBytes
+   Capacity:       123123 Data (4 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> 'Encoder index 0' 
+   Size:           480.95 KBytes
+   Capacity:       123123 Data (4 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+
+---> 'Encoder index 1' 
+   Size:           480.95 KBytes
+   Capacity:       123123 Data (4 Bytes/Data)
+   Data Blocks:    123123 Blocks (1 Data/Block)
+   Trigger Lines:  123
+   Auxiliar Lines: 1001
+........................................................................
+Total Memory Size (Channel Data): 0 Bytes
+
+------ DSP Channel Data ------------------------------------------------
+........................................................................
+Total Memory Size (DSP Channel Data): 0 Bytes
+
+====== APIUT Library Total Memory Size =================================
+Total Memory Size: 2.10 MBytes

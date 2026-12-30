@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="src\c_speckle.cpp" />
+    <ClCompile Include="src\c_xml_config.cpp" />
+    <ClCompile Include="src\c_xml_speckle.cpp" />
+    <ClCompile Include="src\log.cpp" />
+    <ClCompile Include="src\math_error_code.cpp" />
+    <ClCompile Include="src\mathlib.cpp" />
+    <ClCompile Include="src\mathlib_arma.cpp" />
+    <ClCompile Include="src\utils.cpp" />
+    <ClCompile Include="src\version.cpp" />
+    <ClCompile Include="src\XML\cxml.cpp">
+      <Filter>XML</Filter>
+    </ClCompile>
+    <ClCompile Include="src\XML\pugixml.cpp">
+      <Filter>XML</Filter>
+    </ClCompile>
+    <ClCompile Include="src\c_logarithmic.cpp" />
+    <ClCompile Include="src\c_wavelet.cpp" />
+    <ClCompile Include="src\c_xml_wavelet.cpp" />
+    <ClCompile Include="src\global.cpp" />
+    <ClCompile Include="src\c_hilbert.cpp" />
+    <ClCompile Include="src\c_xml_hilbert.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\c_speckle.h" />
+    <ClInclude Include="src\c_xml_config.h" />
+    <ClInclude Include="src\c_xml_speckle.h" />
+    <ClInclude Include="src\log.h" />
+    <ClInclude Include="src\math_error_code.h" />
+    <ClInclude Include="src\mathlib.h" />
+    <ClInclude Include="src\mathlib_arma.h" />
+    <ClInclude Include="src\utils.h" />
+    <ClInclude Include="src\version.h" />
+    <ClInclude Include="src\XML\cxml.h">
+      <Filter>XML</Filter>
+    </ClInclude>
+    <ClInclude Include="src\XML\pugiconfig.hpp">
+      <Filter>XML</Filter>
+    </ClInclude>
+    <ClInclude Include="src\XML\pugixml.hpp">
+      <Filter>XML</Filter>
+    </ClInclude>
+    <ClInclude Include="src\XML\xml_err.h">
+      <Filter>XML</Filter>
+    </ClInclude>
+    <ClInclude Include="src\c_logarithmic.h" />
+    <ClInclude Include="src\c_wavelet.h" />
+    <ClInclude Include="src\c_xml_wavelet.h" />
+    <ClInclude Include="src\global.h" />
+    <ClInclude Include="src\c_hilbert.h" />
+    <ClInclude Include="src\c_xml_hilbert.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="OpenBLAS">
+      <UniqueIdentifier>{5081fa40-e907-4c3b-9ce3-d3b001231f1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="XML">
+      <UniqueIdentifier>{27adc733-86b4-41fe-a0de-990d2f1d8277}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="src\OpenBLAS\lib\libopenblas.lib">
+      <Filter>OpenBLAS</Filter>
+    </Library>
+  </ItemGroup>
+</Project>

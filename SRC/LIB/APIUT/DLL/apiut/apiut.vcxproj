@@ -1,0 +1,442 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\..\TOOLS\common_error_code.cpp" />
+    <ClCompile Include="..\..\..\..\TOOLS\cstatistics.cpp" />
+    <ClCompile Include="..\..\..\..\TOOLS\ctimer.cpp" />
+    <ClCompile Include="..\..\..\..\TOOLS\c_critical_section.cpp" />
+    <ClCompile Include="..\..\..\..\TOOLS\fileformat.cpp" />
+    <ClCompile Include="..\..\..\..\TOOLS\utils.cpp" />
+    <ClCompile Include="..\..\..\..\TOOLS\Winsock\eth.cpp" />
+    <ClCompile Include="..\..\..\..\TOOLS\Winsock\eth_error_code.cpp" />
+    <ClCompile Include="..\..\..\..\TOOLS\Winsock\eth_global.cpp" />
+    <ClCompile Include="..\..\..\..\TOOLS\Winsock\winsock_api.cpp" />
+    <ClCompile Include="..\..\..\..\TOOLS\XML\cxml.cpp" />
+    <ClCompile Include="..\..\..\..\TOOLS\XML\pugixml.cpp" />
+    <ClCompile Include="..\..\client\c_buffer_receive_client.cpp" />
+    <ClCompile Include="..\..\client\c_buffer_send_client.cpp" />
+    <ClCompile Include="..\..\client\Thread_client.cpp" />
+    <ClCompile Include="..\..\client\ut_client.cpp" />
+    <ClCompile Include="..\..\c_buffer\buffer_data.cpp" />
+    <ClCompile Include="..\..\c_buffer\buffer_error_code.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_acq_data.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_buffer_acq.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_buffer_dsp.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_buffer_frame.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_buffer_hw.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_buffer_ptr.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_buffer_scan.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_buffer_scan_hw_ut.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_dsp_gate.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_dsp_tgc.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_dsp_tgc_old.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_fft.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_fir.cpp" />
+    <ClCompile Include="..\..\c_buffer\c_log.cpp" />
+    <ClCompile Include="..\..\c_fat\cfat.cpp" />
+    <ClCompile Include="..\..\c_fat\cfat_v1.cpp" />
+    <ClCompile Include="..\..\c_fat\cfat_v2.cpp" />
+    <ClCompile Include="..\..\c_fat\cfat_v3.cpp" />
+    <ClCompile Include="..\..\c_fat\cfat_v4.cpp" />
+    <ClCompile Include="..\..\c_fat\cfat_v5.cpp" />
+    <ClCompile Include="..\..\c_fat\cfat_v6.cpp" />
+    <ClCompile Include="..\..\c_fat\cfat_v7.cpp" />
+    <ClCompile Include="..\..\c_log_file\c_log_file.cpp" />
+    <ClCompile Include="..\..\c_log_file\c_log_message.cpp" />
+    <ClCompile Include="..\..\c_tgc\c_tgc.cpp" />
+    <ClCompile Include="..\..\c_tgc\c_tgc_config.cpp" />
+    <ClCompile Include="..\..\c_tgc\c_tgc_hw.cpp" />
+    <ClCompile Include="..\..\c_tgc\c_tgc_sw.cpp" />
+    <ClCompile Include="..\..\c_tgc\c_tgc_sw_config.cpp" />
+    <ClCompile Include="..\..\c_tgc\tgc_error_code.cpp" />
+    <ClCompile Include="..\..\c_vch\c_vch_acq_file.cpp" />
+    <ClCompile Include="..\..\c_vch\c_vch_config.cpp" />
+    <ClCompile Include="..\..\c_vch\c_vch_tgc.cpp" />
+    <ClCompile Include="..\..\c_vch\c_vch_utils.cpp" />
+    <ClCompile Include="..\..\c_vch\c_virtual_channel.cpp" />
+    <ClCompile Include="..\..\c_vch\ut_vch_tgc.cpp" />
+    <ClCompile Include="..\..\c_vch\vch_error_code.cpp" />
+    <ClCompile Include="..\..\c_xml_config.cpp" />
+    <ClCompile Include="..\..\HW\CFG_HW.cpp" />
+    <ClCompile Include="..\..\HW\c_xml_dsc_hw.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_calc.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_comm.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_command.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_config.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_config_v0.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_config_v1.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_error_code.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_get.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_info.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_load.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_protocol.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_range.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_reg.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_reg_ch.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_reg_gb.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_set.cpp" />
+    <ClCompile Include="..\..\HW\DifraScope HW\hwdsc_usrflash.cpp" />
+    <ClCompile Include="..\..\log.cpp" />
+    <ClCompile Include="..\..\NDTKit\c_ndtkit_nka.cpp" />
+    <ClCompile Include="..\..\NDTKit\c_ndtkit_nkc.cpp" />
+    <ClCompile Include="..\..\NDTKit\ndtkit.cpp" />
+    <ClCompile Include="..\..\NDTKit\ndtkit_error_code.cpp" />
+    <ClCompile Include="..\..\server\c_buffer_receive_server.cpp" />
+    <ClCompile Include="..\..\server\c_buffer_send_server.cpp" />
+    <ClCompile Include="..\..\server\Thread_server.cpp" />
+    <ClCompile Include="..\..\server\ut_server.cpp" />
+    <ClCompile Include="..\..\Thread_acq.cpp" />
+    <ClCompile Include="..\..\Thread_scan.cpp" />
+    <ClCompile Include="..\..\ut_acq_file.cpp" />
+    <ClCompile Include="..\..\ut_acq_file_v0.cpp" />
+    <ClCompile Include="..\..\ut_alog.cpp" />
+    <ClCompile Include="..\..\ut_calc.cpp" />
+    <ClCompile Include="..\..\ut_config.cpp" />
+    <ClCompile Include="..\..\ut_config_v1.cpp" />
+    <ClCompile Include="..\..\ut_config_v2.cpp" />
+    <ClCompile Include="..\..\ut_config_v3.cpp" />
+    <ClCompile Include="..\..\ut_config_v4.cpp" />
+    <ClCompile Include="..\..\ut_config_v5.cpp" />
+    <ClCompile Include="..\..\ut_config_v6.cpp" />
+    <ClCompile Include="..\..\ut_config_v7.cpp" />
+    <ClCompile Include="..\..\ut_error_code.cpp" />
+    <ClCompile Include="..\..\ut_get.cpp" />
+    <ClCompile Include="..\..\ut_info.cpp" />
+    <ClCompile Include="..\..\ut_load.cpp" />
+    <ClCompile Include="..\..\ut_range.cpp" />
+    <ClCompile Include="..\..\ut_reg.cpp" />
+    <ClCompile Include="..\..\ut_set.cpp" />
+    <ClCompile Include="..\..\ut_statistics.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\..\TOOLS\common_error_code.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\cstatistics.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\ctimer.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\c_critical_section.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\fileformat.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\tad.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\utils.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\Winsock\eth.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\Winsock\eth_error_code.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\Winsock\eth_global.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\Winsock\winsock_api.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\XML\cxml.h" />
+    <ClInclude Include="..\..\..\..\TOOLS\XML\pugiconfig.hpp" />
+    <ClInclude Include="..\..\..\..\TOOLS\XML\pugixml.hpp" />
+    <ClInclude Include="..\..\..\..\TOOLS\XML\xml_err.h" />
+    <ClInclude Include="..\..\apiut.h" />
+    <ClInclude Include="..\..\apiut_dev.h" />
+    <ClInclude Include="..\..\client\c_buffer_receive_client.h" />
+    <ClInclude Include="..\..\client\c_buffer_send_client.h" />
+    <ClInclude Include="..\..\client\protocol_client.h" />
+    <ClInclude Include="..\..\client\Thread_client.h" />
+    <ClInclude Include="..\..\c_buffer\buffer_data.h" />
+    <ClInclude Include="..\..\c_buffer\buffer_error_code.h" />
+    <ClInclude Include="..\..\c_buffer\c_acq_data.h" />
+    <ClInclude Include="..\..\c_buffer\c_buffer_acq.h" />
+    <ClInclude Include="..\..\c_buffer\c_buffer_dsp.h" />
+    <ClInclude Include="..\..\c_buffer\c_buffer_frame.h" />
+    <ClInclude Include="..\..\c_buffer\c_buffer_hw.h" />
+    <ClInclude Include="..\..\c_buffer\c_buffer_ptr.h" />
+    <ClInclude Include="..\..\c_buffer\c_buffer_scan.h" />
+    <ClInclude Include="..\..\c_buffer\c_buffer_scan_hw_ut.h" />
+    <ClInclude Include="..\..\c_buffer\c_dsp_gate.h" />
+    <ClInclude Include="..\..\c_buffer\c_dsp_tgc.h" />
+    <ClInclude Include="..\..\c_buffer\c_dsp_tgc_old.h" />
+    <ClInclude Include="..\..\c_buffer\c_fft.h" />
+    <ClInclude Include="..\..\c_buffer\c_fir.h" />
+    <ClInclude Include="..\..\c_buffer\c_log.h" />
+    <ClInclude Include="..\..\c_buffer\dsp_error_code.h" />
+    <ClInclude Include="..\..\c_fat\cfat.h" />
+    <ClInclude Include="..\..\c_fat\cfat_v1.h" />
+    <ClInclude Include="..\..\c_fat\cfat_v2.h" />
+    <ClInclude Include="..\..\c_fat\cfat_v3.h" />
+    <ClInclude Include="..\..\c_fat\cfat_v4.h" />
+    <ClInclude Include="..\..\c_fat\cfat_v5.h" />
+    <ClInclude Include="..\..\c_fat\cfat_v6.h" />
+    <ClInclude Include="..\..\c_fat\cfat_v7.h" />
+    <ClInclude Include="..\..\c_log_file\c_log_file.h" />
+    <ClInclude Include="..\..\c_log_file\c_log_message.h" />
+    <ClInclude Include="..\..\c_tgc\c_tgc.h" />
+    <ClInclude Include="..\..\c_tgc\c_tgc_config.h" />
+    <ClInclude Include="..\..\c_tgc\c_tgc_hw.h" />
+    <ClInclude Include="..\..\c_tgc\c_tgc_sw.h" />
+    <ClInclude Include="..\..\c_tgc\c_tgc_sw_config.h" />
+    <ClInclude Include="..\..\c_tgc\tgc_error_code.h" />
+    <ClInclude Include="..\..\c_vch\c_vch_acq_file.h" />
+    <ClInclude Include="..\..\c_vch\c_vch_config.h" />
+    <ClInclude Include="..\..\c_vch\c_vch_utils.h" />
+    <ClInclude Include="..\..\c_vch\c_virtual_channel.h" />
+    <ClInclude Include="..\..\c_vch\t_vch_data.h" />
+    <ClInclude Include="..\..\c_vch\t_vch_tad.h" />
+    <ClInclude Include="..\..\c_vch\ut_vch_tgc.h" />
+    <ClInclude Include="..\..\c_vch\vch_error_code.h" />
+    <ClInclude Include="..\..\c_xml_config.h" />
+    <ClInclude Include="..\..\HW\CFG_HW.h" />
+    <ClInclude Include="..\..\HW\CFG_HWerr.h" />
+    <ClInclude Include="..\..\HW\c_xml_dsc_hw.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_calc.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_comm.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_command.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_config.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_config_v0.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_config_v1.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_error_code.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_get.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_info.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_load.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_protocol.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_range.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_reg.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_reg_ch.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_reg_gb.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_set.h" />
+    <ClInclude Include="..\..\HW\DifraScope HW\hwdsc_usrflash.h" />
+    <ClInclude Include="..\..\HW\hw_common.h" />
+    <ClInclude Include="..\..\log.h" />
+    <ClInclude Include="..\..\MATHLIB Library\mathlib.h" />
+    <ClInclude Include="..\..\NDTKit\c_ndtkit_nka.h" />
+    <ClInclude Include="..\..\NDTKit\c_ndtkit_nkc.h" />
+    <ClInclude Include="..\..\NDTKit\ndtkit.h" />
+    <ClInclude Include="..\..\NDTKit\ndtkit_error_code.h" />
+    <ClInclude Include="..\..\NDTKit\ndtkit_tad.h" />
+    <ClInclude Include="..\..\server\c_buffer_receive_server.h" />
+    <ClInclude Include="..\..\server\c_buffer_send_server.h" />
+    <ClInclude Include="..\..\server\protocol_server.h" />
+    <ClInclude Include="..\..\server\Thread_server.h" />
+    <ClInclude Include="..\..\Thread_acq.h" />
+    <ClInclude Include="..\..\Thread_scan.h" />
+    <ClInclude Include="..\..\ut_acq_file.h" />
+    <ClInclude Include="..\..\ut_acq_file_v0.h" />
+    <ClInclude Include="..\..\ut_alog.h" />
+    <ClInclude Include="..\..\ut_calc.h" />
+    <ClInclude Include="..\..\ut_config.h" />
+    <ClInclude Include="..\..\ut_config_v1.h" />
+    <ClInclude Include="..\..\ut_config_v2.h" />
+    <ClInclude Include="..\..\ut_config_v3.h" />
+    <ClInclude Include="..\..\ut_config_v4.h" />
+    <ClInclude Include="..\..\ut_config_v5.h" />
+    <ClInclude Include="..\..\ut_config_v6.h" />
+    <ClInclude Include="..\..\ut_config_v7.h" />
+    <ClInclude Include="..\..\ut_err.h" />
+    <ClInclude Include="..\..\ut_error_code.h" />
+    <ClInclude Include="..\..\ut_get.h" />
+    <ClInclude Include="..\..\ut_info.h" />
+    <ClInclude Include="..\..\ut_load.h" />
+    <ClInclude Include="..\..\ut_range.h" />
+    <ClInclude Include="..\..\ut_reg.h" />
+    <ClInclude Include="..\..\ut_set.h" />
+    <ClInclude Include="..\..\ut_statistics.h" />
+    <ClInclude Include="..\..\ut_tad.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\..\MATHLIB Library\mathlib_x64.lib" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{BAEB465D-0CB4-463D-82B4-EE98A01CD562}</ProjectGuid>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <Keyword>ManagedCProj</Keyword>
+    <RootNamespace>apiut</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <TargetExt>.dll</TargetExt>
+    <OutDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>$(ProjectName)_x86</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <TargetExt>.dll</TargetExt>
+    <IntDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</OutDir>
+    <SourcePath>$(SourcePath)</SourcePath>
+    <TargetName>$(ProjectName)_x64</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <TargetExt>.dll</TargetExt>
+    <OutDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>$(ProjectName)_x86</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <TargetExt>.dll</TargetExt>
+    <IntDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(ProjectDir)Build\$(Platform)\$(Configuration)\</OutDir>
+    <TargetName>$(ProjectName)_x64</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_DLLCode;n_ICSA;_CRT_SECURE_NO_WARNINGS;WIN32;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(MSBuildProjectDirectory)\..\..\c_fat\;$(MSBuildProjectDirectory)\..\..\c_vch\;$(MSBuildProjectDirectory)\..\..\c_tgc\;$(MSBuildProjectDirectory)\..\..\HW\DifraScope HW\;$(MSBuildProjectDirectory)\..\..\HW\;$(MSBuildProjectDirectory)\..\..\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\XML\;$(MSBuildProjectDirectory)\..\..\c_buffer\;$(MSBuildProjectDirectory)\..\..\..\..\LIB\ETHERNET\;$(MSBuildProjectDirectory)\..\..\NDTKit\;$(MSBuildProjectDirectory)\..\..\server\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\Winsock\;$(MSBuildProjectDirectory)\..\..\MATHLIB Library\;$(MSBuildProjectDirectory)\..\..\c_log_file\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <CompileAsWinRT>false</CompileAsWinRT>
+      <EnableEnhancedInstructionSet>NotSet</EnableEnhancedInstructionSet>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+    <PostBuildEvent>
+      <Command>copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.lib" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.exp" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.pdb" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)..\..\apiut.h" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\apiut DLL\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\apiut_vc\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\apiut_py\PyCharm"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.dll" "$(ProjectDir)..\..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.pdb" "$(ProjectDir)..\..\..\..\APP\UT-View\APP\"
+</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <PreprocessorDefinitions>_DLLCode;_CRT_SECURE_NO_WARNINGS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(MSBuildProjectDirectory)\..\..\c_fat\;$(MSBuildProjectDirectory)\..\..\c_vch\;$(MSBuildProjectDirectory)\..\..\c_tgc\;$(MSBuildProjectDirectory)\..\..\HW\DifraScope HW\;$(MSBuildProjectDirectory)\..\..\HW\;$(MSBuildProjectDirectory)\..\..\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\XML\;$(MSBuildProjectDirectory)\..\..\c_buffer\;$(MSBuildProjectDirectory)\..\..\..\..\LIB\ETHERNET\;$(MSBuildProjectDirectory)\..\..\NDTKit\;$(MSBuildProjectDirectory)\..\..\server\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\Winsock\;$(MSBuildProjectDirectory)\..\..\MATHLIB Library\;$(MSBuildProjectDirectory)\..\..\c_log_file\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <OpenMPSupport>true</OpenMPSupport>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+    </Link>
+    <PostBuildEvent>
+      <Command>copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.lib" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.exp" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.pdb" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)..\..\apiut.h" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\apiut DLL\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\apiut_vc\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\apiut_py\PyCharm"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.dll" "$(ProjectDir)..\..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.pdb" "$(ProjectDir)..\..\..\..\APP\UT-View\APP\"
+</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_DLLCode;n_ICSA;_CRT_SECURE_NO_WARNINGS;WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(MSBuildProjectDirectory)\..\..\c_fat\;$(MSBuildProjectDirectory)\..\..\c_vch\;$(MSBuildProjectDirectory)\..\..\c_tgc\;$(MSBuildProjectDirectory)\..\..\HW\DifraScope HW\;$(MSBuildProjectDirectory)\..\..\HW\;$(MSBuildProjectDirectory)\..\..\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\XML\;$(MSBuildProjectDirectory)\..\..\c_buffer\;$(MSBuildProjectDirectory)\..\..\..\..\LIB\ETHERNET\;$(MSBuildProjectDirectory)\..\..\NDTKit\;$(MSBuildProjectDirectory)\..\..\server\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\Winsock\;$(MSBuildProjectDirectory)\..\..\MATHLIB Library\;$(MSBuildProjectDirectory)\..\..\c_log_file\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <CompileAsWinRT>false</CompileAsWinRT>
+      <EnableEnhancedInstructionSet>NotSet</EnableEnhancedInstructionSet>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+      <LargeAddressAware>
+      </LargeAddressAware>
+    </Link>
+    <PostBuildEvent>
+      <Command>copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.lib" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.exp" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)..\..\apiut.h" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\apiut DLL\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.dll" "$(ProjectDir)..\..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.dll" "$(ProjectDir)..\apiut_py\PyCharm\"
+</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_DLLCode;_CRT_SECURE_NO_WARNINGS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(MSBuildProjectDirectory)\..\..\c_fat\;$(MSBuildProjectDirectory)\..\..\c_vch\;$(MSBuildProjectDirectory)\..\..\c_tgc\;$(MSBuildProjectDirectory)\..\..\HW\DifraScope HW\;$(MSBuildProjectDirectory)\..\..\HW\;$(MSBuildProjectDirectory)\..\..\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\XML\;$(MSBuildProjectDirectory)\..\..\c_buffer\;$(MSBuildProjectDirectory)\..\..\..\..\LIB\ETHERNET\;$(MSBuildProjectDirectory)\..\..\NDTKit\;$(MSBuildProjectDirectory)\..\..\server\;$(MSBuildProjectDirectory)\..\..\..\..\TOOLS\Winsock\;$(MSBuildProjectDirectory)\..\..\MATHLIB Library\;$(MSBuildProjectDirectory)\..\..\c_log_file\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>MaxSpeed</Optimization>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <OpenMPSupport>true</OpenMPSupport>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies />
+      <AssemblyDebug>true</AssemblyDebug>
+      <LargeAddressAware>
+      </LargeAddressAware>
+    </Link>
+    <PostBuildEvent>
+      <Command>copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.dll" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.lib" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)Build\$(Platform)\$(Configuration)\$(ProjectName)_x??.exp" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)..\..\apiut.h" "$(ProjectDir)bin\$(Platform)\$(Configuration)\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.*" "$(ProjectDir)..\apiut DLL\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.dll" "$(ProjectDir)..\..\..\..\APP\UT-View\APP\"
+copy "$(ProjectDir)bin\$(Platform)\$(Configuration)\*.dll" "$(ProjectDir)..\apiut_py\PyCharm\"
+</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
