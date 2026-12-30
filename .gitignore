@@ -1,0 +1,40 @@
+#Archivos de proyecto
+/SRC/APP/Eth_Demo/
+/SRC/APP/UT-View BC/
+/SRC/APP/UT-View/APP - offline
+/SRC/APP/UT-View/APP
+/DOC/Especificaciones/OLD
+
+# Dependencias
+node_modules/
+
+# Archivos de configuración local
+.env
+.env.local
+
+# Compilación
+dist/
+build/
+obj/
+Debug/
+bin/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+.vs/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*.bak
+
+/SRC/UT-Scope SDK
+/SRC/TOOLS c#
+/SRC/LIB/_MATHLIB
+/SRC/LIB/OLD
+/SRC/DSCConfig_AppNet
+/SRC/Difrascope_Config
