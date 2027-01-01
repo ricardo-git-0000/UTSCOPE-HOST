@@ -4,6 +4,7 @@
 /SRC/APP/UT-View/APP - offline
 /SRC/APP/UT-View/APP
 /DOC/Especificaciones/OLD
+.svn/
 
 # Dependencias
 node_modules/
